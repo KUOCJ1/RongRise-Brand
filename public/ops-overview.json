@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-28T00:30:29Z",
+  "generatedAt": "2026-11-29T00:30:14Z",
   "periods": {
-    "content": "累計至 2026-11-28；近 30 天＝2026-10-29 起",
-    "health": "2026-10-28 ~ 2026-10-31（4 天）",
+    "content": "累計至 2026-11-29；近 30 天＝2026-10-30 起",
+    "health": "2026-10-29 ~ 2026-10-31（3 天）",
     "schedule": "事故統計近 30 天；執行紀錄為資料庫保留區間",
-    "management": "2026-10-03 ~ 2026-11-26（55 天）"
+    "management": "2026-10-03 ~ 2026-11-27（56 天）"
   },
   "headline": [
     {
@@ -12,14 +12,14 @@
       "label": "內容產出",
       "value": 110,
       "unit": "篇文章",
-      "note": "近 30 天新增 13 篇"
+      "note": "近 30 天新增 12 篇"
     },
     {
       "key": "uptime",
       "label": "服務可用率",
       "value": 100.0,
       "unit": "%",
-      "note": "4 天 × 18 個服務，72/72 次在線"
+      "note": "3 天 × 18 個服務，54/54 次在線"
     },
     {
       "key": "incidents",
@@ -33,19 +33,19 @@
       "label": "每天在場",
       "value": 42.1,
       "unit": "分鐘（中位數）",
-      "note": "實驗期 37.1 分；14/55 天達標"
+      "note": "實驗期 37.1 分；15/56 天達標"
     }
   ],
   "content": {
     "articles": 110,
-    "articles30d": 13,
+    "articles30d": 12,
     "newsletters": 37,
     "videos": 49,
     "videos30d": 3,
     "igCards": 57,
-    "socialPosts": 95,
-    "scanDays": 160,
-    "competitorReports": 159,
+    "socialPosts": 98,
+    "scanDays": 161,
+    "competitorReports": 160,
     "insights": 22,
     "monthly": [
       {
@@ -394,14 +394,6 @@
   "health": {
     "days": [
       {
-        "date": "2026-10-28",
-        "online": 18,
-        "total": 18,
-        "status": "ok",
-        "disk": 84,
-        "restarts": 24
-      },
-      {
         "date": "2026-10-29",
         "online": 18,
         "total": 18,
@@ -426,55 +418,55 @@
         "restarts": 35
       }
     ],
-    "checks": 72,
-    "online": 72,
+    "checks": 54,
+    "online": 54,
     "warningDays": 1,
-    "maxDisk": 84,
+    "maxDisk": 83,
     "live": [
       {
         "name": "官網",
         "url": "https://rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.07
+        "seconds": 0.08
       },
       {
         "name": "第二大腦",
         "url": "https://brain.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.14
+        "seconds": 0.15
       },
       {
         "name": "AI 落地頁",
         "url": "https://ai.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.07
+        "seconds": 0.09
       },
       {
         "name": "職能評測",
         "url": "https://assess.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.04
+        "seconds": 0.05
       },
       {
         "name": "n8n 自動化",
         "url": "https://n8n.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.06
+        "seconds": 0.09
       },
       {
         "name": "管理後台",
         "url": "https://admin.rong-rise.com/",
         "code": "401",
         "ok": true,
-        "seconds": 0.03
+        "seconds": 0.05
       }
     ],
-    "liveAt": "2026-11-28 00:30 UTC"
+    "liveAt": "2026-11-29 00:30 UTC"
   },
   "schedule": {
     "incidents30d": 8,
@@ -492,8 +484,8 @@
       }
     ],
     "executions": 1001,
-    "executionsOk": 1000,
-    "executionsFrom": "2026-11-27T12:32:28",
+    "executionsOk": 999,
+    "executionsFrom": "2026-11-28T12:31:29",
     "incidents": [
       {
         "job": "580906dd60f2",
@@ -820,14 +812,14 @@
     "jobsEnabled": 87
   },
   "management": {
-    "days": 55,
+    "days": 56,
     "medianOnline": 42.1,
     "experimentMedian": 37.1,
-    "avgOnline": 49.9,
-    "totalHours": 45.8,
-    "medianVisits": 16,
+    "avgOnline": 49.4,
+    "totalHours": 46.1,
+    "medianVisits": 15.5,
     "perVisit": 3.0,
-    "daysUnder30": 14,
+    "daysUnder30": 15,
     "daily": [
       {
         "date": "2026-10-03",
@@ -1103,6 +1095,11 @@
         "date": "2026-11-26",
         "min": 34.1,
         "visits": 16
+      },
+      {
+        "date": "2026-11-27",
+        "min": 23.3,
+        "visits": 9
       }
     ]
   },
@@ -1110,7 +1107,7 @@
     "subscribers": 23,
     "confirmed": 15,
     "pending": 6,
-    "views": 1360,
+    "views": 1362,
     "channelSubscribers": 19
   },
   "rework": {
