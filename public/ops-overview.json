@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-29T00:30:14Z",
+  "generatedAt": "2026-11-30T00:30:14Z",
   "periods": {
-    "content": "累計至 2026-11-29；近 30 天＝2026-10-30 起",
-    "health": "2026-10-29 ~ 2026-10-31（3 天）",
+    "content": "累計至 2026-11-30；近 30 天＝2026-10-31 起",
+    "health": "2026-10-30 ~ 2026-10-31（2 天）",
     "schedule": "事故統計近 30 天；執行紀錄為資料庫保留區間",
-    "management": "2026-10-03 ~ 2026-11-27（56 天）"
+    "management": "2026-10-03 ~ 2026-11-28（57 天）"
   },
   "headline": [
     {
@@ -19,7 +19,7 @@
       "label": "服務可用率",
       "value": 100.0,
       "unit": "%",
-      "note": "3 天 × 18 個服務，54/54 次在線"
+      "note": "2 天 × 18 個服務，36/36 次在線"
     },
     {
       "key": "incidents",
@@ -33,19 +33,19 @@
       "label": "每天在場",
       "value": 42.1,
       "unit": "分鐘（中位數）",
-      "note": "實驗期 37.1 分；15/56 天達標"
+      "note": "實驗期 37.1 分；16/57 天達標"
     }
   ],
   "content": {
     "articles": 110,
     "articles30d": 12,
     "newsletters": 37,
-    "videos": 49,
+    "videos": 39,
     "videos30d": 3,
-    "igCards": 57,
+    "igCards": 58,
     "socialPosts": 98,
-    "scanDays": 161,
-    "competitorReports": 160,
+    "scanDays": 162,
+    "competitorReports": 161,
     "insights": 22,
     "monthly": [
       {
@@ -394,14 +394,6 @@
   "health": {
     "days": [
       {
-        "date": "2026-10-29",
-        "online": 18,
-        "total": 18,
-        "status": "ok",
-        "disk": 80,
-        "restarts": 25
-      },
-      {
         "date": "2026-10-30",
         "online": 18,
         "total": 18,
@@ -418,8 +410,8 @@
         "restarts": 35
       }
     ],
-    "checks": 54,
-    "online": 54,
+    "checks": 36,
+    "online": 36,
     "warningDays": 1,
     "maxDisk": 83,
     "live": [
@@ -428,7 +420,7 @@
         "url": "https://rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.08
+        "seconds": 0.04
       },
       {
         "name": "第二大腦",
@@ -442,31 +434,31 @@
         "url": "https://ai.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.09
+        "seconds": 0.07
       },
       {
         "name": "職能評測",
         "url": "https://assess.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.05
+        "seconds": 0.04
       },
       {
         "name": "n8n 自動化",
         "url": "https://n8n.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.09
+        "seconds": 0.06
       },
       {
         "name": "管理後台",
         "url": "https://admin.rong-rise.com/",
         "code": "401",
         "ok": true,
-        "seconds": 0.05
+        "seconds": 0.04
       }
     ],
-    "liveAt": "2026-11-29 00:30 UTC"
+    "liveAt": "2026-11-30 00:30 UTC"
   },
   "schedule": {
     "incidents30d": 8,
@@ -484,8 +476,8 @@
       }
     ],
     "executions": 1001,
-    "executionsOk": 999,
-    "executionsFrom": "2026-11-28T12:31:29",
+    "executionsOk": 1000,
+    "executionsFrom": "2026-11-29T12:33:13",
     "incidents": [
       {
         "job": "580906dd60f2",
@@ -812,14 +804,14 @@
     "jobsEnabled": 87
   },
   "management": {
-    "days": 56,
+    "days": 57,
     "medianOnline": 42.1,
     "experimentMedian": 37.1,
-    "avgOnline": 49.4,
-    "totalHours": 46.1,
-    "medianVisits": 15.5,
-    "perVisit": 3.0,
-    "daysUnder30": 15,
+    "avgOnline": 49.1,
+    "totalHours": 46.6,
+    "medianVisits": 15,
+    "perVisit": 2.9,
+    "daysUnder30": 16,
     "daily": [
       {
         "date": "2026-10-03",
@@ -1100,6 +1092,11 @@
         "date": "2026-11-27",
         "min": 23.3,
         "visits": 9
+      },
+      {
+        "date": "2026-11-28",
+        "min": 28.1,
+        "visits": 13
       }
     ]
   },
@@ -1107,7 +1104,7 @@
     "subscribers": 23,
     "confirmed": 15,
     "pending": 6,
-    "views": 1362,
+    "views": 1357,
     "channelSubscribers": 19
   },
   "rework": {
