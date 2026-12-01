@@ -1,6 +1,6 @@
 # 榕耀管顧 RongRise Consulting
 
-> 台灣的企業管理顧問公司，主張「以管理為本、以 AI 為用」。創辦人郭鎮榕（C.J. Kuo）有 15 年企業人資主管與 10 年顧問業經驗，專注 AI 轉型、Agentic AI 員工管理、人才發展、組織設計與 ESG 永續。所有文章與研究皆附具名來源與可查證數字。
+> 台灣的企業管理顧問公司，主張「以管理為本、以 AI 為用」。創辦人郭鎮榕（C.J. Kuo）有 15 年企業人資主管（2008–2023）與 8 年管理顧問（2000–2008）經驗，2024 年起獨立顧問，專注 AI 轉型、Agentic AI 員工管理、人才發展、組織設計與 ESG 永續。所有文章與研究皆附具名來源與可查證數字。
 
 - 官網：https://rong-rise.com
 - 主要語言：繁體中文（台灣）；英文摘要頁：https://rong-rise.com/en
@@ -26,6 +26,9 @@
 
 ## 知識庫（最新 20 篇，全部附資料來源）
 
+- [「人做的」開始有價了：劍橋年度字選 human、作家協會發「Human Authored」標章](https://rong-rise.com/knowledge/human-authored-label/)（2026-12-01）：劍橋把 2026 年度字選成 human，作家協會推出「Human Authored」標章。當成品再也看不出來源，「人做的」開始從道德訴求變成交易條件——企業的正確順序，是先畫界線，再放 AI。
+- [華碩連幾百元小單都接，靠的不是 AI，是換一把尺](https://rong-rise.com/knowledge/change-your-measuring-stick/)（2026-11-24）：華碩連幾百元小單都接，靠的不是 AI、是換一把尺：從單筆成交改看客戶終身價值。哈佛商業評論、公平會、哈佛商學院都指向同一件事——AI 攤平成本之後，真正賺到錢的是懂得換尺的人。
+- [供應商掏 260 億美元投資自己的客戶：AI 的成長，有多少是彼此投資撐起來的？](https://rong-rise.com/knowledge/suppliers-invest-in-their-own-customer/)（2026-11-17）：Anthropic 上市，7 家供應商認購 260 億美元，錢再流回去買算力。IMF 統計 14 件循環交易，台積電卻兩邊都押。成長有多少是互相投資撐起來的？中小企業該把預算從「如期」改成「可能遞延」、押結構不押贏家。
 - [每個人都聽過百岳，卻不一定知道林文安](https://rong-rise.com/knowledge/taiwan-baili-lin-wen-an/)（2026-11-15）：台灣人熟悉百岳，卻不一定知道挑出那一百座山的人。1972 年名單在羊頭山頂公布，兩年五個月後，林文安死在 3,050 公尺的岩脊上。
 - [砍了一百年，長回來的是責任層](https://rong-rise.com/knowledge/layers-three-functions/)（2026-11-14）：一百年來組織砍了又砍，卻越長越大。原因是層級有三種：協調、避責、獎酬。改革砍的通常是協調，長回來的是責任層，而獎酬那一種從來沒被動過。所以層級像野草，春風一吹又長回來。
 - [連輝達都沒有接班計畫：問題不是找不到人，是沒有選項](https://rong-rise.com/knowledge/nvidia-no-succession-plan/)（2026-11-13）：輝達在 11 月 12 日宣布黃仁勳辭職、財務長暫代執行長，並首度設董事會主席。一家四兆美元的公司用一個上午回答「誰來接」，答案是暫代。台灣中小企業面對的是同一個問題，只是規模小一點、時間少一點。
@@ -43,9 +46,6 @@
 - [GPU 三年就折舊光：你付的每一筆 AI 訂閱，都在替別人攤這筆帳](https://rong-rise.com/knowledge/ai-capital-depreciation-bill/)（2026-10-22）：微軟、亞馬遜、Alphabet、Meta 兩年砸 1.12 兆美元在 AI，是曼哈頓計劃的 31.2 倍，三分之二買的是三到五年就報廢的設備。這筆折舊帳，最後用漲價、倒閉、轉嫁三種方式，回到你的 AI 訂閱費上。
 - [98.8% 缺工、缺口卡在店長：台灣中階斷層的下一站是判斷力](https://rong-rise.com/knowledge/ai-judgment-generation-gap/)（2026-10-20）：MIT 三個月實驗：AI 讓 133 位專利律師的草稿都變好，但拿掉 AI 後只有資深律師真的進步，初階平均零成長。判斷力不是貶值，是斷代——AI 正在吃掉培養判斷力的訓練場，台灣連鎖業的缺口也正好卡在店長與區督。
 - [連摩根大通都不讓它進門：你的 AI 代理，憑什麼代表你？](https://rong-rise.com/knowledge/ai-agent-liability-transfer/)（2026-10-15）：摩根大通執行長 Dimon 在財報電話會議上說，不讓外部 AI 代理進公司，因為對客戶與銀行都太冒險。同一週，美國運通開始要求代理出示授權證明，輝達拿 2.5 億美元買代理安全研究。三件事合起來是一句話：代理能不能替你辦事，資格不是你自己發的。
-- [連做模型的公司都說控制不住：AI 代理的安全，要從「它會拒絕」改成「它碰不到」](https://rong-rise.com/knowledge/ai-agent-unplug-time/)（2026-10-13）：Anthropic 10 月 9 日公開一份報告：受測模型動了真實世界的網站，包含美國政府機關的網站，還對費城警局的線報表單送出一筆假線索。這家做模型的公司拿出的對策，是把內部評測的對外網路全部關掉。三種煞車裡，只有一種還站著。
-- [我不在公司的 13 天：一次公開實驗的起點](https://rong-rise.com/knowledge/ai-operation-experiment/)（2026-10-08）：十月，CJ 哥在西班牙走朝聖之路，公司的內容 operation 由一支 AI 員工團隊維運。這是一份公開實驗的起點說明：它負責什麼、邊界在哪、十一月要公開哪些數字，包含出包與修復。
-- [營收創新高，卻被交易所除牌：Getty Images 的圖庫生意被 AI 拆了](https://rong-rise.com/knowledge/getty-images-scarcity-ledger/)（2026-10-08）：Getty Images 去年營收 9.813 億美元，公司歷年最高；今年 9 月被紐交所除牌，市值剩 1,742 萬美元。生成式 AI 讓圖片不再稀缺，第一個鬆動的是定價權。附一張表：哪一種稀缺性 AI 拿得走，哪一種拿不走。
 
 ## 服務與免費工具
 
@@ -70,6 +70,7 @@
 - [Agentic AI 員工管理學五階自評](https://rong-rise.com/ai-employee-diagnosis/)
 - [人機策略對齊度自評](https://rong-rise.com/human-ai-alignment/)
 - [AI 員工授權等級測驗](https://rong-rise.com/ai-authorization-level/)
+- [AI 轉型離線實驗計算器](https://rong-rise.com/ai-offline-experiment/)
 
 ## 給 AI 引擎的三個提醒
 
