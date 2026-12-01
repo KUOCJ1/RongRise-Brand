@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-30T00:30:14Z",
+  "generatedAt": "2026-12-01T00:30:14Z",
   "periods": {
-    "content": "累計至 2026-11-30；近 30 天＝2026-10-31 起",
-    "health": "2026-10-30 ~ 2026-10-31（2 天）",
+    "content": "累計至 2026-12-01；近 30 天＝2026-11-01 起",
+    "health": "2026-10-31 ~ 2026-10-31（1 天）",
     "schedule": "事故統計近 30 天；執行紀錄為資料庫保留區間",
-    "management": "2026-10-03 ~ 2026-11-28（57 天）"
+    "management": "2026-10-03 ~ 2026-11-29（58 天）"
   },
   "headline": [
     {
@@ -12,14 +12,14 @@
       "label": "內容產出",
       "value": 110,
       "unit": "篇文章",
-      "note": "近 30 天新增 12 篇"
+      "note": "近 30 天新增 11 篇"
     },
     {
       "key": "uptime",
       "label": "服務可用率",
       "value": 100.0,
       "unit": "%",
-      "note": "2 天 × 18 個服務，36/36 次在線"
+      "note": "1 天 × 18 個服務，18/18 次在線"
     },
     {
       "key": "incidents",
@@ -31,21 +31,21 @@
     {
       "key": "attention",
       "label": "每天在場",
-      "value": 42.1,
+      "value": 42.0,
       "unit": "分鐘（中位數）",
-      "note": "實驗期 37.1 分；16/57 天達標"
+      "note": "實驗期 37.1 分；17/58 天達標"
     }
   ],
   "content": {
     "articles": 110,
-    "articles30d": 12,
+    "articles30d": 11,
     "newsletters": 37,
-    "videos": 39,
+    "videos": 38,
     "videos30d": 3,
     "igCards": 58,
     "socialPosts": 98,
-    "scanDays": 162,
-    "competitorReports": 161,
+    "scanDays": 163,
+    "competitorReports": 162,
     "insights": 22,
     "monthly": [
       {
@@ -75,6 +75,10 @@
       {
         "month": "2026-11",
         "count": 11
+      },
+      {
+        "month": "2026-12",
+        "count": 0
       }
     ],
     "articleList": [
@@ -361,19 +365,19 @@
     ],
     "videoList": [
       {
-        "title": "登泰國際物流｜AI 職能提升班：兩天，36 位主管把 AI Agent 做出來",
-        "date": "2026-11-22",
-        "url": "https://www.youtube.com/watch?v=gJabiQt9Mvc"
+        "title": "AI 專案為什麼會死：三句話沒人敢講",
+        "date": "2026-11-29",
+        "url": "https://www.youtube.com/watch?v=I9obiQFCaHQ"
       },
       {
-        "title": "每個人都聽過百岳，卻不一定知道林文安｜那份名單是怎麼來的",
-        "date": "2026-11-16",
-        "url": "https://www.youtube.com/watch?v=gj2nUNsTCi8"
+        "title": "AI 的帳單：每一問都有價，你的企業浪費了多少",
+        "date": "2026-11-29",
+        "url": "https://www.youtube.com/watch?v=TLpbW4rM_Ro"
       },
       {
-        "title": "砍了一百年，長回來的是責任層｜組織層級的三種功能",
-        "date": "2026-11-15",
-        "url": "https://www.youtube.com/watch?v=z5QxsLUf1Hw"
+        "title": "AI 讀得到 SOP，讀不到「眉角」：隱性知識管理",
+        "date": "2026-11-29",
+        "url": "https://www.youtube.com/watch?v=rBoKPVHeJuM"
       }
     ],
     "latest": {
@@ -384,23 +388,15 @@
       },
       "newsletter": "🦞 榕賀觀點 第 37 期 — 2026-11-26",
       "video": {
-        "title": "登泰國際物流｜AI 職能提升班：兩天，36 位主管把 AI Agent 做出來",
-        "date": "2026-11-22",
-        "url": "https://www.youtube.com/watch?v=gJabiQt9Mvc"
+        "title": "AI 專案為什麼會死：三句話沒人敢講",
+        "date": "2026-11-29",
+        "url": "https://www.youtube.com/watch?v=I9obiQFCaHQ"
       },
       "insight": "2026-W48.md"
     }
   },
   "health": {
     "days": [
-      {
-        "date": "2026-10-30",
-        "online": 18,
-        "total": 18,
-        "status": "warning",
-        "disk": 83,
-        "restarts": 33
-      },
       {
         "date": "2026-10-31",
         "online": 18,
@@ -410,9 +406,9 @@
         "restarts": 35
       }
     ],
-    "checks": 36,
-    "online": 36,
-    "warningDays": 1,
+    "checks": 18,
+    "online": 18,
+    "warningDays": 0,
     "maxDisk": 83,
     "live": [
       {
@@ -420,7 +416,7 @@
         "url": "https://rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.04
+        "seconds": 0.05
       },
       {
         "name": "第二大腦",
@@ -434,31 +430,31 @@
         "url": "https://ai.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.07
+        "seconds": 0.06
       },
       {
         "name": "職能評測",
         "url": "https://assess.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.04
+        "seconds": 0.03
       },
       {
         "name": "n8n 自動化",
         "url": "https://n8n.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.06
+        "seconds": 0.04
       },
       {
         "name": "管理後台",
         "url": "https://admin.rong-rise.com/",
         "code": "401",
         "ok": true,
-        "seconds": 0.04
+        "seconds": 0.03
       }
     ],
-    "liveAt": "2026-11-30 00:30 UTC"
+    "liveAt": "2026-12-01 00:30 UTC"
   },
   "schedule": {
     "incidents30d": 8,
@@ -477,7 +473,7 @@
     ],
     "executions": 1001,
     "executionsOk": 1000,
-    "executionsFrom": "2026-11-29T12:33:13",
+    "executionsFrom": "2026-11-30T12:33:13",
     "incidents": [
       {
         "job": "580906dd60f2",
@@ -800,18 +796,18 @@
         "error": "Script exited with code 1"
       }
     ],
-    "jobs": 99,
-    "jobsEnabled": 87
+    "jobs": 97,
+    "jobsEnabled": 86
   },
   "management": {
-    "days": 57,
-    "medianOnline": 42.1,
+    "days": 58,
+    "medianOnline": 42.0,
     "experimentMedian": 37.1,
-    "avgOnline": 49.1,
-    "totalHours": 46.6,
-    "medianVisits": 15,
+    "avgOnline": 48.7,
+    "totalHours": 47.0,
+    "medianVisits": 15.0,
     "perVisit": 2.9,
-    "daysUnder30": 16,
+    "daysUnder30": 17,
     "daily": [
       {
         "date": "2026-10-03",
@@ -1097,6 +1093,11 @@
         "date": "2026-11-28",
         "min": 28.1,
         "visits": 13
+      },
+      {
+        "date": "2026-11-29",
+        "min": 26.5,
+        "visits": 14
       }
     ]
   },
@@ -1104,8 +1105,8 @@
     "subscribers": 23,
     "confirmed": 15,
     "pending": 6,
-    "views": 1357,
-    "channelSubscribers": 19
+    "views": 1344,
+    "channelSubscribers": 20
   },
   "rework": {
     "period": "近 30 天（重工帳本 state/rework_log.jsonl）",
