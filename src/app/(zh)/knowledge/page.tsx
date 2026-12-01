@@ -23,6 +23,15 @@ const categories = ["全部", "AI 轉型", "管理心理學", "課程設計", "�
 
 const articles: Article[] = [
   {
+    slug: "human-authored-label",
+    cat: "AI 轉型",
+    title: "「人做的」開始有價了：劍橋年度字選 human、作家協會發「Human Authored」標章",
+    date: "2026-12-01",
+    readTime: "8 分鐘",
+    excerpt: "劍橋把 2026 年度字選成 human，作家協會推出「Human Authored」標章。當成品再也看不出來源，「人做的」開始從道德訴求變成交易條件——企業的正確順序，是先畫界線，再放 AI。",
+    tags: ["AI 轉型", "信任", "人機分工", "界線"],
+  },
+  {
     slug: "change-your-measuring-stick",
     cat: "策略管理",
     title: "華碩連幾百元小單都接，靠的不是 AI，是換一把尺",

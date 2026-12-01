@@ -1,6 +1,15 @@
 {
   "news": [
     {
+      "id": "n74",
+      "date": "2026-12-01",
+      "category": "資源",
+      "title": "「人做的」開始有價了：劍橋年度字選 human、作家協會發「Human Authored」標章",
+      "summary": "劍橋把 2026 年度字選成 human，作家協會推出「Human Authored」標章。當成品再也看不出來源，「人做的」開始從道德訴求變成交易條件——企業的正確順序，是先畫界線，再放 AI。",
+      "link": "/knowledge/human-authored-label",
+      "isNew": true
+    },
+    {
       "id": "n73",
       "date": "2026-11-24",
       "category": "資源",
@@ -25,7 +34,7 @@
       "title": "供應商掏 260 億美元投資自己的客戶：AI 的成長，有多少是彼此投資撐起來的？",
       "summary": "Anthropic 上市，7 家供應商認購 260 億美元，錢再流回去買算力。IMF 統計 14 件循環交易，台積電卻兩邊都押。成長有多少是互相投資撐起來的？中小企業該把預算從「如期」改成「可能遞延」、押結構不押贏家。",
       "link": "/knowledge/suppliers-invest-in-their-own-customer",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "n70",
