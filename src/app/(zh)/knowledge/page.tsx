@@ -23,6 +23,15 @@ const categories = ["全部", "AI 轉型", "管理心理學", "課程設計", "�
 
 const articles: Article[] = [
   {
+    slug: "algorithmic-fairness-four-layers",
+    cat: "管理心理學",
+    title: "公開規則為什麼沒有用：員工要的是有人回答他那一次",
+    date: "2026-12-01",
+    readTime: "8 分鐘",
+    excerpt: "企業把排班、派工、考績交給演算法，員工不服的往往不是分數，而是沒有人回答為什麼。234 人的實驗顯示，公開規則修不好公平感；四層公平裡，最常被漏掉的是「有人針對你說明」這一層。",
+    tags: ["管理心理學", "演算法管理", "組織公平", "AI 導入"],
+  },
+  {
     slug: "human-authored-label",
     cat: "AI 轉型",
     title: "「人做的」開始有價了：劍橋年度字選 human、作家協會發「Human Authored」標章",
