@@ -1,0 +1,34 @@
+<!-- @dsCard height=288 -->
+<link rel="stylesheet" href="../../tokens/tokens.css">
+<link rel="stylesheet" href="../bundle.css">
+<style>
+  .cv{position:relative;width:960px;height:288px;background:var(--surface);overflow:hidden}
+  .cv svg{position:absolute;inset:0}
+  .cn{fill:var(--brand-green)} .tk{fill:var(--brand-green)} .s{fill:var(--brand-sprout)}
+  .rt{fill:none;stroke:var(--brand-gold);stroke-width:8;stroke-linecap:round}
+  .gd{fill:var(--brand-gold)} .m{fill:var(--brand-midnight)}
+  [data-theme="dark"] .cn,[data-theme="dark"] .tk{fill:var(--on-dark)}
+  [data-theme="dark"] .m{fill:var(--border-strong)}
+  .t{position:absolute;left:48px;bottom:48px;max-width:420px}
+  .t h1{margin:0;font-size:84px;line-height:1;font-weight:700;color:var(--heading)}
+  .t p{margin:var(--space-4) 0 0;font-size:14px;color:var(--ink-muted)}
+</style>
+<div class="cv">
+  <svg width="960" height="288" viewBox="0 0 960 288" aria-hidden="true">
+    <!-- blocks: brand-green canopy + trunk, brand-gold ground band, brand-midnight slab, brand-sprout disc
+         arrangement: one wide canopy slab bleeding off the right edge, satellites below and above
+         pattern: banyan aerial roots as 5 gold rules (literal motif of the mark: roots = management pillars)
+         scales: space-8 / space-16 pitches, radius-pill for the band, disc r = space-8 -->
+    <rect class="m" x="864" y="0" width="96" height="96"/>
+    <g class="cn">
+      <circle cx="560" cy="108" r="56"/><circle cx="640" cy="72" r="72"/><circle cx="736" cy="56" r="80"/>
+      <circle cx="832" cy="72" r="72"/><circle cx="912" cy="108" r="56"/>
+      <rect x="504" y="96" width="480" height="64"/>
+    </g>
+    <path class="rt" d="M528 160V240 M568 160V208 M608 160V192 M864 160V208 M928 160V240"/>
+    <path class="tk" d="M712 160 C712 200 704 224 680 240 H792 C768 224 760 200 760 160 Z"/>
+    <rect class="gd" x="496" y="240" width="464" height="16" rx="8"/>
+    <circle class="s" cx="864" cy="32" r="32"/>
+  </svg>
+  <div class="t"><h1>榕耀管顧</h1><p>管理為本・AI 為用</p></div>
+</div>
