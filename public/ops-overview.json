@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-01T00:30:14Z",
+  "generatedAt": "2026-12-02T00:30:14Z",
   "periods": {
-    "content": "累計至 2026-12-01；近 30 天＝2026-11-01 起",
-    "health": "2026-10-31 ~ 2026-10-31（1 天）",
+    "content": "累計至 2026-12-02；近 30 天＝2026-11-02 起",
+    "health": "無",
     "schedule": "事故統計近 30 天；執行紀錄為資料庫保留區間",
-    "management": "2026-10-03 ~ 2026-11-29（58 天）"
+    "management": "2026-10-03 ~ 2026-11-30（59 天）"
   },
   "headline": [
     {
@@ -12,41 +12,41 @@
       "label": "內容產出",
       "value": 110,
       "unit": "篇文章",
-      "note": "近 30 天新增 11 篇"
+      "note": "近 30 天新增 13 篇"
     },
     {
       "key": "uptime",
       "label": "服務可用率",
-      "value": 100.0,
+      "value": 0,
       "unit": "%",
-      "note": "1 天 × 18 個服務，18/18 次在線"
+      "note": "0 天 × 0 個服務，0/0 次在線"
     },
     {
       "key": "incidents",
       "label": "未結事故",
-      "value": 0,
+      "value": 1,
       "unit": "件",
-      "note": "近 30 天 8 筆告警，涉及 5 支排程"
+      "note": "近 30 天 8 筆告警，涉及 7 支排程"
     },
     {
       "key": "attention",
       "label": "每天在場",
-      "value": 42.0,
+      "value": 42.1,
       "unit": "分鐘（中位數）",
-      "note": "實驗期 37.1 分；17/58 天達標"
+      "note": "實驗期 37.1 分；17/59 天達標"
     }
   ],
   "content": {
     "articles": 110,
-    "articles30d": 11,
-    "newsletters": 37,
+    "articles30d": 13,
+    "newsletters": 38,
     "videos": 38,
     "videos30d": 3,
     "igCards": 58,
-    "socialPosts": 98,
-    "scanDays": 163,
-    "competitorReports": 162,
-    "insights": 22,
+    "socialPosts": 100,
+    "scanDays": 164,
+    "competitorReports": 163,
+    "insights": 23,
     "monthly": [
       {
         "month": "2026-05",
@@ -78,10 +78,24 @@
       },
       {
         "month": "2026-12",
-        "count": 0
+        "count": 2
       }
     ],
     "articleList": [
+      {
+        "date": "2026-12-01",
+        "title": "公開規則為什麼沒有用：員工要的是有人回答他那一次",
+        "slug": "algorithmic-fairness-four-layers",
+        "url": "/knowledge/algorithmic-fairness-four-layers",
+        "cat": "管理心理學"
+      },
+      {
+        "date": "2026-12-01",
+        "title": "「人做的」開始有價了：劍橋年度字選 human、作家協會發「Human Authored」標章",
+        "slug": "human-authored-label",
+        "url": "/knowledge/human-authored-label",
+        "cat": "AI 轉型"
+      },
       {
         "date": "2026-11-24",
         "title": "華碩連幾百元小單都接，靠的不是 AI，是換一把尺",
@@ -347,20 +361,6 @@
         "slug": "training-replication-gap",
         "url": "/knowledge/training-replication-gap",
         "cat": "人才策略"
-      },
-      {
-        "date": "2026-09-14",
-        "title": "管不好人，就管不好 AI：當管理層的大腦還留在十九世紀",
-        "slug": "management-gap-2-ai-era",
-        "url": "/knowledge/management-gap-2-ai-era",
-        "cat": "管理心理學"
-      },
-      {
-        "date": "2026-09-12",
-        "title": "政府一句話，就能關掉你正在用的 AI：企業的模型主權四階",
-        "slug": "anthropic-fable-5-us-government-ban",
-        "url": "/knowledge/anthropic-fable-5-us-government-ban",
-        "cat": "AI 轉型"
       }
     ],
     "videoList": [
@@ -386,65 +386,56 @@
         "date": "2026-11-24",
         "url": "/knowledge/change-your-measuring-stick"
       },
-      "newsletter": "🦞 榕賀觀點 第 37 期 — 2026-11-26",
+      "newsletter": "🦞 榕賀觀點 第 38 期 — 2026-12-01",
       "video": {
         "title": "AI 專案為什麼會死：三句話沒人敢講",
         "date": "2026-11-29",
         "url": "https://www.youtube.com/watch?v=I9obiQFCaHQ"
       },
-      "insight": "2026-W48.md"
+      "insight": "2026-W49.md"
     }
   },
   "health": {
-    "days": [
-      {
-        "date": "2026-10-31",
-        "online": 18,
-        "total": 18,
-        "status": "ok",
-        "disk": 83,
-        "restarts": 35
-      }
-    ],
-    "checks": 18,
-    "online": 18,
+    "days": [],
+    "checks": 0,
+    "online": 0,
     "warningDays": 0,
-    "maxDisk": 83,
+    "maxDisk": 0,
     "live": [
       {
         "name": "官網",
         "url": "https://rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.05
+        "seconds": 0.04
       },
       {
         "name": "第二大腦",
         "url": "https://brain.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.15
+        "seconds": 0.14
       },
       {
         "name": "AI 落地頁",
         "url": "https://ai.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.06
+        "seconds": 0.09
       },
       {
         "name": "職能評測",
         "url": "https://assess.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.03
+        "seconds": 0.04
       },
       {
         "name": "n8n 自動化",
         "url": "https://n8n.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.04
+        "seconds": 0.06
       },
       {
         "name": "管理後台",
@@ -454,27 +445,47 @@
         "seconds": 0.03
       }
     ],
-    "liveAt": "2026-12-01 00:30 UTC"
+    "liveAt": "2026-12-02 00:30 UTC"
   },
   "schedule": {
     "incidents30d": 8,
-    "incidentJobs": 5,
+    "incidentJobs": 7,
     "incidentDays": 5,
-    "open": 0,
+    "open": 1,
     "types": [
       {
         "type": "script",
-        "count": 6
+        "count": 5
+      },
+      {
+        "type": "agent",
+        "count": 2
       },
       {
         "type": "timeout",
-        "count": 2
+        "count": 1
       }
     ],
-    "executions": 1001,
-    "executionsOk": 1000,
-    "executionsFrom": "2026-11-30T12:33:13",
+    "executions": 1002,
+    "executionsOk": 999,
+    "executionsFrom": "2026-12-01T12:33:13",
     "incidents": [
+      {
+        "job": "633f2cb922d3",
+        "type": "agent",
+        "state": "resolved",
+        "first": "2026-12-01 13:00",
+        "closed": "2026-12-01 14:24",
+        "error": "RuntimeError: HTTP 400: Model kimi-k2.7-code isn't included in OpenCode Go. See the models it includes at http"
+      },
+      {
+        "job": "3dcc66602635",
+        "type": "agent",
+        "state": "alerted",
+        "first": "2026-12-01 10:15",
+        "closed": "",
+        "error": "RuntimeError: HTTP 400: Model kimi-k2.7-code isn't included in OpenCode Go. See the models it includes at http"
+      },
       {
         "job": "580906dd60f2",
         "type": "script",
@@ -778,34 +789,18 @@
         "first": "2026-10-04 06:00",
         "closed": "2026-10-05 06:00",
         "error": "Script exited with code 1"
-      },
-      {
-        "job": "3a081fa5350c",
-        "type": "script",
-        "state": "closed",
-        "first": "2026-09-28 06:00",
-        "closed": "2026-09-28 12:13",
-        "error": "Script exited with code 1"
-      },
-      {
-        "job": "eaad6d01d85d",
-        "type": "script",
-        "state": "closed",
-        "first": "2026-09-28 02:00",
-        "closed": "2026-09-28 12:13",
-        "error": "Script exited with code 1"
       }
     ],
     "jobs": 97,
-    "jobsEnabled": 86
+    "jobsEnabled": 87
   },
   "management": {
-    "days": 58,
-    "medianOnline": 42.0,
+    "days": 59,
+    "medianOnline": 42.1,
     "experimentMedian": 37.1,
     "avgOnline": 48.7,
-    "totalHours": 47.0,
-    "medianVisits": 15.0,
+    "totalHours": 47.9,
+    "medianVisits": 15,
     "perVisit": 2.9,
     "daysUnder30": 17,
     "daily": [
@@ -1098,6 +1093,11 @@
         "date": "2026-11-29",
         "min": 26.5,
         "visits": 14
+      },
+      {
+        "date": "2026-11-30",
+        "min": 48.0,
+        "visits": 20
       }
     ]
   },
@@ -1105,7 +1105,7 @@
     "subscribers": 23,
     "confirmed": 15,
     "pending": 6,
-    "views": 1344,
+    "views": 1416,
     "channelSubscribers": 20
   },
   "rework": {
