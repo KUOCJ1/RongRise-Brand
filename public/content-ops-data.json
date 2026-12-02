@@ -1,32 +1,27 @@
 {
- "generatedAt": "2026-12-01T05:20:31Z",
+ "generatedAt": "2026-12-02T05:20:43Z",
  "engine": {
   "name": "小哈內容引擎",
   "startDate": "2026-05-31",
-  "daysRunning": 185
+  "daysRunning": 186
  },
  "stats": {
-  "scanDays": 164,
-  "weekArticles": 78,
-  "articles": 110,
-  "newsItems": 73,
+  "scanDays": 165,
+  "weekArticles": 80,
+  "articles": 112,
+  "newsItems": 75,
   "newsletterIssues": 38,
   "subscribers": 23,
   "confirmedSubscribers": 15,
-  "videos": 38,
-  "views": 1416,
+  "videos": 40,
+  "views": 1423,
   "channelSubscribers": 20,
   "insights": 23,
-  "socialPosts": 100,
+  "socialPosts": 101,
   "igCards": 58,
-  "competitorReports": 163
+  "competitorReports": 164
  },
  "activity": [
-  {
-   "date": "2026-11-25",
-   "count": 10,
-   "topics": []
-  },
   {
    "date": "2026-11-26",
    "count": 12,
@@ -56,52 +51,57 @@
    "date": "2026-12-01",
    "count": 11,
    "topics": []
+  },
+  {
+   "date": "2026-12-02",
+   "count": 12,
+   "topics": []
   }
  ],
  "latest": {
   "article": {
-   "title": "華碩連幾百元小單都接，靠的不是 AI，是換一把尺",
-   "date": "2026-11-24",
-   "url": "/knowledge/change-your-measuring-stick"
+   "title": "公開規則為什麼沒有用：員工要的是有人回答他那一次",
+   "date": "2026-12-01",
+   "url": "/knowledge/algorithmic-fairness-four-layers"
   },
   "newsletter": "🦞 榕賀觀點 第 38 期 — 2026-12-01",
   "video": {
-   "title": "AI 專案為什麼會死：三句話沒人敢講",
-   "date": "2026-11-29",
-   "url": "https://www.youtube.com/watch?v=I9obiQFCaHQ"
+   "title": "AI 轉型不是導入，是重寫一條產線",
+   "date": "2026-12-01",
+   "url": "https://www.youtube.com/watch?v=vBCvcyChGCw"
   },
   "insight": "2026-W49.md"
  },
  "trends": [
   {
-   "keyword": "組織與管理",
-   "icon": "🏢",
-   "count": 40,
-   "momentum": "up"
-  },
-  {
    "keyword": "人力資源",
    "icon": "📋",
-   "count": 37,
+   "count": 36,
+   "momentum": "flat"
+  },
+  {
+   "keyword": "組織與管理",
+   "icon": "🏢",
+   "count": 35,
    "momentum": "flat"
   },
   {
    "keyword": "晶片與算力",
    "icon": "🔩",
-   "count": 29,
-   "momentum": "flat"
+   "count": 26,
+   "momentum": "down"
   },
   {
    "keyword": "成本與投資",
    "icon": "💰",
-   "count": 25,
+   "count": 23,
    "momentum": "flat"
   },
   {
-   "keyword": "企業導入",
-   "icon": "🚀",
-   "count": 18,
-   "momentum": "up"
+   "keyword": "治理與法規",
+   "icon": "⚖️",
+   "count": 15,
+   "momentum": "flat"
   }
  ]
 }
