@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-02T00:30:14Z",
+  "generatedAt": "2026-12-03T00:30:14Z",
   "periods": {
-    "content": "累計至 2026-12-02；近 30 天＝2026-11-02 起",
+    "content": "累計至 2026-12-03；近 30 天＝2026-11-03 起",
     "health": "無",
     "schedule": "事故統計近 30 天；執行紀錄為資料庫保留區間",
-    "management": "2026-10-03 ~ 2026-11-30（59 天）"
+    "management": "2026-10-03 ~ 2026-12-01（60 天）"
   },
   "headline": [
     {
       "key": "content",
       "label": "內容產出",
-      "value": 110,
+      "value": 112,
       "unit": "篇文章",
       "note": "近 30 天新增 13 篇"
     },
@@ -26,26 +26,26 @@
       "label": "未結事故",
       "value": 1,
       "unit": "件",
-      "note": "近 30 天 8 筆告警，涉及 7 支排程"
+      "note": "近 30 天 6 筆告警，涉及 6 支排程"
     },
     {
       "key": "attention",
       "label": "每天在場",
       "value": 42.1,
       "unit": "分鐘（中位數）",
-      "note": "實驗期 37.1 分；17/59 天達標"
+      "note": "實驗期 37.1 分；17/60 天達標"
     }
   ],
   "content": {
-    "articles": 110,
+    "articles": 112,
     "articles30d": 13,
     "newsletters": 38,
-    "videos": 38,
+    "videos": 40,
     "videos30d": 3,
     "igCards": 58,
-    "socialPosts": 100,
-    "scanDays": 164,
-    "competitorReports": 163,
+    "socialPosts": 101,
+    "scanDays": 165,
+    "competitorReports": 164,
     "insights": 23,
     "monthly": [
       {
@@ -365,32 +365,32 @@
     ],
     "videoList": [
       {
-        "title": "AI 專案為什麼會死：三句話沒人敢講",
-        "date": "2026-11-29",
-        "url": "https://www.youtube.com/watch?v=I9obiQFCaHQ"
+        "title": "AI 轉型不是導入，是重寫一條產線",
+        "date": "2026-12-01",
+        "url": "https://www.youtube.com/watch?v=vBCvcyChGCw"
       },
       {
-        "title": "AI 的帳單：每一問都有價，你的企業浪費了多少",
-        "date": "2026-11-29",
-        "url": "https://www.youtube.com/watch?v=TLpbW4rM_Ro"
+        "title": "AI 客服三步：先分類，再建知識庫，最後把門檻寫死",
+        "date": "2026-12-01",
+        "url": "https://www.youtube.com/watch?v=HXGcnmiRRd8"
       },
       {
-        "title": "AI 讀得到 SOP，讀不到「眉角」：隱性知識管理",
-        "date": "2026-11-29",
-        "url": "https://www.youtube.com/watch?v=rBoKPVHeJuM"
+        "title": "94% 在投，5% 賺到：你的 AI 停在哪一層？",
+        "date": "2026-12-01",
+        "url": "https://www.youtube.com/watch?v=5LDDvua706w"
       }
     ],
     "latest": {
       "article": {
-        "title": "華碩連幾百元小單都接，靠的不是 AI，是換一把尺",
-        "date": "2026-11-24",
-        "url": "/knowledge/change-your-measuring-stick"
+        "title": "公開規則為什麼沒有用：員工要的是有人回答他那一次",
+        "date": "2026-12-01",
+        "url": "/knowledge/algorithmic-fairness-four-layers"
       },
       "newsletter": "🦞 榕賀觀點 第 38 期 — 2026-12-01",
       "video": {
-        "title": "AI 專案為什麼會死：三句話沒人敢講",
-        "date": "2026-11-29",
-        "url": "https://www.youtube.com/watch?v=I9obiQFCaHQ"
+        "title": "AI 轉型不是導入，是重寫一條產線",
+        "date": "2026-12-01",
+        "url": "https://www.youtube.com/watch?v=vBCvcyChGCw"
       },
       "insight": "2026-W49.md"
     }
@@ -407,7 +407,7 @@
         "url": "https://rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.04
+        "seconds": 0.1
       },
       {
         "name": "第二大腦",
@@ -421,21 +421,21 @@
         "url": "https://ai.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.09
+        "seconds": 0.05
       },
       {
         "name": "職能評測",
         "url": "https://assess.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.04
+        "seconds": 0.05
       },
       {
         "name": "n8n 自動化",
         "url": "https://n8n.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.06
+        "seconds": 0.03
       },
       {
         "name": "管理後台",
@@ -445,17 +445,17 @@
         "seconds": 0.03
       }
     ],
-    "liveAt": "2026-12-02 00:30 UTC"
+    "liveAt": "2026-12-03 00:30 UTC"
   },
   "schedule": {
-    "incidents30d": 8,
-    "incidentJobs": 7,
-    "incidentDays": 5,
+    "incidents30d": 6,
+    "incidentJobs": 6,
+    "incidentDays": 4,
     "open": 1,
     "types": [
       {
         "type": "script",
-        "count": 5
+        "count": 3
       },
       {
         "type": "agent",
@@ -466,9 +466,9 @@
         "count": 1
       }
     ],
-    "executions": 1002,
-    "executionsOk": 999,
-    "executionsFrom": "2026-12-01T12:33:13",
+    "executions": 1001,
+    "executionsOk": 1000,
+    "executionsFrom": "2026-12-02T12:20:13",
     "incidents": [
       {
         "job": "633f2cb922d3",
@@ -791,17 +791,17 @@
         "error": "Script exited with code 1"
       }
     ],
-    "jobs": 97,
+    "jobs": 96,
     "jobsEnabled": 87
   },
   "management": {
-    "days": 59,
+    "days": 60,
     "medianOnline": 42.1,
     "experimentMedian": 37.1,
-    "avgOnline": 48.7,
-    "totalHours": 47.9,
-    "medianVisits": 15,
-    "perVisit": 2.9,
+    "avgOnline": 48.6,
+    "totalHours": 48.6,
+    "medianVisits": 15.5,
+    "perVisit": 2.8,
     "daysUnder30": 17,
     "daily": [
       {
@@ -1098,6 +1098,11 @@
         "date": "2026-11-30",
         "min": 48.0,
         "visits": 20
+      },
+      {
+        "date": "2026-12-01",
+        "min": 43.4,
+        "visits": 19
       }
     ]
   },
@@ -1105,7 +1110,7 @@
     "subscribers": 23,
     "confirmed": 15,
     "pending": 6,
-    "views": 1416,
+    "views": 1423,
     "channelSubscribers": 20
   },
   "rework": {
