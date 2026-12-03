@@ -1,32 +1,27 @@
 {
- "generatedAt": "2026-12-02T05:20:43Z",
+ "generatedAt": "2026-12-03T05:20:27Z",
  "engine": {
   "name": "小哈內容引擎",
   "startDate": "2026-05-31",
-  "daysRunning": 186
+  "daysRunning": 187
  },
  "stats": {
-  "scanDays": 165,
-  "weekArticles": 80,
+  "scanDays": 166,
+  "weekArticles": 78,
   "articles": 112,
   "newsItems": 75,
   "newsletterIssues": 38,
   "subscribers": 23,
   "confirmedSubscribers": 15,
   "videos": 40,
-  "views": 1423,
+  "views": 1436,
   "channelSubscribers": 20,
   "insights": 23,
-  "socialPosts": 101,
+  "socialPosts": 102,
   "igCards": 58,
-  "competitorReports": 164
+  "competitorReports": 165
  },
  "activity": [
-  {
-   "date": "2026-11-26",
-   "count": 12,
-   "topics": []
-  },
   {
    "date": "2026-11-27",
    "count": 12,
@@ -56,6 +51,11 @@
    "date": "2026-12-02",
    "count": 12,
    "topics": []
+  },
+  {
+   "date": "2026-12-03",
+   "count": 10,
+   "topics": []
   }
  ],
  "latest": {
@@ -76,14 +76,14 @@
   {
    "keyword": "人力資源",
    "icon": "📋",
-   "count": 36,
+   "count": 38,
    "momentum": "flat"
   },
   {
    "keyword": "組織與管理",
    "icon": "🏢",
-   "count": 35,
-   "momentum": "flat"
+   "count": 31,
+   "momentum": "down"
   },
   {
    "keyword": "晶片與算力",
@@ -100,7 +100,7 @@
   {
    "keyword": "治理與法規",
    "icon": "⚖️",
-   "count": 15,
+   "count": 16,
    "momentum": "flat"
   }
  ]
