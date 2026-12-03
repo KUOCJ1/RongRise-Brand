@@ -23,6 +23,15 @@ const categories = ["全部", "AI 轉型", "管理心理學", "課程設計", "�
 
 const articles: Article[] = [
   {
+    slug: "nvidia-governance-credit-downgrade",
+    cat: "策略管理",
+    title: "S&P 盯上輝達的「一個人說了算」：你的接班計畫，現在會影響你的借錢利率",
+    date: "2026-12-03",
+    readTime: "8 分鐘",
+    excerpt: "標準普爾把輝達的 AA 評等放進降級觀察名單，理由不是財務表現，而是執行長監督薄弱、缺乏接班計畫。接班問題第一次被信用評等標價，變成借貸成本，這套算法對台灣中小企業同樣適用。",
+    tags: ["接班計畫", "公司治理", "信用評等"],
+  },
+  {
     slug: "algorithmic-fairness-four-layers",
     cat: "管理心理學",
     title: "公開規則為什麼沒有用：員工要的是有人回答他那一次",

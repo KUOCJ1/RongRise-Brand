@@ -1,6 +1,15 @@
 {
   "news": [
     {
+      "id": "n76",
+      "date": "2026-12-03",
+      "category": "資源",
+      "title": "S&P 盯上輝達的「一個人說了算」：你的接班計畫，現在會影響你的借錢利率",
+      "summary": "S&P 把輝達放進降級觀察名單，理由不是財務、是治理與接班。接班問題第一次被信用評等標價，變成借貸成本。",
+      "link": "/knowledge/nvidia-governance-credit-downgrade",
+      "isNew": true
+    },
+    {
       "id": "n75",
       "date": "2026-12-01",
       "category": "資源",
@@ -25,7 +34,7 @@
       "title": "華碩連幾百元小單都接，靠的不是 AI，是換一把尺",
       "summary": "華碩用 AI 攤平前期成本後，連幾百元小單都接；關鍵不是 AI，是換掉衡量生意的尺：從單筆成交改看客戶終身價值。哈佛商業評論、公平會、哈佛商學院都指向同一個判斷。",
       "link": "/knowledge/change-your-measuring-stick",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "n72",
