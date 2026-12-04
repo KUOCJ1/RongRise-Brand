@@ -1,32 +1,27 @@
 {
- "generatedAt": "2026-12-03T05:20:27Z",
+ "generatedAt": "2026-12-04T05:20:23Z",
  "engine": {
   "name": "小哈內容引擎",
   "startDate": "2026-05-31",
-  "daysRunning": 187
+  "daysRunning": 188
  },
  "stats": {
-  "scanDays": 166,
+  "scanDays": 167,
   "weekArticles": 78,
-  "articles": 112,
-  "newsItems": 75,
-  "newsletterIssues": 38,
+  "articles": 113,
+  "newsItems": 76,
+  "newsletterIssues": 39,
   "subscribers": 23,
   "confirmedSubscribers": 15,
-  "videos": 40,
-  "views": 1436,
+  "videos": 42,
+  "views": 1443,
   "channelSubscribers": 20,
   "insights": 23,
-  "socialPosts": 102,
+  "socialPosts": 103,
   "igCards": 58,
-  "competitorReports": 165
+  "competitorReports": 166
  },
  "activity": [
-  {
-   "date": "2026-11-27",
-   "count": 12,
-   "topics": []
-  },
   {
    "date": "2026-11-28",
    "count": 12,
@@ -56,15 +51,20 @@
    "date": "2026-12-03",
    "count": 10,
    "topics": []
+  },
+  {
+   "date": "2026-12-04",
+   "count": 12,
+   "topics": []
   }
  ],
  "latest": {
   "article": {
-   "title": "公開規則為什麼沒有用：員工要的是有人回答他那一次",
-   "date": "2026-12-01",
-   "url": "/knowledge/algorithmic-fairness-four-layers"
+   "title": "S&P 盯上輝達的「一個人說了算」：你的接班計畫，現在會影響你的借錢利率",
+   "date": "2026-12-03",
+   "url": "/knowledge/nvidia-governance-credit-downgrade"
   },
-  "newsletter": "🦞 榕賀觀點 第 38 期 — 2026-12-01",
+  "newsletter": "🦞 榕賀觀點 第 39 期 — 2026-12-03",
   "video": {
    "title": "AI 轉型不是導入，是重寫一條產線",
    "date": "2026-12-01",
@@ -82,7 +82,7 @@
   {
    "keyword": "組織與管理",
    "icon": "🏢",
-   "count": 31,
+   "count": 29,
    "momentum": "down"
   },
   {
@@ -94,8 +94,8 @@
   {
    "keyword": "成本與投資",
    "icon": "💰",
-   "count": 23,
-   "momentum": "flat"
+   "count": 22,
+   "momentum": "down"
   },
   {
    "keyword": "治理與法規",
