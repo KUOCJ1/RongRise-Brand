@@ -1,6 +1,7 @@
 "use client";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { useEffect, useState } from "react";
 import {
   Activity,
   Brain,
@@ -10,8 +11,10 @@ import {
   LayoutDashboard,
   LineChart,
   Mail,
+  Menu,
   Search,
   Smartphone,
+  X,
   Youtube,
 } from "lucide-react";
 
@@ -33,11 +36,28 @@ const EXTERNAL = [
 
 export default function Sidebar() {
   const pathname = usePathname();
+  const [open, setOpen] = useState(false);
+
+  // 換頁就收起（手機）
+  useEffect(() => {
+    setOpen(false);
+  }, [pathname]);
+
   return (
-    <aside className="sidebar">
+    <aside className={open ? "sidebar nav-open" : "sidebar"}>
       <div className="brand">
         <span className="brand-dot" />
         榕耀 Admin
+        <button
+          type="button"
+          className="nav-toggle"
+          onClick={() => setOpen((v) => !v)}
+          aria-label={open ? "收起選單" : "展開選單"}
+          aria-expanded={open}
+        >
+          {open ? <X size={16} /> : <Menu size={16} />}
+          {open ? "收起" : "選單"}
+        </button>
       </div>
       <nav>
         {NAV.map(({ href, label, icon: Icon }) => (

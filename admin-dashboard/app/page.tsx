@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { Activity, Bot, Brain, HardDrive, Mail, Server } from "lucide-react";
 import { Issues, Kpi, Meter, PageHeader, SvcPill } from "./components/ui";
+import Upcoming from "./components/Upcoming";
 import { useDashboard, v } from "./components/useDashboard";
 
 export default function DashboardPage() {
@@ -27,6 +28,8 @@ export default function DashboardPage() {
       {err && <div className="error-box">{err}</div>}
 
       <Issues issues={data?.issues} />
+
+      <Upcoming />
 
       <div className="grid">
         <Kpi
