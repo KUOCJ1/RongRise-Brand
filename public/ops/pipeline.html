@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>發布排程 · 榕耀管顧</title>
+<style>
+  :root{
+    --bg:#F0EAE0; --card:#FFFDF8; --ink:#0D2B4E; --ink2:#3E3A35; --muted:#6B655D;
+    --line:#DCD3C4; --gold:#E8912A; --teal:#2EC4B6; --red:#C0392B; --amber:#A9611A;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+       font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+       -webkit-font-smoothing:antialiased;line-height:1.6;font-size:15px}
+  .wrap{max-width:1080px;margin:0 auto;padding:20px 16px 56px}
+
+  .kicker{font-size:11px;letter-spacing:.2em;color:var(--gold);font-weight:700}
+  h1{margin:6px 0 4px;font-size:26px;letter-spacing:-.01em}
+  .sub{color:var(--muted);font-size:13px}
+  .chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+  .chips a{font-size:13px;text-decoration:none;background:var(--card);border:1px solid var(--line);
+           border-radius:20px;padding:4px 12px;color:var(--ink2)}
+  .chips a.here{background:var(--ink);color:#fff;border-color:var(--ink)}
+
+  .alertbar{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0 0}
+  .alert{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--muted);
+         border-radius:10px;padding:11px 13px;font-size:14px;flex:1 1 280px}
+  .alert.red{border-left-color:var(--red);background:#FDF1EE}
+  .alert.amber{border-left-color:var(--amber);background:#FDF6EC}
+  .alert .tag{font-size:11px;font-weight:700;letter-spacing:.08em;color:var(--muted);display:block;margin-bottom:2px}
+  .alert b{font-weight:700}
+
+  h2{font-size:16px;margin:30px 0 10px;letter-spacing:.02em}
+  h2 span{color:var(--muted);font-weight:400;font-size:12.5px;margin-left:8px}
+
+  .chans{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:10px}
+  .chan{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+  .chan .top{display:flex;align-items:center;gap:7px;font-size:13.5px;font-weight:700}
+  .dot{width:8px;height:8px;border-radius:50%;flex:0 0 auto}
+  .badge{margin-left:auto;font-size:11.5px;font-weight:700;padding:1px 8px;border-radius:20px;
+         border:1px solid var(--line);color:var(--muted);white-space:nowrap}
+  .badge.ok{border-color:var(--teal);color:#177E74}
+  .badge.short{border-color:var(--amber);color:var(--amber)}
+  .badge.none{border-color:var(--red);color:var(--red);background:#FDF1EE}
+  .chan .big{font-size:26px;font-weight:800;line-height:1.2;margin:8px 0 0}
+  .chan .big small{font-size:13px;font-weight:600;color:var(--muted);margin-left:3px}
+  .chan .target{font-size:12.5px;color:var(--muted);margin-top:1px}
+  .bars{display:flex;align-items:flex-end;gap:5px;height:22px;margin-top:10px}
+  .bars i{display:block;width:100%;border-radius:3px 3px 0 0;background:#E4DBCD;height:3px}
+  .wklegend{display:flex;gap:5px;margin-top:4px;font-size:11.5px;color:#7A736A}
+  .wklegend span{width:100%;text-align:center}
+
+  .plan{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  .week{display:grid;grid-template-columns:150px 1fr;border-top:1px solid var(--line)}
+  .week:first-child{border-top:0}
+  .wk{padding:14px 16px;background:#F7F2E9;font-size:13px}
+  .wk b{display:block;font-size:14px}
+  .wk small{color:var(--muted);font-size:12px}
+  .days{padding:6px 10px}
+  .day{display:grid;grid-template-columns:70px 1fr;gap:8px;padding:8px 4px;border-radius:8px}
+  .day.today{background:#FFF6E4;box-shadow:inset 0 0 0 1px #EBD199}
+  .day .d{font-size:12.5px;color:var(--muted);padding-top:2px;white-space:nowrap}
+  .day .d b{color:var(--ink);font-size:14px}
+  .items{display:flex;flex-direction:column;gap:6px;min-width:0}
+  .item{display:flex;gap:8px;align-items:flex-start;font-size:14px;min-width:0}
+  .item .ch{font-size:11px;font-weight:700;border-radius:5px;padding:2px 6px;color:#fff;white-space:nowrap;flex:0 0 auto;margin-top:3px}
+  .item .t{flex:1;min-width:0}
+  .item .meta{display:block;font-size:11.5px;color:var(--muted);margin-top:1px}
+  .st{font-size:11px;border:1px solid var(--line);border-radius:20px;padding:1px 8px;color:var(--muted);white-space:nowrap;margin-top:3px;flex:0 0 auto}
+  .st.scheduled{border-color:#0A66C2;color:#0A66C2}
+  .st.published{border-color:#BEB6A9;color:#6B655D}
+  .st.draft{border-color:var(--gold);color:var(--amber);background:#FDF6EC}
+  .st.idea{border-color:#CDC4B6;color:#8A8177}
+  .weekempty{font-size:13px;color:#9A9186;padding:2px 6px}
+  .more{border:0;background:none;color:var(--ink);font-size:12.5px;text-decoration:underline;
+        text-underline-offset:3px;cursor:pointer;padding:6px 4px}
+
+  .backlog{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:10px}
+  .bl{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:14px}
+  .bl .head{display:flex;gap:8px;align-items:flex-start}
+  .bl p{margin:5px 0 0;color:var(--muted);font-size:12.5px}
+
+  .note{font-size:12.5px;color:var(--muted);margin-top:30px;border-top:1px solid var(--line);padding-top:14px;line-height:1.8}
+  .note code{background:#EFE8DC;padding:1px 5px;border-radius:4px;font-size:11.5px}
+
+  @media (max-width:700px){
+    .wrap{padding:16px 12px 44px}
+    h1{font-size:22px}
+    .chans{grid-template-columns:1fr 1fr;gap:8px}
+    .chan{padding:11px 12px}
+    .chan .big{font-size:23px}
+    .week{grid-template-columns:1fr}
+    .wk{padding:10px 14px;display:flex;gap:10px;align-items:baseline}
+    .wk b{display:inline}
+    .day{grid-template-columns:62px 1fr}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="kicker">CONTENT PIPELINE</div>
+    <h1>發布排程</h1>
+    <div class="sub" id="sub">載入中…</div>
+    <nav class="chips">
+      <a href="/ops/">營運總覽</a>
+      <a href="/content-ops/">內容引擎</a>
+      <a href="pipeline.html" class="here">發布排程</a>
+      <a href="pipeline.json">原始資料</a>
+    </nav>
+  </header>
+
+  <div class="alertbar" id="alerts"></div>
+
+  <h2>各頻道 <span>未來 28 天　左：已排／右：四週目標</span></h2>
+  <div class="chans" id="chans"></div>
+
+  <h2>四週排程 <span>計畫＋已排定＋已發</span></h2>
+  <div class="plan" id="plan"></div>
+
+  <h2>佇列 <span>還沒排日期的想法與草稿</span></h2>
+  <div class="backlog" id="backlog"></div>
+
+  <p class="note">
+    資料每小時重算。來源：計畫檔 <code>content-engine/pipeline/plan.json</code>（唯一真相來源）、
+    <code>linkedin_published.json</code>（實際發布）、<code>pending_batches.json</code>（每日 09:00 自動發的佇列）、
+    <code>cron/jobs.json</code>（一次性排程）。
+    要改排程就改 plan.json，再跑 <code>scripts/content_pipeline.py</code>。
+  </p>
+</div>
+
+<script>
+const STATUS = {published:"已發", scheduled:"已排定", approved:"已核准", planned:"計畫中", draft:"草稿", idea:"想法"};
+const $ = id => document.getElementById(id);
+function el(tag, cls, txt){ const e=document.createElement(tag); if(cls) e.className=cls; if(txt!=null) e.textContent=txt; return e; }
+
+fetch("pipeline.json", {cache:"no-store"}).then(r=>r.json()).then(d=>{
+  const chName = id => (d.channels.find(c=>c.id===id)||{}).name || id;
+  const chColor = id => (d.channels.find(c=>c.id===id)||{}).color || "#6B655D";
+  const target28 = c => Math.max(1, Math.round((c.weekly_target||0)*4));
+  const total28 = c => (c.weeks||[]).reduce((n,w)=>n+w.count,0);
+
+  $("sub").textContent = `${d.horizon.start} → ${d.horizon.end}　·　更新 ${d.generated_at}`;
+
+  // ---- 警示：缺口合併成一張
+  const ab = $("alerts");
+  const gaps = d.channels.filter(c=>c.gap);
+  const rest = d.alerts.filter(a=>!(a.level==="amber" && /未來 14 天沒有任何排程/.test(a.msg)));
+  if(gaps.length){
+    const box = el("div","alert amber");
+    box.appendChild(el("span","tag","缺口"));
+    box.appendChild(document.createTextNode(`${gaps.length} 個頻道未來 14 天沒有排程`));
+    gaps.forEach(c=>{
+      const line = el("div", null, `${c.name}：四週目標 ${target28(c)} 篇，目前 0 篇`);
+      line.style.marginTop = "4px";
+      box.appendChild(line);
+    });
+    ab.appendChild(box);
+  }
+  rest.forEach(a=>{
+    const box = el("div","alert "+(a.level||""));
+    box.appendChild(el("span","tag", a.level==="red"?"撞期":a.level==="amber"?"要注意":"提醒"));
+    box.appendChild(document.createTextNode(a.msg));
+    ab.appendChild(box);
+  });
+  if(!ab.children.length) ab.appendChild(el("div","alert","沒有偵測到撞期或缺口。"));
+
+  // ---- 頻道卡
+  const chans = $("chans");
+  d.channels.forEach(c=>{
+    const t28 = target28(c), done = total28(c), gap = Math.max(0, t28 - done);
+    const card = el("div","chan");
+
+    const top = el("div","top");
+    const dot = el("span","dot"); dot.style.background = c.color; top.appendChild(dot);
+    top.appendChild(document.createTextNode(c.name));
+    const bd = el("span","badge", done===0 ? "無排程" : gap>0 ? `缺 ${gap} 篇` : "達標");
+    bd.classList.add(done===0 ? "none" : gap>0 ? "short" : "ok");
+    top.appendChild(bd); card.appendChild(top);
+
+    const big = el("div","big");
+    big.appendChild(document.createTextNode(done));
+    big.appendChild(el("small", null, ` / ${t28} 篇`));
+    card.appendChild(big);
+    card.appendChild(el("div","target", (c.weekly_target >= 1 ? `每週 ${c.weekly_target} 篇` : `每兩週 ${Math.round(c.weekly_target*2)} 篇`) + "，四週為一期"));
+
+    const bars = el("div","bars");
+    const max = Math.max(1, ...c.weeks.map(w=>w.count), c.weekly_target||1);
+    c.weeks.forEach(w=>{
+      const b = el("i");
+      if(w.count>0){ b.style.height = Math.max(5, Math.round(w.count/max*22)) + "px"; b.style.background = c.color; }
+      b.title = `${w.label}：${w.count} 篇`;
+      bars.appendChild(b);
+    });
+    card.appendChild(bars);
+    const lg = el("div","wklegend");
+    lg.title = "四段＝四週";
+    c.weeks.forEach(w=> lg.appendChild(el("span", null, w.label.split("–")[0])));
+    card.appendChild(lg);
+    chans.appendChild(card);
+  });
+
+  // ---- 四週排程（預設只列有事的日期）
+  const plan = $("plan");
+  let showAll = false;
+  const byDate = {}; d.days.forEach(day=> byDate[day.date]=day);
+
+  function render(){
+    plan.innerHTML = "";
+    d.weeks.forEach(w=>{
+      const row = el("div","week");
+      const wk = el("div","wk");
+      wk.appendChild(el("b", null, w.label));
+      const days = d.days.filter(x=>x.date>=w.start && x.date<=w.end);
+      const cnt = days.reduce((n,x)=>n+x.items.length,0);
+      wk.appendChild(el("small", null, w.is_current ? `本週　${cnt} 件` : `${cnt} 件`));
+      row.appendChild(wk);
+
+      const box = el("div","days");
+      if(cnt===0 || days.every(x=>!x.items.length)){
+        box.appendChild(el("div","weekempty","這一週還沒有任何排程。"));
+      } else {
+        days.forEach(day=>{
+          if(!day.items.length && !showAll) return;
+          const dd = el("div","day" + (day.date===d.today ? " today" : ""));
+          const left = el("div","d");
+          left.appendChild(el("b", null, day.date.slice(5).replace("-","/")));
+          left.appendChild(document.createTextNode(" " + day.weekday));
+          dd.appendChild(left);
+
+          const items = el("div","items");
+          if(day.items.length){
+            day.items.forEach(it=>{
+              const r2 = el("div","item");
+              const ch = el("span","ch", chName(it.channel));
+              ch.style.background = chColor(it.channel);
+              r2.appendChild(ch);
+              const t = el("div","t");
+              t.appendChild(document.createTextNode(it.title));
+              const meta = [it.time, it.source].filter(Boolean).join("　");
+              if(meta) t.appendChild(el("span","meta", meta));
+              r2.appendChild(t);
+              r2.appendChild(el("span","st "+it.status, STATUS[it.status]||it.status));
+              items.appendChild(r2);
+            });
+          } else {
+            items.appendChild(el("div","weekempty","沒有排程"));
+          }
+          dd.appendChild(items);
+          box.appendChild(dd);
+        });
+      }
+      row.appendChild(box);
+      plan.appendChild(row);
+    });
+
+    const btn = el("button","more", showAll ? "只看有排程的日期" : "顯示四週全部日期");
+    btn.onclick = ()=>{ showAll=!showAll; render(); };
+    plan.appendChild(btn);
+  }
+  render();
+
+  // ---- 佇列
+  const bl = $("backlog");
+  const rows = (d.backlog||[]).slice();
+  if(!rows.length) bl.appendChild(el("div","bl","沒有待排項目。"));
+  rows.forEach(b=>{
+    const card = el("div","bl");
+    const head = el("div","head");
+    head.appendChild(el("span", null, b.title));
+    head.appendChild(el("span","st "+b.status, STATUS[b.status]||b.status));
+    card.appendChild(head);
+    const p = [chName(b.channel), b.note].filter(Boolean).join("　·　");
+    if(p) card.appendChild(el("p", null, p));
+    bl.appendChild(card);
+  });
+}).catch(e=>{
+  $("sub").textContent = "載入失敗：" + e.message;
+});
+</script>
+</body>
+</html>
