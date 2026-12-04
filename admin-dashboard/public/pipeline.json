@@ -1,0 +1,531 @@
+{
+ "generated_at": "2026-12-04 22:17",
+ "today": "2026-12-04",
+ "horizon": {
+  "start": "2026-12-04",
+  "end": "2026-12-31",
+  "days": 28
+ },
+ "channels": [
+  {
+   "id": "linkedin",
+   "name": "LinkedIn",
+   "color": "#0A66C2",
+   "weekly_target": 3,
+   "policy": {
+    "max_per_day": 1,
+    "min_gap_hours": 36
+   },
+   "next14": 4,
+   "weeks": [
+    {
+     "label": "11/30–12/6",
+     "count": 4,
+     "target": 3
+    },
+    {
+     "label": "12/7–12/13",
+     "count": 0,
+     "target": 3
+    },
+    {
+     "label": "12/14–12/20",
+     "count": 1,
+     "target": 3
+    },
+    {
+     "label": "12/21–12/27",
+     "count": 0,
+     "target": 3
+    }
+   ],
+   "gap": false
+  },
+  {
+   "id": "fb",
+   "name": "Facebook",
+   "color": "#1877F2",
+   "weekly_target": 2,
+   "policy": null,
+   "next14": 1,
+   "weeks": [
+    {
+     "label": "11/30–12/6",
+     "count": 1,
+     "target": 2
+    },
+    {
+     "label": "12/7–12/13",
+     "count": 0,
+     "target": 2
+    },
+    {
+     "label": "12/14–12/20",
+     "count": 0,
+     "target": 2
+    },
+    {
+     "label": "12/21–12/27",
+     "count": 0,
+     "target": 2
+    }
+   ],
+   "gap": false
+  },
+  {
+   "id": "ig",
+   "name": "Instagram",
+   "color": "#D6336C",
+   "weekly_target": 2,
+   "policy": null,
+   "next14": 0,
+   "weeks": [
+    {
+     "label": "11/30–12/6",
+     "count": 0,
+     "target": 2
+    },
+    {
+     "label": "12/7–12/13",
+     "count": 0,
+     "target": 2
+    },
+    {
+     "label": "12/14–12/20",
+     "count": 0,
+     "target": 2
+    },
+    {
+     "label": "12/21–12/27",
+     "count": 0,
+     "target": 2
+    }
+   ],
+   "gap": true
+  },
+  {
+   "id": "article",
+   "name": "官網文章",
+   "color": "#E8912A",
+   "weekly_target": 1,
+   "policy": null,
+   "next14": 1,
+   "weeks": [
+    {
+     "label": "11/30–12/6",
+     "count": 3,
+     "target": 1
+    },
+    {
+     "label": "12/7–12/13",
+     "count": 0,
+     "target": 1
+    },
+    {
+     "label": "12/14–12/20",
+     "count": 1,
+     "target": 1
+    },
+    {
+     "label": "12/21–12/27",
+     "count": 0,
+     "target": 1
+    }
+   ],
+   "gap": false
+  },
+  {
+   "id": "newsletter",
+   "name": "電子報",
+   "color": "#2EC4B6",
+   "weekly_target": 0.5,
+   "policy": null,
+   "next14": 0,
+   "weeks": [
+    {
+     "label": "11/30–12/6",
+     "count": 0,
+     "target": 0.5
+    },
+    {
+     "label": "12/7–12/13",
+     "count": 0,
+     "target": 0.5
+    },
+    {
+     "label": "12/14–12/20",
+     "count": 1,
+     "target": 0.5
+    },
+    {
+     "label": "12/21–12/27",
+     "count": 0,
+     "target": 0.5
+    }
+   ],
+   "gap": false
+  },
+  {
+   "id": "youtube",
+   "name": "YouTube",
+   "color": "#C0392B",
+   "weekly_target": 1,
+   "policy": null,
+   "next14": 0,
+   "weeks": [
+    {
+     "label": "11/30–12/6",
+     "count": 0,
+     "target": 1
+    },
+    {
+     "label": "12/7–12/13",
+     "count": 0,
+     "target": 1
+    },
+    {
+     "label": "12/14–12/20",
+     "count": 0,
+     "target": 1
+    },
+    {
+     "label": "12/21–12/27",
+     "count": 0,
+     "target": 1
+    }
+   ],
+   "gap": true
+  }
+ ],
+ "weeks": [
+  {
+   "label": "11/30–12/6",
+   "start": "2026-11-30",
+   "end": "2026-12-06",
+   "is_current": true
+  },
+  {
+   "label": "12/7–12/13",
+   "start": "2026-12-07",
+   "end": "2026-12-13",
+   "is_current": false
+  },
+  {
+   "label": "12/14–12/20",
+   "start": "2026-12-14",
+   "end": "2026-12-20",
+   "is_current": false
+  },
+  {
+   "label": "12/21–12/27",
+   "start": "2026-12-21",
+   "end": "2026-12-27",
+   "is_current": false
+  }
+ ],
+ "days": [
+  {
+   "date": "2026-12-04",
+   "weekday": "五",
+   "items": [
+    {
+     "date": "2026-12-04",
+     "channel": "linkedin",
+     "title": "管理心理學：系統的預設值比你想像得還重要",
+     "slug": "pension-default-effect",
+     "status": "published",
+     "_order": 4
+    },
+    {
+     "date": "2026-12-04",
+     "channel": "fb",
+     "title": "管理心理學：系統的預設值比你想像得還重要",
+     "slug": "pension-default-effect",
+     "status": "published",
+     "_order": 4
+    },
+    {
+     "date": "2026-12-04",
+     "channel": "linkedin",
+     "title": "algorithmic-fairness-four-layers",
+     "slug": "algorithmic-fairness-four-layers",
+     "status": "published",
+     "source": "linkedin_published.json",
+     "_order": 4
+    }
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "weekday": "六",
+   "items": []
+  },
+  {
+   "date": "2026-12-06",
+   "weekday": "日",
+   "items": [
+    {
+     "date": "2026-12-06",
+     "channel": "linkedin",
+     "title": "管理心理學：規則越改越公平，員工越覺得不公平",
+     "slug": "performance-rules-fairness-paradox",
+     "status": "scheduled",
+     "source": "cron 0f2b072fece9（台北 09:00）",
+     "_order": 3
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "一",
+   "items": []
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "二",
+   "items": []
+  },
+  {
+   "date": "2026-12-09",
+   "weekday": "三",
+   "items": []
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "四",
+   "items": []
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "五",
+   "items": []
+  },
+  {
+   "date": "2026-12-12",
+   "weekday": "六",
+   "items": []
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "日",
+   "items": []
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "一",
+   "items": []
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "二",
+   "items": [
+    {
+     "date": "2026-12-15",
+     "channel": "article",
+     "title": "小賀成長日記（兩週一則，草稿待審）",
+     "slug": "xiaoha-journey-2026-12-15",
+     "status": "planned",
+     "source": "cron 13d3f700c472",
+     "_order": 0
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "三",
+   "items": []
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "四",
+   "items": [
+    {
+     "date": "2026-12-17",
+     "channel": "linkedin",
+     "title": "批次佇列自動發布（c07）",
+     "slug": "c07",
+     "status": "scheduled",
+     "time": "09:00",
+     "source": "pending_batches.json（每日 09:00 自動發）",
+     "_order": 3
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "五",
+   "items": [
+    {
+     "date": "2026-12-18",
+     "channel": "newsletter",
+     "title": "榕賀觀點第 40 期",
+     "slug": "newsletter-040",
+     "status": "planned",
+     "note": "雙週一期；實際寄出日以核准日為準，晚於台北 21:00 順延",
+     "_order": 0
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "weekday": "六",
+   "items": []
+  },
+  {
+   "date": "2026-12-20",
+   "weekday": "日",
+   "items": []
+  },
+  {
+   "date": "2026-12-21",
+   "weekday": "一",
+   "items": []
+  },
+  {
+   "date": "2026-12-22",
+   "weekday": "二",
+   "items": []
+  },
+  {
+   "date": "2026-12-23",
+   "weekday": "三",
+   "items": []
+  },
+  {
+   "date": "2026-12-24",
+   "weekday": "四",
+   "items": []
+  },
+  {
+   "date": "2026-12-25",
+   "weekday": "五",
+   "items": []
+  },
+  {
+   "date": "2026-12-26",
+   "weekday": "六",
+   "items": []
+  },
+  {
+   "date": "2026-12-27",
+   "weekday": "日",
+   "items": []
+  },
+  {
+   "date": "2026-12-28",
+   "weekday": "一",
+   "items": []
+  },
+  {
+   "date": "2026-12-29",
+   "weekday": "二",
+   "items": []
+  },
+  {
+   "date": "2026-12-30",
+   "weekday": "三",
+   "items": []
+  },
+  {
+   "date": "2026-12-31",
+   "weekday": "四",
+   "items": []
+  }
+ ],
+ "alerts": [
+  {
+   "level": "amber",
+   "channel": "ig",
+   "msg": "Instagram 未來 14 天沒有任何排程（週目標 2 篇）"
+  },
+  {
+   "level": "amber",
+   "channel": "youtube",
+   "msg": "YouTube 未來 14 天沒有任何排程（週目標 1 篇）"
+  },
+  {
+   "level": "info",
+   "channel": null,
+   "msg": "有 1 件草稿在待審佇列（未排日期）"
+  }
+ ],
+ "backlog": [
+  {
+   "channel": "linkedin",
+   "title": "掄元 1/13 系列第三篇（原 12/06，順延）",
+   "slug": "lunyuan-1216-03",
+   "status": "idea",
+   "note": "三平台；1/13 台北 13:30–15:00 講座前鋪陳"
+  },
+  {
+   "channel": "linkedin",
+   "title": "掄元 1/13 系列第四篇",
+   "slug": "lunyuan-1216-04",
+   "status": "idea"
+  },
+  {
+   "channel": "linkedin",
+   "title": "掄元 1/13 系列第五篇",
+   "slug": "lunyuan-1216-05",
+   "status": "idea"
+  },
+  {
+   "channel": "article",
+   "title": "績效管理 Part 2（未上線草稿）",
+   "slug": "performance-management-part2",
+   "status": "draft"
+  },
+  {
+   "channel": "ig",
+   "title": "直式圖卡版本（預設值／規則公平）",
+   "slug": "ig-default-effect",
+   "status": "idea",
+   "note": "IG 只收 JPEG、9:16 或 4:5"
+  }
+ ],
+ "recurring_publishers": [
+  {
+   "name": "li-batch-publish",
+   "id": "377b5f6328cc",
+   "display": "0 1 * * *",
+   "next_run_at": "2026-12-05T01:00"
+  }
+ ],
+ "upcoming": [
+  {
+   "date": "2026-12-04",
+   "channel": "linkedin",
+   "title": "管理心理學：系統的預設值比你想像得還重要",
+   "slug": "pension-default-effect",
+   "status": "published",
+   "_order": 4
+  },
+  {
+   "date": "2026-12-04",
+   "channel": "fb",
+   "title": "管理心理學：系統的預設值比你想像得還重要",
+   "slug": "pension-default-effect",
+   "status": "published",
+   "_order": 4
+  },
+  {
+   "date": "2026-12-04",
+   "channel": "linkedin",
+   "title": "algorithmic-fairness-four-layers",
+   "slug": "algorithmic-fairness-four-layers",
+   "status": "published",
+   "source": "linkedin_published.json",
+   "_order": 4
+  },
+  {
+   "date": "2026-12-06",
+   "channel": "linkedin",
+   "title": "管理心理學：規則越改越公平，員工越覺得不公平",
+   "slug": "performance-rules-fairness-paradox",
+   "status": "scheduled",
+   "source": "cron 0f2b072fece9（台北 09:00）",
+   "_order": 3
+  }
+ ],
+ "source_note": "plan.json＝計畫；published＝實際紀錄；scheduled＝已排定的 cron。"
+}

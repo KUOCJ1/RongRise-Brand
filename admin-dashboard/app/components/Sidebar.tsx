@@ -4,6 +4,7 @@ import { usePathname } from "next/navigation";
 import {
   Activity,
   Brain,
+  CalendarDays,
   ExternalLink,
   Globe,
   LayoutDashboard,
@@ -16,6 +17,7 @@ import {
 
 const NAV = [
   { href: "/", label: "儀表板", icon: LayoutDashboard },
+  { href: "/pipeline", label: "發布排程", icon: CalendarDays },
   { href: "/analytics", label: "健康分析", icon: LineChart },
   { href: "/brain", label: "第二大腦", icon: Brain },
   { href: "/newsletter", label: "電子報", icon: Mail },
