@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04 22:17",
+ "generated_at": "2026-12-04 22:27",
  "today": "2026-12-04",
  "horizon": {
   "start": "2026-12-04",
@@ -107,29 +107,29 @@
    "id": "article",
    "name": "官網文章",
    "color": "#E8912A",
-   "weekly_target": 1,
+   "weekly_target": 2,
    "policy": null,
    "next14": 1,
    "weeks": [
     {
      "label": "11/30–12/6",
      "count": 3,
-     "target": 1
+     "target": 2
     },
     {
      "label": "12/7–12/13",
      "count": 0,
-     "target": 1
+     "target": 2
     },
     {
      "label": "12/14–12/20",
      "count": 1,
-     "target": 1
+     "target": 2
     },
     {
      "label": "12/21–12/27",
      "count": 0,
-     "target": 1
+     "target": 2
     }
    ],
    "gap": false
