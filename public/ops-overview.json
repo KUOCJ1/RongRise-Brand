@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-03T00:30:14Z",
+  "generatedAt": "2026-12-04T00:30:14Z",
   "periods": {
-    "content": "累計至 2026-12-03；近 30 天＝2026-11-03 起",
+    "content": "累計至 2026-12-04；近 30 天＝2026-11-04 起",
     "health": "無",
     "schedule": "事故統計近 30 天；執行紀錄為資料庫保留區間",
-    "management": "2026-10-03 ~ 2026-12-01（60 天）"
+    "management": "2026-10-03 ~ 2026-12-02（61 天）"
   },
   "headline": [
     {
@@ -26,14 +26,14 @@
       "label": "未結事故",
       "value": 1,
       "unit": "件",
-      "note": "近 30 天 6 筆告警，涉及 6 支排程"
+      "note": "近 30 天 5 筆告警，涉及 5 支排程"
     },
     {
       "key": "attention",
       "label": "每天在場",
       "value": 42.1,
       "unit": "分鐘（中位數）",
-      "note": "實驗期 37.1 分；17/60 天達標"
+      "note": "實驗期 37.1 分；17/61 天達標"
     }
   ],
   "content": {
@@ -43,9 +43,9 @@
     "videos": 40,
     "videos30d": 3,
     "igCards": 58,
-    "socialPosts": 101,
-    "scanDays": 165,
-    "competitorReports": 164,
+    "socialPosts": 102,
+    "scanDays": 166,
+    "competitorReports": 165,
     "insights": 23,
     "monthly": [
       {
@@ -78,10 +78,17 @@
       },
       {
         "month": "2026-12",
-        "count": 2
+        "count": 3
       }
     ],
     "articleList": [
+      {
+        "date": "2026-12-03",
+        "title": "S&P 盯上輝達的「一個人說了算」：你的接班計畫，現在會影響你的借錢利率",
+        "slug": "nvidia-governance-credit-downgrade",
+        "url": "/knowledge/nvidia-governance-credit-downgrade",
+        "cat": "策略管理"
+      },
       {
         "date": "2026-12-01",
         "title": "公開規則為什麼沒有用：員工要的是有人回答他那一次",
@@ -354,13 +361,6 @@
         "slug": "efficiency-concealment-ai-productivity",
         "url": "/knowledge/efficiency-concealment-ai-productivity",
         "cat": "人才策略"
-      },
-      {
-        "date": "2026-09-14",
-        "title": "為什麼你的培訓成效複製不了？56 項隨機對照研究給企業的三個提醒",
-        "slug": "training-replication-gap",
-        "url": "/knowledge/training-replication-gap",
-        "cat": "人才策略"
       }
     ],
     "videoList": [
@@ -407,35 +407,35 @@
         "url": "https://rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.1
+        "seconds": 0.06
       },
       {
         "name": "第二大腦",
         "url": "https://brain.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.14
+        "seconds": 0.13
       },
       {
         "name": "AI 落地頁",
         "url": "https://ai.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.05
+        "seconds": 0.07
       },
       {
         "name": "職能評測",
         "url": "https://assess.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.05
+        "seconds": 0.03
       },
       {
         "name": "n8n 自動化",
         "url": "https://n8n.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.03
+        "seconds": 0.04
       },
       {
         "name": "管理後台",
@@ -445,12 +445,12 @@
         "seconds": 0.03
       }
     ],
-    "liveAt": "2026-12-03 00:30 UTC"
+    "liveAt": "2026-12-04 00:30 UTC"
   },
   "schedule": {
-    "incidents30d": 6,
-    "incidentJobs": 6,
-    "incidentDays": 4,
+    "incidents30d": 5,
+    "incidentJobs": 5,
+    "incidentDays": 3,
     "open": 1,
     "types": [
       {
@@ -460,15 +460,11 @@
       {
         "type": "agent",
         "count": 2
-      },
-      {
-        "type": "timeout",
-        "count": 1
       }
     ],
     "executions": 1001,
     "executionsOk": 1000,
-    "executionsFrom": "2026-12-02T12:20:13",
+    "executionsFrom": "2026-12-03T12:34:13",
     "incidents": [
       {
         "job": "633f2cb922d3",
@@ -792,15 +788,15 @@
       }
     ],
     "jobs": 96,
-    "jobsEnabled": 87
+    "jobsEnabled": 86
   },
   "management": {
-    "days": 60,
+    "days": 61,
     "medianOnline": 42.1,
     "experimentMedian": 37.1,
-    "avgOnline": 48.6,
-    "totalHours": 48.6,
-    "medianVisits": 15.5,
+    "avgOnline": 48.4,
+    "totalHours": 49.2,
+    "medianVisits": 16,
     "perVisit": 2.8,
     "daysUnder30": 17,
     "daily": [
@@ -1103,6 +1099,11 @@
         "date": "2026-12-01",
         "min": 43.4,
         "visits": 19
+      },
+      {
+        "date": "2026-12-02",
+        "min": 40.0,
+        "visits": 18
       }
     ]
   },
@@ -1110,7 +1111,7 @@
     "subscribers": 23,
     "confirmed": 15,
     "pending": 6,
-    "views": 1423,
+    "views": 1436,
     "channelSubscribers": 20
   },
   "rework": {
