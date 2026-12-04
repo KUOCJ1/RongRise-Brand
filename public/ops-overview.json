@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-04T00:30:14Z",
+  "generatedAt": "2026-12-04T14:05:38Z",
   "periods": {
     "content": "累計至 2026-12-04；近 30 天＝2026-11-04 起",
     "health": "無",
     "schedule": "事故統計近 30 天；執行紀錄為資料庫保留區間",
-    "management": "2026-10-03 ~ 2026-12-02（61 天）"
+    "management": "2026-10-03 ~ 2026-12-03（62 天）"
   },
   "headline": [
     {
       "key": "content",
       "label": "內容產出",
-      "value": 112,
+      "value": 113,
       "unit": "篇文章",
       "note": "近 30 天新增 13 篇"
     },
@@ -33,19 +33,19 @@
       "label": "每天在場",
       "value": 42.1,
       "unit": "分鐘（中位數）",
-      "note": "實驗期 37.1 分；17/61 天達標"
+      "note": "實驗期 37.1 分；17/62 天達標"
     }
   ],
   "content": {
-    "articles": 112,
+    "articles": 113,
     "articles30d": 13,
-    "newsletters": 38,
-    "videos": 40,
+    "newsletters": 39,
+    "videos": 42,
     "videos30d": 3,
     "igCards": 58,
-    "socialPosts": 102,
-    "scanDays": 166,
-    "competitorReports": 165,
+    "socialPosts": 103,
+    "scanDays": 167,
+    "competitorReports": 166,
     "insights": 23,
     "monthly": [
       {
@@ -382,11 +382,11 @@
     ],
     "latest": {
       "article": {
-        "title": "公開規則為什麼沒有用：員工要的是有人回答他那一次",
-        "date": "2026-12-01",
-        "url": "/knowledge/algorithmic-fairness-four-layers"
+        "title": "S&P 盯上輝達的「一個人說了算」：你的接班計畫，現在會影響你的借錢利率",
+        "date": "2026-12-03",
+        "url": "/knowledge/nvidia-governance-credit-downgrade"
       },
-      "newsletter": "🦞 榕賀觀點 第 38 期 — 2026-12-01",
+      "newsletter": "🦞 榕賀觀點 第 39 期 — 2026-12-03",
       "video": {
         "title": "AI 轉型不是導入，是重寫一條產線",
         "date": "2026-12-01",
@@ -407,7 +407,7 @@
         "url": "https://rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.06
+        "seconds": 0.02
       },
       {
         "name": "第二大腦",
@@ -421,21 +421,21 @@
         "url": "https://ai.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.07
+        "seconds": 0.08
       },
       {
         "name": "職能評測",
         "url": "https://assess.rong-rise.com/",
-        "code": "200",
-        "ok": true,
-        "seconds": 0.03
+        "code": "502",
+        "ok": false,
+        "seconds": 0.04
       },
       {
         "name": "n8n 自動化",
         "url": "https://n8n.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.04
+        "seconds": 0.06
       },
       {
         "name": "管理後台",
@@ -445,7 +445,7 @@
         "seconds": 0.03
       }
     ],
-    "liveAt": "2026-12-04 00:30 UTC"
+    "liveAt": "2026-12-04 14:05 UTC"
   },
   "schedule": {
     "incidents30d": 5,
@@ -462,9 +462,9 @@
         "count": 2
       }
     ],
-    "executions": 1001,
+    "executions": 1000,
     "executionsOk": 1000,
-    "executionsFrom": "2026-12-03T12:34:13",
+    "executionsFrom": "2026-12-04T02:10:13",
     "incidents": [
       {
         "job": "633f2cb922d3",
@@ -787,16 +787,16 @@
         "error": "Script exited with code 1"
       }
     ],
-    "jobs": 96,
+    "jobs": 97,
     "jobsEnabled": 86
   },
   "management": {
-    "days": 61,
+    "days": 62,
     "medianOnline": 42.1,
     "experimentMedian": 37.1,
     "avgOnline": 48.4,
-    "totalHours": 49.2,
-    "medianVisits": 16,
+    "totalHours": 50.0,
+    "medianVisits": 15.5,
     "perVisit": 2.8,
     "daysUnder30": 17,
     "daily": [
@@ -1104,6 +1104,11 @@
         "date": "2026-12-02",
         "min": 40.0,
         "visits": 18
+      },
+      {
+        "date": "2026-12-03",
+        "min": 45.7,
+        "visits": 13
       }
     ]
   },
@@ -1111,25 +1116,25 @@
     "subscribers": 23,
     "confirmed": 15,
     "pending": 6,
-    "views": 1436,
+    "views": 1443,
     "channelSubscribers": 20
   },
   "rework": {
     "period": "近 30 天（重工帳本 state/rework_log.jsonl）",
-    "count": 20,
-    "minutes": 751,
+    "count": 21,
+    "minutes": 776,
     "byKind": [
       {
         "kind": "video",
         "count": 14
       },
       {
-        "kind": "deploy",
+        "kind": "post",
         "count": 3
       },
       {
-        "kind": "post",
-        "count": 2
+        "kind": "deploy",
+        "count": 3
       },
       {
         "kind": "article",
@@ -1137,13 +1142,6 @@
       }
     ],
     "items": [
-      {
-        "ts": "2026-11-16 09:44",
-        "kind": "video",
-        "what": "百岳片 v2（字卡佈局、段落停頓、三段配樂）",
-        "cause": "首版字卡字級不一、位置貼底，旁白無停頓，BGM 單一",
-        "minutes": 95
-      },
       {
         "ts": "2026-11-16 09:44",
         "kind": "video",
@@ -1220,6 +1218,13 @@
         "what": "state.db 精簡化（optimize-storage）排程建立後撤除",
         "cause": "提案前沒先在副本實測；optimize-storage 回報索引已是最精簡 v23 layout，無可回收",
         "minutes": 35
+      },
+      {
+        "ts": "2026-12-04 19:43",
+        "kind": "post",
+        "what": "ai-approval-bottleneck X 版",
+        "cause": "獨立評審連續點名同一組數字的基準與出處，改寫 5 輪仍未過 43 門檻",
+        "minutes": 25
       }
     ]
   }
