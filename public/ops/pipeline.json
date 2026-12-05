@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05 08:30",
+ "generated_at": "2026-12-05 12:32",
  "today": "2026-12-05",
  "horizon": {
   "start": "2026-12-05",
@@ -16,7 +16,7 @@
     "max_per_day": 1,
     "min_gap_hours": 36
    },
-   "next14": 2,
+   "next14": 3,
    "weeks": [
     {
      "label": "11/30–12/6",
@@ -25,17 +25,17 @@
     },
     {
      "label": "12/7–12/13",
-     "count": 0,
-     "target": 3
-    },
-    {
-     "label": "12/14–12/20",
      "count": 1,
      "target": 3
     },
     {
+     "label": "12/14–12/20",
+     "count": 2,
+     "target": 3
+    },
+    {
      "label": "12/21–12/27",
-     "count": 0,
+     "count": 1,
      "target": 3
     }
    ],
@@ -277,7 +277,17 @@
   {
    "date": "2026-12-13",
    "weekday": "日",
-   "items": []
+   "items": [
+    {
+     "date": "2026-12-13",
+     "channel": "linkedin",
+     "title": "事故庫不是拿來記帳的，是拿來防止第二次的",
+     "slug": "c10",
+     "status": "scheduled",
+     "source": "pending_batches.json（每日台北 09:00 批次發布）",
+     "_order": 3
+    }
+   ]
   },
   {
    "date": "2026-12-14",
@@ -343,7 +353,17 @@
   {
    "date": "2026-12-20",
    "weekday": "日",
-   "items": []
+   "items": [
+    {
+     "date": "2026-12-20",
+     "channel": "linkedin",
+     "title": "這套方法有它做不到的事，我先把話說在前面",
+     "slug": "c11",
+     "status": "scheduled",
+     "source": "pending_batches.json（每日台北 09:00 批次發布）",
+     "_order": 3
+    }
+   ]
   },
   {
    "date": "2026-12-21",
@@ -378,7 +398,17 @@
   {
    "date": "2026-12-27",
    "weekday": "日",
-   "items": []
+   "items": [
+    {
+     "date": "2026-12-27",
+     "channel": "linkedin",
+     "title": "要規模化之前，先問這套東西能不能被別人複製",
+     "slug": "c12",
+     "status": "scheduled",
+     "source": "pending_batches.json（每日台北 09:00 批次發布）",
+     "_order": 3
+    }
+   ]
   },
   {
    "date": "2026-12-28",
@@ -467,7 +497,7 @@
    "name": "li-batch-publish",
    "id": "377b5f6328cc",
    "display": "0 1 * * *",
-   "next_run_at": "2026-12-05T01:00"
+   "next_run_at": "2026-12-06T01:00"
   }
  ],
  "upcoming": [
