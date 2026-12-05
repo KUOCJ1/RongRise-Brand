@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-04 22:27",
- "today": "2026-12-04",
+ "generated_at": "2026-12-05 08:30",
+ "today": "2026-12-05",
  "horizon": {
-  "start": "2026-12-04",
-  "end": "2026-12-31",
+  "start": "2026-12-05",
+  "end": "2027-01-01",
   "days": 28
  },
  "channels": [
@@ -16,7 +16,7 @@
     "max_per_day": 1,
     "min_gap_hours": 36
    },
-   "next14": 4,
+   "next14": 2,
    "weeks": [
     {
      "label": "11/30–12/6",
@@ -47,7 +47,7 @@
    "color": "#1877F2",
    "weekly_target": 2,
    "policy": null,
-   "next14": 1,
+   "next14": 0,
    "weeks": [
     {
      "label": "11/30–12/6",
@@ -70,7 +70,7 @@
      "target": 2
     }
    ],
-   "gap": false
+   "gap": true
   },
   {
    "id": "ig",
@@ -140,7 +140,7 @@
    "color": "#2EC4B6",
    "weekly_target": 0.5,
    "policy": null,
-   "next14": 0,
+   "next14": 1,
    "weeks": [
     {
      "label": "11/30–12/6",
@@ -224,37 +224,6 @@
   }
  ],
  "days": [
-  {
-   "date": "2026-12-04",
-   "weekday": "五",
-   "items": [
-    {
-     "date": "2026-12-04",
-     "channel": "linkedin",
-     "title": "管理心理學：系統的預設值比你想像得還重要",
-     "slug": "pension-default-effect",
-     "status": "published",
-     "_order": 4
-    },
-    {
-     "date": "2026-12-04",
-     "channel": "fb",
-     "title": "管理心理學：系統的預設值比你想像得還重要",
-     "slug": "pension-default-effect",
-     "status": "published",
-     "_order": 4
-    },
-    {
-     "date": "2026-12-04",
-     "channel": "linkedin",
-     "title": "algorithmic-fairness-four-layers",
-     "slug": "algorithmic-fairness-four-layers",
-     "status": "published",
-     "source": "linkedin_published.json",
-     "_order": 4
-    }
-   ]
-  },
   {
    "date": "2026-12-05",
    "weekday": "六",
@@ -430,9 +399,19 @@
    "date": "2026-12-31",
    "weekday": "四",
    "items": []
+  },
+  {
+   "date": "2027-01-01",
+   "weekday": "五",
+   "items": []
   }
  ],
  "alerts": [
+  {
+   "level": "amber",
+   "channel": "fb",
+   "msg": "Facebook 未來 14 天沒有任何排程（週目標 2 篇）"
+  },
   {
    "level": "amber",
    "channel": "ig",
@@ -492,31 +471,6 @@
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-12-04",
-   "channel": "linkedin",
-   "title": "管理心理學：系統的預設值比你想像得還重要",
-   "slug": "pension-default-effect",
-   "status": "published",
-   "_order": 4
-  },
-  {
-   "date": "2026-12-04",
-   "channel": "fb",
-   "title": "管理心理學：系統的預設值比你想像得還重要",
-   "slug": "pension-default-effect",
-   "status": "published",
-   "_order": 4
-  },
-  {
-   "date": "2026-12-04",
-   "channel": "linkedin",
-   "title": "algorithmic-fairness-four-layers",
-   "slug": "algorithmic-fairness-four-layers",
-   "status": "published",
-   "source": "linkedin_published.json",
-   "_order": 4
-  },
   {
    "date": "2026-12-06",
    "channel": "linkedin",

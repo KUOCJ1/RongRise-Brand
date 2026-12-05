@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-04T14:05:38Z",
+  "generatedAt": "2026-12-05T00:30:14Z",
   "periods": {
-    "content": "累計至 2026-12-04；近 30 天＝2026-11-04 起",
+    "content": "累計至 2026-12-05；近 30 天＝2026-11-05 起",
     "health": "無",
     "schedule": "事故統計近 30 天；執行紀錄為資料庫保留區間",
     "management": "2026-10-03 ~ 2026-12-03（62 天）"
@@ -407,21 +407,21 @@
         "url": "https://rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.02
+        "seconds": 0.05
       },
       {
         "name": "第二大腦",
         "url": "https://brain.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.13
+        "seconds": 0.15
       },
       {
         "name": "AI 落地頁",
         "url": "https://ai.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.08
+        "seconds": 0.09
       },
       {
         "name": "職能評測",
@@ -435,7 +435,7 @@
         "url": "https://n8n.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.06
+        "seconds": 0.05
       },
       {
         "name": "管理後台",
@@ -445,7 +445,7 @@
         "seconds": 0.03
       }
     ],
-    "liveAt": "2026-12-04 14:05 UTC"
+    "liveAt": "2026-12-05 00:30 UTC"
   },
   "schedule": {
     "incidents30d": 5,
@@ -462,9 +462,9 @@
         "count": 2
       }
     ],
-    "executions": 1000,
+    "executions": 1002,
     "executionsOk": 1000,
-    "executionsFrom": "2026-12-04T02:10:13",
+    "executionsFrom": "2026-12-04T12:31:13",
     "incidents": [
       {
         "job": "633f2cb922d3",
