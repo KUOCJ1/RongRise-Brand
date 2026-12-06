@@ -1,0 +1,8 @@
+{
+  "name": "rongrise-design-system",
+  "version": "1.0.0",
+  "description": "榕耀管顧（RongRise Consulting）品牌與設計規範 v1.0：色彩 token、字型、元件、標誌與文案語氣。",
+  "author": { "name": "榕耀管理顧問 RongRise Consulting", "url": "https://rong-rise.com" },
+  "homepage": "https://rong-rise.com",
+  "keywords": ["design-system", "brand", "rongrise", "tokens", "繁體中文"]
+}

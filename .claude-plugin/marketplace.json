@@ -1,0 +1,11 @@
+{
+  "name": "rongrise",
+  "owner": { "name": "榕耀管理顧問 RongRise Consulting" },
+  "plugins": [
+    {
+      "name": "rongrise-design-system",
+      "source": "./plugins/rongrise-design-system",
+      "description": "榕耀管顧品牌與設計規範 v1.0：色彩 token、字型、元件、標誌與文案語氣。"
+    }
+  ]
+}
