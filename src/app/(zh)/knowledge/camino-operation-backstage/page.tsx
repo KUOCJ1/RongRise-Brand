@@ -101,7 +101,7 @@ function DailyChart() {
               <text x={x + bw * 0.28} y={H - padB + 18} textAnchor="middle" fontSize="12" fill="#6B7280">
                 {day.d.slice(3)}
               </text>
-              <text x={x + bw * 0.28} y={H - padB + 34} textAnchor="middle" fontSize="11" fill="#9CA3AF">
+              <text x={x + bw * 0.28} y={H - padB + 34} textAnchor="middle" fontSize="11" fill="#9AA5B1">
                 {day.visits} 次
               </text>
             </g>
