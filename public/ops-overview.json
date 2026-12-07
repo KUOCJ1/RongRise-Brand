@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-06T00:30:57Z",
+  "generatedAt": "2026-12-07T00:30:57Z",
   "periods": {
-    "content": "累計至 2026-12-06；近 30 天＝2026-11-06 起",
+    "content": "累計至 2026-12-07；近 30 天＝2026-11-07 起",
     "health": "無",
     "schedule": "事故統計近 30 天；執行紀錄為資料庫保留區間",
-    "management": "2026-10-03 ~ 2026-12-04（63 天）"
+    "management": "2026-10-03 ~ 2026-12-05（64 天）"
   },
   "headline": [
     {
@@ -31,9 +31,9 @@
     {
       "key": "attention",
       "label": "每天在場",
-      "value": 42.1,
+      "value": 42.0,
       "unit": "分鐘（中位數）",
-      "note": "實驗期 37.1 分；17/63 天達標"
+      "note": "實驗期 37.1 分；18/64 天達標"
     }
   ],
   "content": {
@@ -42,10 +42,10 @@
     "newsletters": 39,
     "videos": 42,
     "videos30d": 3,
-    "igCards": 58,
+    "igCards": 61,
     "socialPosts": 106,
-    "scanDays": 168,
-    "competitorReports": 167,
+    "scanDays": 169,
+    "competitorReports": 168,
     "insights": 23,
     "monthly": [
       {
@@ -414,14 +414,14 @@
         "url": "https://brain.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.13
+        "seconds": 0.14
       },
       {
         "name": "AI 落地頁",
         "url": "https://ai.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.04
+        "seconds": 0.05
       },
       {
         "name": "職能評測",
@@ -435,7 +435,7 @@
         "url": "https://n8n.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.03
+        "seconds": 0.06
       },
       {
         "name": "管理後台",
@@ -445,7 +445,7 @@
         "seconds": 0.03
       }
     ],
-    "liveAt": "2026-12-06 00:30 UTC"
+    "liveAt": "2026-12-07 00:30 UTC"
   },
   "schedule": {
     "incidents30d": 5,
@@ -464,7 +464,7 @@
     ],
     "executions": 1002,
     "executionsOk": 1000,
-    "executionsFrom": "2026-12-05T12:30:13",
+    "executionsFrom": "2026-12-06T12:32:56",
     "incidents": [
       {
         "job": "633f2cb922d3",
@@ -788,17 +788,17 @@
       }
     ],
     "jobs": 97,
-    "jobsEnabled": 86
+    "jobsEnabled": 87
   },
   "management": {
-    "days": 63,
-    "medianOnline": 42.1,
+    "days": 64,
+    "medianOnline": 42.0,
     "experimentMedian": 37.1,
-    "avgOnline": 48.1,
-    "totalHours": 50.5,
-    "medianVisits": 15,
-    "perVisit": 2.8,
-    "daysUnder30": 17,
+    "avgOnline": 47.8,
+    "totalHours": 51.0,
+    "medianVisits": 15.0,
+    "perVisit": 2.7,
+    "daysUnder30": 18,
     "daily": [
       {
         "date": "2026-10-03",
@@ -1114,6 +1114,11 @@
         "date": "2026-12-04",
         "min": 32.6,
         "visits": 13
+      },
+      {
+        "date": "2026-12-05",
+        "min": 26.2,
+        "visits": 11
       }
     ]
   },
@@ -1121,7 +1126,7 @@
     "subscribers": 23,
     "confirmed": 15,
     "pending": 6,
-    "views": 1445,
+    "views": 1449,
     "channelSubscribers": 20
   },
   "rework": {
