@@ -4,6 +4,7 @@
  */
 
 export const COVER_MAP: Record<string, string> = {
+  "unclear-briefing-700m": "article-unclear-briefing-700m.jpg",
   "nvidia-governance-credit-downgrade": "article-nvidia-governance-credit-downgrade.jpg",
   "human-authored-label": "article-human-authored-label.jpg",
   "change-your-measuring-stick": "article-change-your-measuring-stick.jpg",

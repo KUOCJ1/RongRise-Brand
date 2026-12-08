@@ -1,6 +1,15 @@
 {
   "news": [
     {
+      "id": "n77",
+      "date": "2026-12-08",
+      "category": "資源",
+      "title": "交辦不清一年燒七億：AI 不是解決它，是把它放大",
+      "summary": "主管交辦不清，一家公司一年燒掉七億。AI 讓產出變快，也讓跑錯方向的產出變得更快。導入 AI 的第一份文件，不該是工具清單，而是授權邊界。",
+      "link": "/knowledge/unclear-briefing-700m",
+      "isNew": true
+    },
+    {
       "id": "n76",
       "date": "2026-12-03",
       "category": "資源",
@@ -25,7 +34,7 @@
       "title": "「人做的」開始有價了：劍橋年度字選 human、作家協會發「Human Authored」標章",
       "summary": "劍橋把 2026 年度字選成 human，作家協會推出「Human Authored」標章。當成品再也看不出來源，「人做的」開始從道德訴求變成交易條件——企業的正確順序，是先畫界線，再放 AI。",
       "link": "/knowledge/human-authored-label",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "n73",

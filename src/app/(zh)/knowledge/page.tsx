@@ -23,6 +23,15 @@ const categories = ["全部", "AI 轉型", "管理心理學", "課程設計", "�
 
 const articles: Article[] = [
   {
+    slug: "unclear-briefing-700m",
+    cat: "管理心理學",
+    title: "交辦不清一年燒七億：AI 不是解決它，是把它放大",
+    date: "2026-12-08",
+    readTime: "7 分鐘",
+    excerpt: "主管交辦不清，一家公司一年燒掉七億。AI 讓產出變快，也讓跑錯方向的產出變得更快。Anthropic 拆解 58 家企業，失敗只有兩條路：強推成監獄、放任養出維護債。導入 AI 的第一份文件，不該是工具清單，而是授權邊界。",
+    tags: ["交辦", "授權邊界", "AI 導入", "工作設計"],
+  },
+  {
     slug: "nvidia-governance-credit-downgrade",
     cat: "策略管理",
     title: "S&P 盯上輝達的「一個人說了算」：你的接班計畫，現在會影響你的借錢利率",
