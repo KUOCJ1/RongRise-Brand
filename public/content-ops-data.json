@@ -1,32 +1,27 @@
 {
- "generatedAt": "2026-12-07T05:21:06Z",
+ "generatedAt": "2026-12-08T05:21:05Z",
  "engine": {
   "name": "小哈內容引擎",
   "startDate": "2026-05-31",
-  "daysRunning": 191
+  "daysRunning": 192
  },
  "stats": {
-  "scanDays": 170,
-  "weekArticles": 78,
+  "scanDays": 171,
+  "weekArticles": 79,
   "articles": 113,
   "newsItems": 76,
-  "newsletterIssues": 39,
+  "newsletterIssues": 40,
   "subscribers": 23,
   "confirmedSubscribers": 15,
-  "videos": 42,
-  "views": 1450,
-  "channelSubscribers": 20,
-  "insights": 23,
-  "socialPosts": 106,
+  "videos": 43,
+  "views": 1706,
+  "channelSubscribers": 22,
+  "insights": 24,
+  "socialPosts": 107,
   "igCards": 61,
-  "competitorReports": 169
+  "competitorReports": 170
  },
  "activity": [
-  {
-   "date": "2026-12-01",
-   "count": 11,
-   "topics": []
-  },
   {
    "date": "2026-12-02",
    "count": 12,
@@ -56,6 +51,11 @@
    "date": "2026-12-07",
    "count": 12,
    "topics": []
+  },
+  {
+   "date": "2026-12-08",
+   "count": 12,
+   "topics": []
   }
  ],
  "latest": {
@@ -64,44 +64,44 @@
    "date": "2026-12-03",
    "url": "/knowledge/nvidia-governance-credit-downgrade"
   },
-  "newsletter": "🦞 榕賀觀點 第 39 期 — 2026-12-03",
+  "newsletter": "🦞 榕賀觀點 第 40 期 — 2026-12-08",
   "video": {
-   "title": "AI 轉型不是導入，是重寫一條產線",
-   "date": "2026-12-01",
-   "url": "https://www.youtube.com/watch?v=vBCvcyChGCw"
+   "title": "AI 幫新人把工作做完，三年後資深人才從哪來？｜人才培育債 #Shorts",
+   "date": "2026-12-07",
+   "url": "https://www.youtube.com/watch?v=bir-n3c7EyM"
   },
-  "insight": "2026-W49.md"
+  "insight": "2026-W50.md"
  },
  "trends": [
   {
    "keyword": "人力資源",
    "icon": "📋",
-   "count": 32,
-   "momentum": "down"
-  },
-  {
-   "keyword": "晶片與算力",
-   "icon": "🔩",
-   "count": 27,
+   "count": 36,
    "momentum": "flat"
   },
   {
    "keyword": "組織與管理",
    "icon": "🏢",
-   "count": 27,
+   "count": 33,
    "momentum": "down"
   },
   {
    "keyword": "成本與投資",
    "icon": "💰",
-   "count": 22,
-   "momentum": "down"
+   "count": 25,
+   "momentum": "flat"
   },
   {
-   "keyword": "安全與風險",
-   "icon": "🛡️",
-   "count": 16,
+   "keyword": "晶片與算力",
+   "icon": "🔩",
+   "count": 25,
    "momentum": "flat"
+  },
+  {
+   "keyword": "AI Agent",
+   "icon": "🤖",
+   "count": 15,
+   "momentum": "up"
   }
  ]
 }
