@@ -1,9 +1,9 @@
 {
   "summary": {
-    "files_scanned": 168,
+    "files_scanned": 175,
     "hex_unique": 78,
     "hex_total": 383,
-    "inline_style_total": 117,
+    "inline_style_total": 119,
     "arb_font_size_total": 99,
     "top_hex": [
       [
@@ -141,6 +141,7 @@
       "src/app/(en)/en/page.tsx": 1,
       "src/app/(en)/en/esg-assessment/page.tsx": 1,
       "src/app/(zh)/page.tsx": 1,
+      "src/app/(zh)/ai-decision-owner/page.tsx": 1,
       "src/app/(zh)/services/page.tsx": 1,
       "src/app/(zh)/survey/page.tsx": 1,
       "src/app/(zh)/pilot-trap-scan/page.tsx": 1,
@@ -152,6 +153,7 @@
       "src/app/(zh)/content-ops/page.tsx": 1,
       "src/app/(zh)/ai-governance-scan/page.tsx": 1,
       "src/app/(zh)/courses/[slug]/EnrollForm.tsx": 1,
+      "src/app/(zh)/course-path/page.tsx": 1,
       "src/app/(zh)/ops/page.tsx": 1,
       "src/app/(zh)/ops/schedule/page.tsx": 1,
       "src/app/(zh)/ops/system/page.tsx": 1,

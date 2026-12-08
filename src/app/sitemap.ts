@@ -178,6 +178,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
+      url: `${baseUrl}/course-path`,
+      lastModified: new Date(),
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
+    {
       url: `${baseUrl}/case-notes`,
       lastModified: new Date(),
       changeFrequency: "weekly",
@@ -209,6 +215,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/ai-offline-experiment`,
+      lastModified: new Date(),
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
+    {
+      url: `${baseUrl}/ai-decision-owner`,
       lastModified: new Date(),
       changeFrequency: "monthly",
       priority: 0.7,

@@ -270,10 +270,51 @@ export function fitReportText(input: FitInput, r: FitResult): string {
   });
   lines.push("");
   lines.push("── 課前預習 / 準備清單 ──");
-  r.prep.forEach((p, i) => {
+  r.prep.forEach((p) => {
     lines.push(`${p.done ? "✓" : "□"} ${p.text}`);
   });
   lines.push("");
   lines.push("（本報告由榕耀管顧課程適配度自評工具產出：https://rong-rise.com/course-fit）");
   return lines.join("\n");
+}
+
+/* ---------------- 分數碼（給課程學習路徑推薦器匯入） ---------------- */
+
+const CODE_ROLE_ORDER: RoleKey[] = ["hr", "owner", "consultant", "it", "other"];
+const CODE_EXP_ORDER: ExperienceKey[] = ["none", "tool_user", "agent_builder", "team_runner"];
+const CODE_READY_ORDER: ReadinessKey[] = ["no", "partial", "yes"];
+const CODE_COMMIT_ORDER: CommitmentKey[] = ["half", "full", "two_days"];
+
+/**
+ * 把 FitInput 編成緊湊分數碼，例如 "cf1032221"。
+ * 格式：cf1 + role(1碼) + experience(1碼) + hasTask + hasData + hasSupport + commitment
+ */
+export function encodeCourseFitCode(input: FitInput): string {
+  const r = CODE_ROLE_ORDER.indexOf(input.role);
+  const e = CODE_EXP_ORDER.indexOf(input.experience);
+  const t = CODE_READY_ORDER.indexOf(input.hasTask);
+  const d = CODE_READY_ORDER.indexOf(input.hasData);
+  const s = CODE_READY_ORDER.indexOf(input.hasSupport);
+  const c = CODE_COMMIT_ORDER.indexOf(input.commitment);
+  if ([r, e, t, d, s, c].some((v) => v < 0)) return "";
+  return `cf1${r}${e}${t}${d}${s}${c}`;
+}
+
+/** 解析課程適配度分數碼；無法解析則回 null */
+export function decodeCourseFitCode(code: string): FitInput | null {
+  const m = code.trim().match(/^cf1(\d)(\d)(\d)(\d)(\d)(\d)$/);
+  if (!m) return null;
+  const [, rs, es, ts, ds, ss, cs] = m;
+  const nums = [rs, es, ts, ds, ss, cs].map((v) => Number(v));
+  if (nums[0] >= CODE_ROLE_ORDER.length || nums[1] >= CODE_EXP_ORDER.length) return null;
+  if (nums[2] >= CODE_READY_ORDER.length || nums[3] >= CODE_READY_ORDER.length || nums[4] >= CODE_READY_ORDER.length) return null;
+  if (nums[5] >= CODE_COMMIT_ORDER.length) return null;
+  return {
+    role: CODE_ROLE_ORDER[nums[0]],
+    experience: CODE_EXP_ORDER[nums[1]],
+    hasTask: CODE_READY_ORDER[nums[2]],
+    hasData: CODE_READY_ORDER[nums[3]],
+    hasSupport: CODE_READY_ORDER[nums[4]],
+    commitment: CODE_COMMIT_ORDER[nums[5]],
+  };
 }

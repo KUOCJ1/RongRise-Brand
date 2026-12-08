@@ -136,6 +136,14 @@ const tools: Tool[] = [
     tagClass: "bg-primary/10 text-primary",
   },
   {
+    href: "/course-path",
+    icon: "🛤️",
+    name: "AI 課程學習路徑推薦",
+    desc: "結合課程適配度與 AI 員工管理學五階診斷結果，推薦你該從初階班還是進階班，並產出課前預習清單。",
+    tag: "課程",
+    tagClass: "bg-primary/10 text-primary",
+  },
+  {
     href: "/case-notes",
     icon: "📝",
     name: "陪跑筆記案例庫",
@@ -182,6 +190,14 @@ const tools: Tool[] = [
     desc: "輸入團隊人數、AI 員工數、預計離線天數與關鍵業務數，以榕耀 13 天公開實驗為基線，計算你需要預留多少檢查窗口、風險熱區與離線檢查清單。",
     tag: "計算",
     tagClass: "bg-primary/10 text-primary",
+  },
+  {
+    href: "/ai-decision-owner",
+    icon: "🖊️",
+    name: "AI 人事決策覆核人盤點",
+    desc: "招募淘汰、考績、升遷、資遣——四類決策各三題，盤點哪一格沒有人名、哪個覆核人其實不能說不，產出一張可帶進會議室的覆核清單。",
+    tag: "清單",
+    tagClass: "bg-tertiary/10 text-tertiary",
   },
 ];
 

@@ -439,3 +439,43 @@ export function getAllStages(): Stage[] {
 export function getStageKeyList(): StageKey[] {
   return ["recruit", "onboard", "appraise", "govern", "grow"];
 }
+
+/* ---------------- 分數碼（給課程學習路徑推薦器匯入） ---------------- */
+
+const CODE_STAGE_ORDER: StageKey[] = ["recruit", "onboard", "appraise", "govern", "grow"];
+
+/**
+ * 把 15 個答案編成緊湊分數碼，例如 "ae1123451222555342"。
+ * 格式：ae1 + 招募3碼 + 入職3碼 + 考核3碼 + 治理3碼 + 成長3碼（每顆1-5）
+ */
+export function encodeDiagnosisCode(scores: Record<StageKey, number[]>): string {
+  const digits = CODE_STAGE_ORDER.flatMap((k) => scores[k] || [])
+    .map((v) => {
+      const n = Math.max(1, Math.min(5, Math.round(Number(v) || 1)));
+      return String(n);
+    })
+    .join("");
+  if (digits.length !== 15) return "";
+  return `ae1${digits}`;
+}
+
+/** 解析五階診斷分數碼；無法解析則回 null */
+export function decodeDiagnosisCode(code: string): Record<StageKey, number[]> | null {
+  const m = code.trim().match(/^ae1(\d{15})$/);
+  if (!m) return null;
+  const digits = m[1].split("").map(Number);
+  if (digits.some((d) => d < 1 || d > 5)) return null;
+  const out: Record<StageKey, number[]> = {
+    recruit: [],
+    onboard: [],
+    appraise: [],
+    govern: [],
+    grow: [],
+  };
+  let idx = 0;
+  for (const k of CODE_STAGE_ORDER) {
+    out[k] = digits.slice(idx, idx + 3);
+    idx += 3;
+  }
+  return out;
+}

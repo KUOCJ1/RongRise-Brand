@@ -8,6 +8,7 @@ import {
   COMMITMENT_META,
   evaluateCourseFit,
   fitReportText,
+  encodeCourseFitCode,
   type FitInput,
   type RoleKey,
   type ExperienceKey,
@@ -54,6 +55,7 @@ export default function CourseFitPage() {
   const [company, setCompany] = useState("");
   const [submitting, setSubmitting] = useState(false);
   const [copied, setCopied] = useState(false);
+  const [codeCopied, setCodeCopied] = useState(false);
   const [leadSent, setLeadSent] = useState(false);
 
   const result: FitResult | null = useMemo(
@@ -120,6 +122,30 @@ export default function CourseFitPage() {
     }
     setTimeout(() => setCopied(false), 2500);
   }, [input, result]);
+
+  const copyScoreCode = useCallback(async () => {
+    const code = encodeCourseFitCode(input);
+    if (!code) return;
+    try {
+      await navigator.clipboard.writeText(code);
+      setCodeCopied(true);
+    } catch {
+      const ta = document.createElement("textarea");
+      ta.value = code;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        setCodeCopied(true);
+      } catch {
+        // ignore
+      }
+      document.body.removeChild(ta);
+    }
+    setTimeout(() => setCodeCopied(false), 2500);
+  }, [input]);
 
   return (
     <div className="min-h-[70vh] bg-gradient-to-b from-primary via-primary to-night text-white">
@@ -415,8 +441,8 @@ export default function CourseFitPage() {
               )}
             </div>
 
-            {/* 複製報告 */}
-            <div className="flex items-center justify-center gap-3 mb-10">
+            {/* 複製報告 / 分數碼 */}
+            <div className="flex flex-wrap items-center justify-center gap-3 mb-10">
               <button
                 onClick={copyReport}
                 className={`inline-flex items-center gap-2 text-sm font-bold px-6 py-3 rounded-full border transition-colors ${
@@ -426,6 +452,17 @@ export default function CourseFitPage() {
                 }`}
               >
                 {copied ? "✓ 已複製報告" : "📋 複製完整報告"}
+              </button>
+              <button
+                onClick={copyScoreCode}
+                className={`inline-flex items-center gap-2 text-sm font-bold px-6 py-3 rounded-full border transition-colors ${
+                  codeCopied
+                    ? "bg-accent/20 border-accent text-accent"
+                    : "bg-white/5 border-white/20 text-white/70 hover:bg-white/10 hover:text-white"
+                }`}
+                title="可在課程學習路徑推薦器貼上，結合其他診斷結果"
+              >
+                {codeCopied ? "✓ 已複製分數碼" : "📋 複製分數碼"}
               </button>
             </div>
 

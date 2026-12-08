@@ -5,6 +5,7 @@ import {
   getAllStages,
   evaluate,
   getStageKeyList,
+  encodeDiagnosisCode,
   type StageKey,
   type StageResult,
   type DiagnosisResult,
@@ -123,6 +124,7 @@ export default function AIEmployeeDiagnosisPage() {
   const [successMessage, setSuccessMessage] = useState<string | null>(null);
   const [result, setResult] = useState<DiagnosisResult | null>(null);
   const [copied, setCopied] = useState(false);
+  const [codeCopied, setCodeCopied] = useState(false);
 
   const currentStage = STAGES[currentStageIdx];
   const isLastStage = currentStageIdx === STAGES.length - 1;
@@ -252,6 +254,37 @@ export default function AIEmployeeDiagnosisPage() {
       document.body.removeChild(ta);
     }
     setTimeout(() => setCopied(false), 2500);
+  };
+
+  const copyScoreCode = async () => {
+    const scores: Record<StageKey, number[]> = {
+      recruit: [],
+      onboard: [],
+      appraise: [],
+      govern: [],
+      grow: [],
+    };
+    for (const s of STAGES) {
+      for (const q of s.questions) {
+        scores[s.key].push(answers[q.id]);
+      }
+    }
+    const code = encodeDiagnosisCode(scores);
+    if (!code) return;
+    try {
+      await navigator.clipboard.writeText(code);
+      setCodeCopied(true);
+    } catch {
+      const ta = document.createElement("textarea");
+      ta.value = code;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand("copy"); setCodeCopied(true); } catch {}
+      document.body.removeChild(ta);
+    }
+    setTimeout(() => setCodeCopied(false), 2500);
   };
 
   return (
@@ -489,7 +522,7 @@ export default function AIEmployeeDiagnosisPage() {
                   </div>
                 ))}
               </div>
-              <div className="flex items-center gap-3 mt-6 pt-5 border-t border-white/10">
+              <div className="flex flex-wrap items-center gap-3 mt-6 pt-5 border-t border-white/10">
                 <button
                   onClick={copyReport}
                   className="bg-white/10 hover:bg-white/20 text-white font-semibold px-6 py-2.5 rounded-full text-sm transition-colors"
@@ -497,7 +530,15 @@ export default function AIEmployeeDiagnosisPage() {
                 >
                   {copied ? "✓ 已複製" : "複製報告"}
                 </button>
-                <span className="text-white/40 text-xs">把結果貼給顧問，討論更聚焦</span>
+                <button
+                  onClick={copyScoreCode}
+                  className="bg-white/5 hover:bg-white/10 border border-white/10 text-white/80 font-semibold px-6 py-2.5 rounded-full text-sm transition-colors"
+                  title="可在課程學習路徑推薦器貼上，結合課程適配度判斷"
+                  aria-pressed={codeCopied}
+                >
+                  {codeCopied ? "✓ 已複製分數碼" : "複製分數碼"}
+                </button>
+                <span className="text-white/40 text-xs w-full sm:w-auto">把結果貼給顧問，討論更聚焦</span>
               </div>
             </div>
 
