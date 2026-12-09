@@ -85,15 +85,18 @@ export default async function CourseDetailPage({
       name: "榕耀管顧 RongRise Consulting",
       sameAs: "https://rong-rise.com",
     },
-    hasCourseInstance: {
-      "@type": "CourseInstance",
-      courseMode: course.courseType === "線上課程" ? "online" : "onsite",
-      startDate: course.startAt,
-      endDate: course.endAt,
-      location: course.location
-        ? { "@type": "Place", name: course.location }
-        : undefined,
-    },
+    // 籌備中的課沒有確定的開課時間，不要送假的 CourseInstance 日期給搜尋引擎
+    hasCourseInstance: preparing
+      ? undefined
+      : {
+          "@type": "CourseInstance",
+          courseMode: course.courseType === "線上課程" ? "online" : "onsite",
+          startDate: course.startAt,
+          endDate: course.endAt,
+          location: course.location
+            ? { "@type": "Place", name: course.location }
+            : undefined,
+        },
   };
 
   return (
