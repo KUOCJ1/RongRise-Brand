@@ -1,32 +1,32 @@
 {
   "videos": [
     {
-      "id": "gJabiQt9Mvc",
-      "title": "登泰國際物流｜AI 職能提升班：兩天，36 位主管把 AI Agent 做出來",
-      "date": "2026-11-22",
-      "description": "2026 年 11 月 21–22 日，高雄，登泰國際物流 36 位主管的兩天 AI 職能提升班。第一天講的是順序：基本素養、公司規定、資安配套先到位，越著急越要守住順序。",
-      "thumbnail": "https://img.youtube.com/vi/gJabiQt9Mvc/maxresdefault.jpg",
-      "thumbnailFallback": "https://img.youtube.com/vi/gJabiQt9Mvc/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=gJabiQt9Mvc"
+      "id": "Q836f2Cd0Ls",
+      "title": "加州立法：AI 客服十五分鐘內要轉真人，否則罰款",
+      "date": "2026-12-09",
+      "description": "美國加州通過一條法律：AI 客服，十五分鐘內要讓客人找得到真人，不然就罰錢。這支影片講的不是「AI 客服被禁」，而是更值得注意的那一層——加州沒有禁止用 AI 客服，它禁止的是「假裝沒有 AI」。當 AI 表現得愈來愈像人，它的隱形成本第一次被寫進法律、標上價錢。",
+      "thumbnail": "https://img.youtube.com/vi/Q836f2Cd0Ls/maxresdefault.jpg",
+      "thumbnailFallback": "https://img.youtube.com/vi/Q836f2Cd0Ls/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Q836f2Cd0Ls"
     },
     {
-      "id": "gj2nUNsTCi8",
-      "title": "每個人都聽過百岳，卻不一定知道林文安｜那份名單是怎麼來的",
-      "date": "2026-11-16",
-      "description": "每個台灣人對百岳一定不陌生，甚至說是台灣的驕傲。但是林文安這個名字，卻不一定有人知道。1972 年 12 月 5 日，他和幾位岳界前輩在羊頭山頂宣布成立百岳俱樂部，公布那一百座山的名單。兩年五個月後，他在他最愛的三千公尺高山上，因為失溫離開人世。",
-      "thumbnail": "https://img.youtube.com/vi/gj2nUNsTCi8/maxresdefault.jpg",
-      "thumbnailFallback": "https://img.youtube.com/vi/gj2nUNsTCi8/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=gj2nUNsTCi8"
+      "id": "bir-n3c7EyM",
+      "title": "AI 幫新人把工作做完，三年後資深人才從哪來？｜人才培育債 #Shorts",
+      "date": "2026-12-07",
+      "description": "公司把新人最常做的工作交給 AI，三年後，資深人才從哪來？11 月 23 日 Fortune 刊出 LinkedIn 執行長 Dan Shapero 的訪問，他說現在的市場是「凍結的就業市場」，對職涯前期的人特別不友善。",
+      "thumbnail": "https://img.youtube.com/vi/bir-n3c7EyM/maxresdefault.jpg",
+      "thumbnailFallback": "https://img.youtube.com/vi/bir-n3c7EyM/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=bir-n3c7EyM"
     },
     {
-      "id": "z5QxsLUf1Hw",
-      "title": "砍了一百年，長回來的是責任層｜組織層級的三種功能",
-      "date": "2026-11-15",
-      "description": "每一次組織扁平化，砍掉的層級幾年後又長回來。1911 年泰勒把動作切開，讓人可以被測量；1955 年帕金森數英國海軍，船少了三分之二，管船的人每年還是多將近 6%；1980 年代威爾許拆層級；2010 年代 Holacracy 直接拿掉管理職。每一次理由都對，組織卻沒有變小。",
-      "thumbnail": "https://img.youtube.com/vi/z5QxsLUf1Hw/maxresdefault.jpg",
-      "thumbnailFallback": "https://img.youtube.com/vi/z5QxsLUf1Hw/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=z5QxsLUf1Hw"
+      "id": "1wUcbuh9smQ",
+      "title": "Dcard 的 100 個 Agent：差別不在工具，在流程",
+      "date": "2026-12-01",
+      "description": "Dcard 內部現在有一百多個 AI Agent 跑在生產環境，九成以上團隊成員每週靠它們完成任務。這不是實驗室裡的 demo，是每天在用的東西。",
+      "thumbnail": "https://img.youtube.com/vi/1wUcbuh9smQ/maxresdefault.jpg",
+      "thumbnailFallback": "https://img.youtube.com/vi/1wUcbuh9smQ/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=1wUcbuh9smQ"
     }
   ],
-  "fetchedAt": "2026-11-24T04:42:49Z"
+  "fetchedAt": "2026-12-09T14:47:43Z"
 }
