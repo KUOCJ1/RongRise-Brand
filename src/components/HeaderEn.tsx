@@ -32,7 +32,7 @@ export default function HeaderEn() {
         </Link>
 
         {/* Desktop Nav */}
-        <nav className="hidden lg:flex items-center gap-1">
+        <nav className="hidden xl:flex items-center gap-1">
           {navItems.map((item) => (
             <Link
               key={item.href}
@@ -59,14 +59,8 @@ export default function HeaderEn() {
           </div>
         </nav>
 
-        {/* CTA + Language (Desktop) */}
-        <div className="hidden lg:flex items-center gap-3 shrink-0">
-          <Link
-            href="/"
-            className="text-[13px] font-medium text-text-secondary hover:text-primary transition-colors whitespace-nowrap"
-          >
-            中文
-          </Link>
+        {/* CTA (Desktop) */}
+        <div className="hidden xl:flex items-center gap-3 shrink-0">
           <Link
             href="/en/about#contact"
             className="btn-primary text-sm py-2 px-5 whitespace-nowrap"
@@ -78,7 +72,7 @@ export default function HeaderEn() {
         {/* Mobile Menu Button */}
         <button
           onClick={() => setMobileOpen(!mobileOpen)}
-          className="lg:hidden p-2 rounded-md hover:bg-surface-hover transition-colors"
+          className="xl:hidden p-2 rounded-md hover:bg-surface-hover transition-colors"
           aria-label="Menu"
         >
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
@@ -100,7 +94,7 @@ export default function HeaderEn() {
 
       {/* Mobile Nav */}
       {mobileOpen && (
-        <div className="lg:hidden border-t border-border bg-surface">
+        <div className="xl:hidden border-t border-border bg-surface">
           <nav className="flex flex-col px-4 py-3 gap-1">
             {navItems.map((item) => (
               <Link

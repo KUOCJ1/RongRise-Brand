@@ -40,7 +40,7 @@ export default function Header() {
         </Link>
 
         {/* Desktop Nav */}
-        <nav className="hidden lg:flex items-center gap-0.5">
+        <nav className="hidden xl:flex items-center gap-0.5">
           {navItems.map((item) => (
             <Link
               key={item.href}
@@ -67,20 +67,8 @@ export default function Header() {
           </div>
         </nav>
 
-        {/* CTA + Language (Desktop) */}
-        <div className="hidden lg:flex items-center gap-3 shrink-0">
-          <Link
-            href="/newsletter"
-            className="text-[14px] font-medium text-text-secondary hover:text-primary transition-colors whitespace-nowrap hidden xl:inline"
-          >
-            📬 訂閱電子報
-          </Link>
-          <Link
-            href="/en"
-            className="text-[14px] font-medium text-text-secondary hover:text-primary transition-colors whitespace-nowrap hidden xl:inline"
-          >
-            English
-          </Link>
+        {/* CTA (Desktop) */}
+        <div className="hidden xl:flex items-center gap-3 shrink-0">
           <Link
             href="/about#contact"
             className="btn-primary text-sm py-2 px-5 whitespace-nowrap"
@@ -92,7 +80,7 @@ export default function Header() {
         {/* Mobile Menu Button */}
         <button
           onClick={() => setMobileOpen(!mobileOpen)}
-          className="lg:hidden p-2 rounded-md hover:bg-surface-hover transition-colors"
+          className="xl:hidden p-2 rounded-md hover:bg-surface-hover transition-colors"
           aria-label="選單"
         >
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
@@ -114,7 +102,7 @@ export default function Header() {
 
       {/* Mobile Nav */}
       {mobileOpen && (
-        <div className="lg:hidden border-t border-border bg-white">
+        <div className="xl:hidden border-t border-border bg-white">
           <nav className="flex flex-col px-4 py-3 gap-1">
             {navItems.map((item) => (
               <Link
