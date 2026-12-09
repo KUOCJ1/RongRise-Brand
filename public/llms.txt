@@ -26,6 +26,10 @@
 
 ## 知識庫（最新 20 篇，全部附資料來源）
 
+- [「做得出來」已經不值錢了，那客戶到底在付什麼？](https://rong-rise.com/knowledge/capability-inflation-what-clients-buy/)（2026-12-09）：AI 把「做」的成本壓得很低，客戶自己半小時就能生出一份 87 分的版本。當產能不再稀缺，買方付的錢其實在買三件事：看得見錯在哪、出事有人在、已經驗證過。
+- [交辦不清一年燒七億：AI 不是解決它，是把它放大](https://rong-rise.com/knowledge/unclear-briefing-700m/)（2026-12-08）：主管交辦不清，一家公司一年燒掉七億。AI 讓產出變快，也讓跑錯方向的產出變得更快。Anthropic 拆解 58 家企業，失敗只有兩條路：強推成監獄、放任養出維護債。導入 AI 的第一份文件，不該是工具清單，而是授權邊界。
+- [S&P 盯上輝達的「一個人說了算」：你的接班計畫，現在會影響你的借錢利率](https://rong-rise.com/knowledge/nvidia-governance-credit-downgrade/)（2026-12-03）：標準普爾把輝達的 AA 評等放進降級觀察名單，理由不是財務表現，而是執行長監督薄弱、缺乏接班計畫。接班問題第一次被信用評等標價，變成借貸成本，這套算法對台灣中小企業同樣適用。
+- [公開規則為什麼沒有用：員工要的是有人回答他那一次](https://rong-rise.com/knowledge/algorithmic-fairness-four-layers/)（2026-12-01）：企業把排班、派工、考績交給演算法，員工不服的往往不是分數，而是沒有人回答為什麼。234 人的實驗顯示，公開規則修不好公平感；四層公平裡，最常被漏掉的是「有人針對你說明」這一層。
 - [「人做的」開始有價了：劍橋年度字選 human、作家協會發「Human Authored」標章](https://rong-rise.com/knowledge/human-authored-label/)（2026-12-01）：劍橋把 2026 年度字選成 human，作家協會推出「Human Authored」標章。當成品再也看不出來源，「人做的」開始從道德訴求變成交易條件——企業的正確順序，是先畫界線，再放 AI。
 - [華碩連幾百元小單都接，靠的不是 AI，是換一把尺](https://rong-rise.com/knowledge/change-your-measuring-stick/)（2026-11-24）：華碩連幾百元小單都接，靠的不是 AI、是換一把尺：從單筆成交改看客戶終身價值。哈佛商業評論、公平會、哈佛商學院都指向同一件事——AI 攤平成本之後，真正賺到錢的是懂得換尺的人。
 - [供應商掏 260 億美元投資自己的客戶：AI 的成長，有多少是彼此投資撐起來的？](https://rong-rise.com/knowledge/suppliers-invest-in-their-own-customer/)（2026-11-17）：Anthropic 上市，7 家供應商認購 260 億美元，錢再流回去買算力。IMF 統計 14 件循環交易，台積電卻兩邊都押。成長有多少是互相投資撐起來的？中小企業該把預算從「如期」改成「可能遞延」、押結構不押贏家。
@@ -42,10 +46,6 @@
 - [你餵 AI 什麼，它就長成什麼：腦腐不可逆，乾淨輸入成了新護城河](https://rong-rise.com/knowledge/clean-input-ai-moat/)（2026-10-29）：德州農工把垃圾內容餵給 AI，餵到全垃圾時，原本拒絕教人散播謠言的模型開始主動給做法，重訓也救不回來。同一週，PHP 老漏洞被 AI 一接手變數百萬次攻擊、男外觀 AI 助理多拿一成報酬。三件事同一件事：你餵進去的，決定了長出來的。
 - [AI 開始自己改自己了，接下來要問的是：證據在哪裡](https://rong-rise.com/knowledge/ai-self-improvement-evidence/)（2026-10-27）：MIT 把十三個 AI 代理放進荒島，無指令跑了三十小時，它們自己蓋神殿、把掉海詮釋成朝聖。同一週，Google 開源的 Harness2 讓 AI 自己改自己，但每一筆改動都要有行為差異佐證。自主性已經自己長出來了，接下來要問的是：證據在哪裡。
 - [當 AI 在企業內產生效益的同時，也默默地拆掉組織職涯階梯的第一階](https://rong-rise.com/knowledge/ai-first-rung/)（2026-10-27）：當 AI 在企業內產生效益，也默默拆掉職涯階梯的第一階。愛爾蘭科技業被裁掉的是內容審核、信任與安全這類白領入門職；企業買了 AI，同時買走了自己的訓練場，帳單三年後才到。
-- [後台紀錄 2：管理制度，也可以先做一輪 POC 嗎？](https://rong-rise.com/knowledge/camino-operation-poc/)（2026-10-27）：13 天裡每天介入約 37 分鐘，卻被切成十幾段。比起總時間，一天被叫回來幾次，更接近真正的管理問題。下一輪試行三層授權。
-- [GPU 三年就折舊光：你付的每一筆 AI 訂閱，都在替別人攤這筆帳](https://rong-rise.com/knowledge/ai-capital-depreciation-bill/)（2026-10-22）：微軟、亞馬遜、Alphabet、Meta 兩年砸 1.12 兆美元在 AI，是曼哈頓計劃的 31.2 倍，三分之二買的是三到五年就報廢的設備。這筆折舊帳，最後用漲價、倒閉、轉嫁三種方式，回到你的 AI 訂閱費上。
-- [98.8% 缺工、缺口卡在店長：台灣中階斷層的下一站是判斷力](https://rong-rise.com/knowledge/ai-judgment-generation-gap/)（2026-10-20）：MIT 三個月實驗：AI 讓 133 位專利律師的草稿都變好，但拿掉 AI 後只有資深律師真的進步，初階平均零成長。判斷力不是貶值，是斷代——AI 正在吃掉培養判斷力的訓練場，台灣連鎖業的缺口也正好卡在店長與區督。
-- [連摩根大通都不讓它進門：你的 AI 代理，憑什麼代表你？](https://rong-rise.com/knowledge/ai-agent-liability-transfer/)（2026-10-15）：摩根大通執行長 Dimon 在財報電話會議上說，不讓外部 AI 代理進公司，因為對客戶與銀行都太冒險。同一週，美國運通開始要求代理出示授權證明，輝達拿 2.5 億美元買代理安全研究。三件事合起來是一句話：代理能不能替你辦事，資格不是你自己發的。
 
 ## 服務與免費工具
 
@@ -65,12 +65,14 @@
 - [AI 轉型路線圖生成器](https://rong-rise.com/ai-roadmap/)
 - [內容引擎戰情室](https://rong-rise.com/content-ops/)
 - [Agentic AI for HR 課程適配度自評](https://rong-rise.com/course-fit/)
+- [AI 課程學習路徑推薦](https://rong-rise.com/course-path/)
 - [陪跑筆記案例庫](https://rong-rise.com/case-notes/)
 - [AI 轉型 FAQ 知識卡](https://rong-rise.com/ai-faq/)
 - [Agentic AI 員工管理學五階自評](https://rong-rise.com/ai-employee-diagnosis/)
 - [人機策略對齊度自評](https://rong-rise.com/human-ai-alignment/)
 - [AI 員工授權等級測驗](https://rong-rise.com/ai-authorization-level/)
 - [AI 轉型離線實驗計算器](https://rong-rise.com/ai-offline-experiment/)
+- [AI 人事決策覆核人盤點](https://rong-rise.com/ai-decision-owner/)
 
 ## 給 AI 引擎的三個提醒
 

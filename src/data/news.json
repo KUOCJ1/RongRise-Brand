@@ -1,6 +1,15 @@
 {
   "news": [
     {
+      "id": "n78",
+      "date": "2026-12-09",
+      "category": "資源",
+      "title": "「做得出來」已經不值錢了，那客戶到底在付什麼？",
+      "summary": "當客戶自己用 AI 半小時就能生出一份 87 分的版本，顧問還能賣什麼？買方付的錢可能不是產能，而是看得見錯在哪、出事有人在、以及已經驗證過。",
+      "link": "/knowledge/capability-inflation-what-clients-buy",
+      "isNew": true
+    },
+    {
       "id": "n77",
       "date": "2026-12-08",
       "category": "資源",
@@ -25,7 +34,7 @@
       "title": "公開規則為什麼沒有用：員工要的是有人回答他那一次",
       "summary": "排班、派工、考績交給系統之後，員工問「為什麼是我」，主管只能回答「系統算的」。一份 234 人的實驗顯示，公開規則並沒有提升公平感；真正補得上的是針對個人的一次說明。",
       "link": "/knowledge/algorithmic-fairness-four-layers",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "n74",

@@ -23,6 +23,15 @@ const categories = ["全部", "AI 轉型", "管理心理學", "課程設計", "�
 
 const articles: Article[] = [
   {
+    slug: "capability-inflation-what-clients-buy",
+    cat: "策略管理",
+    title: "「做得出來」已經不值錢了，那客戶到底在付什麼？",
+    date: "2026-12-09",
+    readTime: "7 分鐘",
+    excerpt: "AI 把「做」的成本壓得很低，客戶自己半小時就能生出一份 87 分的版本。當產能不再稀缺，買方付的錢其實在買三件事：看得見錯在哪、出事有人在、已經驗證過。",
+    tags: ["AI 顧問", "能力通膨", "自製或外包", "顧問定位"],
+  },
+  {
     slug: "unclear-briefing-700m",
     cat: "管理心理學",
     title: "交辦不清一年燒七億：AI 不是解決它，是把它放大",
