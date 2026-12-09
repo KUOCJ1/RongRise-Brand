@@ -1,32 +1,27 @@
 {
- "generatedAt": "2026-12-08T05:21:05Z",
+ "generatedAt": "2026-12-09T05:21:07Z",
  "engine": {
   "name": "小哈內容引擎",
   "startDate": "2026-05-31",
-  "daysRunning": 192
+  "daysRunning": 193
  },
  "stats": {
-  "scanDays": 171,
+  "scanDays": 172,
   "weekArticles": 79,
-  "articles": 113,
-  "newsItems": 76,
+  "articles": 115,
+  "newsItems": 78,
   "newsletterIssues": 40,
   "subscribers": 23,
   "confirmedSubscribers": 15,
   "videos": 43,
-  "views": 1706,
-  "channelSubscribers": 22,
+  "views": 2537,
+  "channelSubscribers": 23,
   "insights": 24,
-  "socialPosts": 107,
+  "socialPosts": 110,
   "igCards": 61,
-  "competitorReports": 170
+  "competitorReports": 171
  },
  "activity": [
-  {
-   "date": "2026-12-02",
-   "count": 12,
-   "topics": []
-  },
   {
    "date": "2026-12-03",
    "count": 10,
@@ -56,13 +51,18 @@
    "date": "2026-12-08",
    "count": 12,
    "topics": []
+  },
+  {
+   "date": "2026-12-09",
+   "count": 12,
+   "topics": []
   }
  ],
  "latest": {
   "article": {
-   "title": "S&P 盯上輝達的「一個人說了算」：你的接班計畫，現在會影響你的借錢利率",
-   "date": "2026-12-03",
-   "url": "/knowledge/nvidia-governance-credit-downgrade"
+   "title": "「做得出來」已經不值錢了，那客戶到底在付什麼？",
+   "date": "2026-12-09",
+   "url": "/knowledge/capability-inflation-what-clients-buy"
   },
   "newsletter": "🦞 榕賀觀點 第 40 期 — 2026-12-08",
   "video": {
@@ -76,20 +76,20 @@
   {
    "keyword": "人力資源",
    "icon": "📋",
-   "count": 36,
+   "count": 37,
    "momentum": "flat"
   },
   {
    "keyword": "組織與管理",
    "icon": "🏢",
-   "count": 33,
-   "momentum": "down"
+   "count": 36,
+   "momentum": "flat"
   },
   {
    "keyword": "成本與投資",
    "icon": "💰",
-   "count": 25,
-   "momentum": "flat"
+   "count": 30,
+   "momentum": "up"
   },
   {
    "keyword": "晶片與算力",
@@ -98,9 +98,9 @@
    "momentum": "flat"
   },
   {
-   "keyword": "AI Agent",
-   "icon": "🤖",
-   "count": 15,
+   "keyword": "企業導入",
+   "icon": "🚀",
+   "count": 18,
    "momentum": "up"
   }
  ]
