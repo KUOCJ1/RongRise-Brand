@@ -237,7 +237,7 @@ function FragmentationChart() {
           次數
         </text>
         {[0, 10, 20].map((t) => (
-          <text key={t} x={padL - 8} y={yVisit(t) + 4} textAnchor="end" fontSize="11" fill="#9CA3AF">
+          <text key={t} x={padL - 8} y={yVisit(t) + 4} textAnchor="end" fontSize="11" fill="#9AA5B1">
             {t}
           </text>
         ))}
@@ -293,7 +293,7 @@ function WaitBar() {
         </div>
         <div
           className="flex items-center justify-center text-xs font-bold md:text-sm"
-          style={{ width: `${100 - nightPct}%`, background: "#C9D3DF", color: NAVY }}
+          style={{ width: `${100 - nightPct}%`, background: "var(--color-gray-200)", color: NAVY }}
         >
           白天等 35 小時
         </div>
@@ -304,7 +304,7 @@ function WaitBar() {
           半夜（在等我睡覺）
         </span>
         <span className="inline-flex items-center gap-2">
-          <span className="inline-block h-3 w-3 rounded" style={{ background: "#C9D3DF" }} />
+          <span className="inline-block h-3 w-3 rounded" style={{ background: "var(--color-gray-200)" }} />
           白天（在等我上線）
         </span>
       </div>

@@ -86,11 +86,11 @@ export default function Post() {
                 <p className="font-bold text-[#CC5555] text-sm mb-1">🎬 小影（影匠）</p>
                 <p className="text-text-secondary text-xs leading-relaxed">管影片生產。目前唯一亮紅燈的成員——上週跑失敗了。</p>
               </div>
-              <div className="bg-[#F0F4F8] border border-[#d0d8e0] rounded-xl p-4">
+              <div className="bg-surface border border-[#d0d8e0] rounded-xl p-4">
                 <p className="font-bold text-[#556677] text-sm mb-1">🏥 小醫（醫師）</p>
                 <p className="text-text-secondary text-xs leading-relaxed">每 60 分鐘確認 bot 還活著。24/7 全年無休。</p>
               </div>
-              <div className="bg-[#F0F4F8] border border-[#d0d8e0] rounded-xl p-4">
+              <div className="bg-surface border border-[#d0d8e0] rounded-xl p-4">
                 <p className="font-bold text-[#556677] text-sm mb-1">🧠 小腦（腦檢）</p>
                 <p className="text-text-secondary text-xs leading-relaxed">每天早上檢查第二大腦的檔案數量、空連結、git log。</p>
               </div>
