@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-08T00:30:57Z",
+  "generatedAt": "2026-12-09T00:30:57Z",
   "periods": {
-    "content": "累計至 2026-12-08；近 30 天＝2026-11-08 起",
+    "content": "累計至 2026-12-09；近 30 天＝2026-11-09 起",
     "health": "無",
     "schedule": "事故統計近 30 天；執行紀錄為資料庫保留區間",
-    "management": "2026-10-03 ~ 2026-12-06（65 天）"
+    "management": "2026-10-03 ~ 2026-12-07（66 天）"
   },
   "headline": [
     {
@@ -12,7 +12,7 @@
       "label": "內容產出",
       "value": 113,
       "unit": "篇文章",
-      "note": "近 30 天新增 11 篇"
+      "note": "近 30 天新增 12 篇"
     },
     {
       "key": "uptime",
@@ -24,29 +24,29 @@
     {
       "key": "incidents",
       "label": "未結事故",
-      "value": 1,
+      "value": 0,
       "unit": "件",
       "note": "近 30 天 5 筆告警，涉及 5 支排程"
     },
     {
       "key": "attention",
       "label": "每天在場",
-      "value": 42.0,
+      "value": 41.4,
       "unit": "分鐘（中位數）",
-      "note": "實驗期 37.1 分；19/65 天達標"
+      "note": "實驗期 37.1 分；19/66 天達標"
     }
   ],
   "content": {
     "articles": 113,
-    "articles30d": 11,
-    "newsletters": 39,
-    "videos": 42,
+    "articles30d": 12,
+    "newsletters": 40,
+    "videos": 43,
     "videos30d": 3,
     "igCards": 61,
-    "socialPosts": 106,
-    "scanDays": 170,
-    "competitorReports": 169,
-    "insights": 23,
+    "socialPosts": 107,
+    "scanDays": 171,
+    "competitorReports": 170,
+    "insights": 24,
     "monthly": [
       {
         "month": "2026-05",
@@ -78,10 +78,17 @@
       },
       {
         "month": "2026-12",
-        "count": 3
+        "count": 4
       }
     ],
     "articleList": [
+      {
+        "date": "2026-12-08",
+        "title": "交辦不清一年燒七億：AI 不是解決它，是把它放大",
+        "slug": "unclear-briefing-700m",
+        "url": "/knowledge/unclear-briefing-700m",
+        "cat": "管理心理學"
+      },
       {
         "date": "2026-12-03",
         "title": "S&P 盯上輝達的「一個人說了算」：你的接班計畫，現在會影響你的借錢利率",
@@ -354,16 +361,14 @@
         "slug": "narrow-ring-change-management",
         "url": "/knowledge/narrow-ring-change-management",
         "cat": "策略管理"
-      },
-      {
-        "date": "2026-09-14",
-        "title": "效率隱藏：AI 省下的時間，為什麼沒有回到員工身上",
-        "slug": "efficiency-concealment-ai-productivity",
-        "url": "/knowledge/efficiency-concealment-ai-productivity",
-        "cat": "人才策略"
       }
     ],
     "videoList": [
+      {
+        "title": "AI 幫新人把工作做完，三年後資深人才從哪來？｜人才培育債 #Shorts",
+        "date": "2026-12-07",
+        "url": "https://www.youtube.com/watch?v=bir-n3c7EyM"
+      },
       {
         "title": "AI 轉型不是導入，是重寫一條產線",
         "date": "2026-12-01",
@@ -373,11 +378,6 @@
         "title": "AI 客服三步：先分類，再建知識庫，最後把門檻寫死",
         "date": "2026-12-01",
         "url": "https://www.youtube.com/watch?v=HXGcnmiRRd8"
-      },
-      {
-        "title": "94% 在投，5% 賺到：你的 AI 停在哪一層？",
-        "date": "2026-12-01",
-        "url": "https://www.youtube.com/watch?v=5LDDvua706w"
       }
     ],
     "latest": {
@@ -386,13 +386,13 @@
         "date": "2026-12-03",
         "url": "/knowledge/nvidia-governance-credit-downgrade"
       },
-      "newsletter": "🦞 榕賀觀點 第 39 期 — 2026-12-03",
+      "newsletter": "🦞 榕賀觀點 第 40 期 — 2026-12-08",
       "video": {
-        "title": "AI 轉型不是導入，是重寫一條產線",
-        "date": "2026-12-01",
-        "url": "https://www.youtube.com/watch?v=vBCvcyChGCw"
+        "title": "AI 幫新人把工作做完，三年後資深人才從哪來？｜人才培育債 #Shorts",
+        "date": "2026-12-07",
+        "url": "https://www.youtube.com/watch?v=bir-n3c7EyM"
       },
-      "insight": "2026-W49.md"
+      "insight": "2026-W50.md"
     }
   },
   "health": {
@@ -407,51 +407,51 @@
         "url": "https://rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.07
+        "seconds": 0.08
       },
       {
         "name": "第二大腦",
         "url": "https://brain.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.11
+        "seconds": 0.13
       },
       {
         "name": "AI 落地頁",
         "url": "https://ai.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.05
+        "seconds": 0.04
       },
       {
         "name": "職能評測",
         "url": "https://assess.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.03
+        "seconds": 0.05
       },
       {
         "name": "n8n 自動化",
         "url": "https://n8n.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.05
+        "seconds": 0.04
       },
       {
         "name": "管理後台",
         "url": "https://admin.rong-rise.com/",
         "code": "401",
         "ok": true,
-        "seconds": 0.04
+        "seconds": 0.03
       }
     ],
-    "liveAt": "2026-12-08 00:30 UTC"
+    "liveAt": "2026-12-09 00:30 UTC"
   },
   "schedule": {
     "incidents30d": 5,
     "incidentJobs": 5,
     "incidentDays": 3,
-    "open": 1,
+    "open": 0,
     "types": [
       {
         "type": "script",
@@ -464,7 +464,7 @@
     ],
     "executions": 1002,
     "executionsOk": 1000,
-    "executionsFrom": "2026-12-07T12:33:56",
+    "executionsFrom": "2026-12-08T12:30:56",
     "incidents": [
       {
         "job": "633f2cb922d3",
@@ -477,9 +477,9 @@
       {
         "job": "3dcc66602635",
         "type": "agent",
-        "state": "alerted",
+        "state": "resolved",
         "first": "2026-12-01 10:15",
-        "closed": "",
+        "closed": "2026-12-08 10:52",
         "error": "RuntimeError: HTTP 400: Model kimi-k2.7-code isn't included in OpenCode Go. See the models it includes at http"
       },
       {
@@ -787,16 +787,16 @@
         "error": "Script exited with code 1"
       }
     ],
-    "jobs": 97,
-    "jobsEnabled": 86
+    "jobs": 98,
+    "jobsEnabled": 87
   },
   "management": {
-    "days": 65,
-    "medianOnline": 42.0,
+    "days": 66,
+    "medianOnline": 41.4,
     "experimentMedian": 37.1,
-    "avgOnline": 47.5,
-    "totalHours": 51.4,
-    "medianVisits": 15,
+    "avgOnline": 47.3,
+    "totalHours": 52.1,
+    "medianVisits": 15.0,
     "perVisit": 2.6,
     "daysUnder30": 19,
     "daily": [
@@ -1124,6 +1124,11 @@
         "date": "2026-12-06",
         "min": 27.3,
         "visits": 12
+      },
+      {
+        "date": "2026-12-07",
+        "min": 38.0,
+        "visits": 17
       }
     ]
   },
@@ -1131,8 +1136,8 @@
     "subscribers": 23,
     "confirmed": 15,
     "pending": 6,
-    "views": 1450,
-    "channelSubscribers": 20
+    "views": 1706,
+    "channelSubscribers": 22
   },
   "rework": {
     "period": "近 30 天（重工帳本 state/rework_log.jsonl）",

@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-08 08:30",
- "today": "2026-12-08",
+ "generated_at": "2026-12-09 08:30",
+ "today": "2026-12-09",
  "horizon": {
-  "start": "2026-12-08",
-  "end": "2027-01-04",
+  "start": "2026-12-09",
+  "end": "2027-01-05",
   "days": 28
  },
  "channels": [
@@ -16,11 +16,11 @@
     "max_per_day": 1,
     "min_gap_hours": 36
    },
-   "next14": 3,
+   "next14": 4,
    "weeks": [
     {
      "label": "12/7–12/13",
-     "count": 1,
+     "count": 2,
      "target": 3
     },
     {
@@ -113,7 +113,7 @@
    "weeks": [
     {
      "label": "12/7–12/13",
-     "count": 0,
+     "count": 1,
      "target": 2
     },
     {
@@ -225,11 +225,6 @@
  ],
  "days": [
   {
-   "date": "2026-12-08",
-   "weekday": "二",
-   "items": []
-  },
-  {
    "date": "2026-12-09",
    "weekday": "三",
    "items": []
@@ -242,7 +237,18 @@
   {
    "date": "2026-12-11",
    "weekday": "五",
-   "items": []
+   "items": [
+    {
+     "date": "2026-12-11",
+     "channel": "linkedin",
+     "title": "批次佇列自動發布（ai-entrepreneur-paradox）",
+     "slug": "ai-entrepreneur-paradox",
+     "status": "scheduled",
+     "time": "09:00",
+     "source": "pending_batches.json（每日 09:00 自動發）",
+     "_order": 3
+    }
+   ]
   },
   {
    "date": "2026-12-12",
@@ -424,6 +430,11 @@
    "date": "2027-01-04",
    "weekday": "一",
    "items": []
+  },
+  {
+   "date": "2027-01-05",
+   "weekday": "二",
+   "items": []
   }
  ],
  "alerts": [
@@ -487,10 +498,20 @@
    "name": "li-batch-publish",
    "id": "377b5f6328cc",
    "display": "0 1 * * *",
-   "next_run_at": "2026-12-08T01:00"
+   "next_run_at": "2026-12-09T01:00"
   }
  ],
  "upcoming": [
+  {
+   "date": "2026-12-11",
+   "channel": "linkedin",
+   "title": "批次佇列自動發布（ai-entrepreneur-paradox）",
+   "slug": "ai-entrepreneur-paradox",
+   "status": "scheduled",
+   "time": "09:00",
+   "source": "pending_batches.json（每日 09:00 自動發）",
+   "_order": 3
+  },
   {
    "date": "2026-12-13",
    "channel": "linkedin",
@@ -499,6 +520,15 @@
    "status": "scheduled",
    "source": "pending_batches.json（每日台北 09:00 批次發布）",
    "_order": 3
+  },
+  {
+   "date": "2026-12-15",
+   "channel": "article",
+   "title": "小賀成長日記（兩週一則，草稿待審）",
+   "slug": "xiaoha-journey-2026-12-15",
+   "status": "planned",
+   "source": "cron 13d3f700c472",
+   "_order": 0
   }
  ],
  "source_note": "plan.json＝計畫；published＝實際紀錄；scheduled＝已排定的 cron。"
