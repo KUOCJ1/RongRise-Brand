@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-09T00:30:57Z",
+  "generatedAt": "2026-12-10T00:30:49Z",
   "periods": {
-    "content": "累計至 2026-12-09；近 30 天＝2026-11-09 起",
+    "content": "累計至 2026-12-10；近 30 天＝2026-11-10 起",
     "health": "無",
     "schedule": "事故統計近 30 天；執行紀錄為資料庫保留區間",
-    "management": "2026-10-03 ~ 2026-12-07（66 天）"
+    "management": "2026-10-03 ~ 2026-12-08（67 天）"
   },
   "headline": [
     {
       "key": "content",
       "label": "內容產出",
-      "value": 113,
+      "value": 115,
       "unit": "篇文章",
-      "note": "近 30 天新增 12 篇"
+      "note": "近 30 天新增 13 篇"
     },
     {
       "key": "uptime",
@@ -24,28 +24,28 @@
     {
       "key": "incidents",
       "label": "未結事故",
-      "value": 0,
+      "value": 2,
       "unit": "件",
-      "note": "近 30 天 5 筆告警，涉及 5 支排程"
+      "note": "近 30 天 7 筆告警，涉及 7 支排程"
     },
     {
       "key": "attention",
       "label": "每天在場",
-      "value": 41.4,
+      "value": 42.0,
       "unit": "分鐘（中位數）",
-      "note": "實驗期 37.1 分；19/66 天達標"
+      "note": "實驗期 37.1 分；19/67 天達標"
     }
   ],
   "content": {
-    "articles": 113,
-    "articles30d": 12,
+    "articles": 115,
+    "articles30d": 13,
     "newsletters": 40,
     "videos": 43,
     "videos30d": 3,
     "igCards": 61,
-    "socialPosts": 107,
-    "scanDays": 171,
-    "competitorReports": 170,
+    "socialPosts": 110,
+    "scanDays": 172,
+    "competitorReports": 171,
     "insights": 24,
     "monthly": [
       {
@@ -78,10 +78,17 @@
       },
       {
         "month": "2026-12",
-        "count": 4
+        "count": 5
       }
     ],
     "articleList": [
+      {
+        "date": "2026-12-09",
+        "title": "「做得出來」已經不值錢了，那客戶到底在付什麼？",
+        "slug": "capability-inflation-what-clients-buy",
+        "url": "/knowledge/capability-inflation-what-clients-buy",
+        "cat": "策略管理"
+      },
       {
         "date": "2026-12-08",
         "title": "交辦不清一年燒七億：AI 不是解決它，是把它放大",
@@ -354,37 +361,30 @@
         "slug": "ai-compliance-2027-taiwan-sme",
         "url": "/knowledge/ai-compliance-2027-taiwan-sme",
         "cat": "AI 轉型"
-      },
-      {
-        "date": "2026-09-14",
-        "title": "最窄的那一圈，才是關鍵資訊",
-        "slug": "narrow-ring-change-management",
-        "url": "/knowledge/narrow-ring-change-management",
-        "cat": "策略管理"
       }
     ],
     "videoList": [
+      {
+        "title": "加州立法：AI 客服十五分鐘內要轉真人，否則罰款",
+        "date": "2026-12-09",
+        "url": "https://www.youtube.com/watch?v=Q836f2Cd0Ls"
+      },
       {
         "title": "AI 幫新人把工作做完，三年後資深人才從哪來？｜人才培育債 #Shorts",
         "date": "2026-12-07",
         "url": "https://www.youtube.com/watch?v=bir-n3c7EyM"
       },
       {
-        "title": "AI 轉型不是導入，是重寫一條產線",
+        "title": "Dcard 的 100 個 Agent：差別不在工具，在流程",
         "date": "2026-12-01",
-        "url": "https://www.youtube.com/watch?v=vBCvcyChGCw"
-      },
-      {
-        "title": "AI 客服三步：先分類，再建知識庫，最後把門檻寫死",
-        "date": "2026-12-01",
-        "url": "https://www.youtube.com/watch?v=HXGcnmiRRd8"
+        "url": "https://www.youtube.com/watch?v=1wUcbuh9smQ"
       }
     ],
     "latest": {
       "article": {
-        "title": "S&P 盯上輝達的「一個人說了算」：你的接班計畫，現在會影響你的借錢利率",
-        "date": "2026-12-03",
-        "url": "/knowledge/nvidia-governance-credit-downgrade"
+        "title": "「做得出來」已經不值錢了，那客戶到底在付什麼？",
+        "date": "2026-12-09",
+        "url": "/knowledge/capability-inflation-what-clients-buy"
       },
       "newsletter": "🦞 榕賀觀點 第 40 期 — 2026-12-08",
       "video": {
@@ -407,7 +407,7 @@
         "url": "https://rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.08
+        "seconds": 0.07
       },
       {
         "name": "第二大腦",
@@ -421,14 +421,14 @@
         "url": "https://ai.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.04
+        "seconds": 0.05
       },
       {
         "name": "職能評測",
         "url": "https://assess.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.05
+        "seconds": 0.03
       },
       {
         "name": "n8n 自動化",
@@ -442,30 +442,50 @@
         "url": "https://admin.rong-rise.com/",
         "code": "401",
         "ok": true,
-        "seconds": 0.03
+        "seconds": 0.02
       }
     ],
-    "liveAt": "2026-12-09 00:30 UTC"
+    "liveAt": "2026-12-10 00:30 UTC"
   },
   "schedule": {
-    "incidents30d": 5,
-    "incidentJobs": 5,
-    "incidentDays": 3,
-    "open": 0,
+    "incidents30d": 7,
+    "incidentJobs": 7,
+    "incidentDays": 4,
+    "open": 2,
     "types": [
       {
         "type": "script",
-        "count": 3
+        "count": 4
       },
       {
         "type": "agent",
         "count": 2
+      },
+      {
+        "type": "unknown",
+        "count": 1
       }
     ],
     "executions": 1002,
-    "executionsOk": 1000,
-    "executionsFrom": "2026-12-08T12:30:56",
+    "executionsOk": 998,
+    "executionsFrom": "2026-12-09T12:20:48",
     "incidents": [
+      {
+        "job": "315e2192dbcf",
+        "type": "script",
+        "state": "alerted",
+        "first": "2026-12-09 21:00",
+        "closed": "",
+        "error": "Script exited with code 1"
+      },
+      {
+        "job": "aa62a75063f5",
+        "type": "unknown",
+        "state": "alerted",
+        "first": "2026-12-09 16:30",
+        "closed": "",
+        "error": "RuntimeError: HTTP 402: Your OpenCode Go limit is used up. Use balance is on, but your balance is empty. Add b"
+      },
       {
         "job": "633f2cb922d3",
         "type": "agent",
@@ -769,34 +789,18 @@
         "first": "2026-10-12 01:30",
         "closed": "2026-10-19 01:30",
         "error": "RuntimeError: HTTP 402: Insufficient Balance (request_id: 64e5f4b2-0335-4675-afb4-ee563c3b34dd)"
-      },
-      {
-        "job": "5f91aedd850c",
-        "type": "timeout",
-        "state": "resolved",
-        "first": "2026-10-11 09:00",
-        "closed": "2026-10-11 12:00",
-        "error": "Script exited with code 1"
-      },
-      {
-        "job": "3a081fa5350c",
-        "type": "script",
-        "state": "resolved",
-        "first": "2026-10-04 06:00",
-        "closed": "2026-10-05 06:00",
-        "error": "Script exited with code 1"
       }
     ],
-    "jobs": 98,
-    "jobsEnabled": 87
+    "jobs": 99,
+    "jobsEnabled": 86
   },
   "management": {
-    "days": 66,
-    "medianOnline": 41.4,
+    "days": 67,
+    "medianOnline": 42.0,
     "experimentMedian": 37.1,
     "avgOnline": 47.3,
-    "totalHours": 52.1,
-    "medianVisits": 15.0,
+    "totalHours": 52.8,
+    "medianVisits": 15,
     "perVisit": 2.6,
     "daysUnder30": 19,
     "daily": [
@@ -1129,6 +1133,11 @@
         "date": "2026-12-07",
         "min": 38.0,
         "visits": 17
+      },
+      {
+        "date": "2026-12-08",
+        "min": 44.7,
+        "visits": 16
       }
     ]
   },
@@ -1136,46 +1145,32 @@
     "subscribers": 23,
     "confirmed": 15,
     "pending": 6,
-    "views": 1706,
-    "channelSubscribers": 22
+    "views": 2537,
+    "channelSubscribers": 23
   },
   "rework": {
     "period": "近 30 天（重工帳本 state/rework_log.jsonl）",
-    "count": 21,
-    "minutes": 776,
+    "count": 23,
+    "minutes": 808,
     "byKind": [
       {
         "kind": "video",
         "count": 14
       },
       {
+        "kind": "deploy",
+        "count": 4
+      },
+      {
         "kind": "post",
         "count": 3
       },
       {
-        "kind": "deploy",
-        "count": 3
-      },
-      {
         "kind": "article",
-        "count": 1
+        "count": 2
       }
     ],
     "items": [
-      {
-        "ts": "2026-11-16 09:44",
-        "kind": "video",
-        "what": "百岳片 v3（小字可讀性）",
-        "cause": "kicker/統計標籤/註解在亮背景不可讀（CJ哥 退件）",
-        "minutes": 75
-      },
-      {
-        "ts": "2026-11-17 01:20",
-        "kind": "video",
-        "what": "百岳片 v4 重傳 v5（gj2nUNsTCi8）",
-        "cause": "配樂三段各播一次造成 254 秒斷音；品牌片頭片尾音軌為空 → 媒體閘門擋下",
-        "minutes": 45
-      },
       {
         "ts": "2026-11-17 01:20",
         "kind": "deploy",
@@ -1245,6 +1240,20 @@
         "what": "ai-approval-bottleneck X 版",
         "cause": "獨立評審連續點名同一組數字的基準與出處，改寫 5 輪仍未過 43 門檻",
         "minutes": 25
+      },
+      {
+        "ts": "2026-12-09 12:53",
+        "kind": "article",
+        "what": "「做得出來已經不值錢」文章封面重繪",
+        "cause": "第一版釣竿畫了握把與捲線器，縮圖時元素黏在一起、斷口像雜線",
+        "minutes": 12
+      },
+      {
+        "ts": "2026-12-09 23:02",
+        "kind": "deploy",
+        "what": "官網課程頁重新上架＋JSON-LD 日期修正",
+        "cause": "VPS build 失敗（.next 殘留 ENOENT）但部署腳本照樣重啟、回報 200，舊版被當成新版",
+        "minutes": 20
       }
     ]
   }
