@@ -1,32 +1,27 @@
 {
- "generatedAt": "2026-12-09T05:21:07Z",
+ "generatedAt": "2026-12-10T05:20:54Z",
  "engine": {
   "name": "小哈內容引擎",
   "startDate": "2026-05-31",
-  "daysRunning": 193
+  "daysRunning": 194
  },
  "stats": {
-  "scanDays": 172,
-  "weekArticles": 79,
+  "scanDays": 173,
+  "weekArticles": 82,
   "articles": 115,
   "newsItems": 78,
   "newsletterIssues": 40,
   "subscribers": 23,
   "confirmedSubscribers": 15,
-  "videos": 43,
-  "views": 2537,
+  "videos": 44,
+  "views": 2691,
   "channelSubscribers": 23,
   "insights": 24,
   "socialPosts": 110,
   "igCards": 61,
-  "competitorReports": 171
+  "competitorReports": 172
  },
  "activity": [
-  {
-   "date": "2026-12-03",
-   "count": 10,
-   "topics": []
-  },
   {
    "date": "2026-12-04",
    "count": 12,
@@ -56,6 +51,11 @@
    "date": "2026-12-09",
    "count": 12,
    "topics": []
+  },
+  {
+   "date": "2026-12-10",
+   "count": 13,
+   "topics": []
   }
  ],
  "latest": {
@@ -66,23 +66,23 @@
   },
   "newsletter": "🦞 榕賀觀點 第 40 期 — 2026-12-08",
   "video": {
-   "title": "AI 幫新人把工作做完，三年後資深人才從哪來？｜人才培育債 #Shorts",
-   "date": "2026-12-07",
-   "url": "https://www.youtube.com/watch?v=bir-n3c7EyM"
+   "title": "加州立法：AI 客服十五分鐘內要轉真人，否則罰款",
+   "date": "2026-12-09",
+   "url": "https://www.youtube.com/watch?v=Q836f2Cd0Ls"
   },
   "insight": "2026-W50.md"
  },
  "trends": [
   {
+   "keyword": "組織與管理",
+   "icon": "🏢",
+   "count": 39,
+   "momentum": "up"
+  },
+  {
    "keyword": "人力資源",
    "icon": "📋",
    "count": 37,
-   "momentum": "flat"
-  },
-  {
-   "keyword": "組織與管理",
-   "icon": "🏢",
-   "count": 36,
    "momentum": "flat"
   },
   {
@@ -100,7 +100,7 @@
   {
    "keyword": "企業導入",
    "icon": "🚀",
-   "count": 18,
+   "count": 22,
    "momentum": "up"
   }
  ]
