@@ -23,6 +23,15 @@ const categories = ["全部", "AI 轉型", "管理心理學", "課程設計", "�
 
 const articles: Article[] = [
   {
+    slug: "memory-farmer-vs-trader",
+    cat: "全球趨勢",
+    title: "同一波漲價，農民和糧商的帳單為什麼差這麼多",
+    date: "2026-12-10",
+    readTime: "7 分鐘",
+    excerpt: "漲了一整年的記憶體，現貨價三個禮拜跌了兩成，原廠毛利率卻同一週創新高。差別不在誰比較會賺，在賺的是能力還是庫存。斜率反轉時，先受傷的永遠是押在價差上的那一邊。",
+    tags: ["供應鏈", "存貨管理", "採購策略", "記憶體"],
+  },
+  {
     slug: "capability-inflation-what-clients-buy",
     cat: "策略管理",
     title: "「做得出來」已經不值錢了，那客戶到底在付什麼？",
