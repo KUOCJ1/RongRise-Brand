@@ -1,20 +1,20 @@
 {
- "generatedAt": "2026-12-10T05:20:54Z",
+ "generatedAt": "2026-12-11T05:20:54Z",
  "engine": {
   "name": "小哈內容引擎",
   "startDate": "2026-05-31",
-  "daysRunning": 194
+  "daysRunning": 195
  },
  "stats": {
   "scanDays": 173,
-  "weekArticles": 82,
-  "articles": 115,
-  "newsItems": 78,
-  "newsletterIssues": 40,
+  "weekArticles": 70,
+  "articles": 116,
+  "newsItems": 79,
+  "newsletterIssues": 41,
   "subscribers": 23,
   "confirmedSubscribers": 15,
   "videos": 44,
-  "views": 2691,
+  "views": 2695,
   "channelSubscribers": 23,
   "insights": 24,
   "socialPosts": 110,
@@ -22,11 +22,6 @@
   "competitorReports": 172
  },
  "activity": [
-  {
-   "date": "2026-12-04",
-   "count": 12,
-   "topics": []
-  },
   {
    "date": "2026-12-05",
    "count": 9,
@@ -56,15 +51,20 @@
    "date": "2026-12-10",
    "count": 13,
    "topics": []
+  },
+  {
+   "date": "2026-12-11",
+   "count": 0,
+   "topics": []
   }
  ],
  "latest": {
   "article": {
-   "title": "「做得出來」已經不值錢了，那客戶到底在付什麼？",
-   "date": "2026-12-09",
-   "url": "/knowledge/capability-inflation-what-clients-buy"
+   "title": "同一波漲價，農民和糧商的帳單為什麼差這麼多",
+   "date": "2026-12-10",
+   "url": "/knowledge/memory-farmer-vs-trader"
   },
-  "newsletter": "🦞 榕賀觀點 第 40 期 — 2026-12-08",
+  "newsletter": "🦞 榕賀觀點 第 41 期 — 2026-12-11",
   "video": {
    "title": "加州立法：AI 客服十五分鐘內要轉真人，否則罰款",
    "date": "2026-12-09",
@@ -76,31 +76,31 @@
   {
    "keyword": "組織與管理",
    "icon": "🏢",
-   "count": 39,
+   "count": 34,
    "momentum": "up"
   },
   {
    "keyword": "人力資源",
    "icon": "📋",
-   "count": 37,
-   "momentum": "flat"
+   "count": 31,
+   "momentum": "down"
   },
   {
    "keyword": "成本與投資",
    "icon": "💰",
-   "count": 30,
+   "count": 26,
    "momentum": "up"
   },
   {
    "keyword": "晶片與算力",
    "icon": "🔩",
-   "count": 25,
-   "momentum": "flat"
+   "count": 21,
+   "momentum": "down"
   },
   {
    "keyword": "企業導入",
    "icon": "🚀",
-   "count": 22,
+   "count": 17,
    "momentum": "up"
   }
  ]
