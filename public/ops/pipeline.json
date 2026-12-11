@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-10 08:30",
- "today": "2026-12-10",
+ "generated_at": "2026-12-11 08:30",
+ "today": "2026-12-11",
  "horizon": {
-  "start": "2026-12-10",
-  "end": "2027-01-06",
+  "start": "2026-12-11",
+  "end": "2027-01-07",
   "days": 28
  },
  "channels": [
@@ -113,7 +113,7 @@
    "weeks": [
     {
      "label": "12/7–12/13",
-     "count": 2,
+     "count": 3,
      "target": 2
     },
     {
@@ -224,11 +224,6 @@
   }
  ],
  "days": [
-  {
-   "date": "2026-12-10",
-   "weekday": "四",
-   "items": []
-  },
   {
    "date": "2026-12-11",
    "weekday": "五",
@@ -424,6 +419,11 @@
    "date": "2027-01-06",
    "weekday": "三",
    "items": []
+  },
+  {
+   "date": "2027-01-07",
+   "weekday": "四",
+   "items": []
   }
  ],
  "alerts": [
@@ -487,7 +487,7 @@
    "name": "li-batch-publish",
    "id": "377b5f6328cc",
    "display": "0 1 * * *",
-   "next_run_at": "2026-12-10T01:00"
+   "next_run_at": "2026-12-11T01:00"
   }
  ],
  "upcoming": [
@@ -508,6 +508,16 @@
    "status": "planned",
    "source": "cron 13d3f700c472",
    "_order": 0
+  },
+  {
+   "date": "2026-12-17",
+   "channel": "linkedin",
+   "title": "批次佇列自動發布（c07）",
+   "slug": "c07",
+   "status": "scheduled",
+   "time": "09:00",
+   "source": "pending_batches.json（每日 09:00 自動發）",
+   "_order": 3
   }
  ],
  "source_note": "plan.json＝計畫；published＝實際紀錄；scheduled＝已排定的 cron。"

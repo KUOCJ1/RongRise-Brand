@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-10T00:30:49Z",
+  "generatedAt": "2026-12-11T00:30:49Z",
   "periods": {
-    "content": "累計至 2026-12-10；近 30 天＝2026-11-10 起",
+    "content": "累計至 2026-12-11；近 30 天＝2026-11-11 起",
     "health": "無",
     "schedule": "事故統計近 30 天；執行紀錄為資料庫保留區間",
-    "management": "2026-10-03 ~ 2026-12-08（67 天）"
+    "management": "2026-10-03 ~ 2026-12-09（68 天）"
   },
   "headline": [
     {
@@ -12,7 +12,7 @@
       "label": "內容產出",
       "value": 115,
       "unit": "篇文章",
-      "note": "近 30 天新增 13 篇"
+      "note": "近 30 天新增 12 篇"
     },
     {
       "key": "uptime",
@@ -24,28 +24,28 @@
     {
       "key": "incidents",
       "label": "未結事故",
-      "value": 2,
+      "value": 1,
       "unit": "件",
       "note": "近 30 天 7 筆告警，涉及 7 支排程"
     },
     {
       "key": "attention",
       "label": "每天在場",
-      "value": 42.0,
+      "value": 41.4,
       "unit": "分鐘（中位數）",
-      "note": "實驗期 37.1 分；19/67 天達標"
+      "note": "實驗期 37.1 分；19/68 天達標"
     }
   ],
   "content": {
     "articles": 115,
-    "articles30d": 13,
+    "articles30d": 12,
     "newsletters": 40,
-    "videos": 43,
+    "videos": 44,
     "videos30d": 3,
     "igCards": 61,
     "socialPosts": 110,
-    "scanDays": 172,
-    "competitorReports": 171,
+    "scanDays": 173,
+    "competitorReports": 172,
     "insights": 24,
     "monthly": [
       {
@@ -78,10 +78,17 @@
       },
       {
         "month": "2026-12",
-        "count": 5
+        "count": 6
       }
     ],
     "articleList": [
+      {
+        "date": "2026-12-10",
+        "title": "同一波漲價，農民和糧商的帳單為什麼差這麼多",
+        "slug": "memory-farmer-vs-trader",
+        "url": "/knowledge/memory-farmer-vs-trader",
+        "cat": "全球趨勢"
+      },
       {
         "date": "2026-12-09",
         "title": "「做得出來」已經不值錢了，那客戶到底在付什麼？",
@@ -354,13 +361,6 @@
         "slug": "cognitive-capital-depreciation",
         "url": "/knowledge/cognitive-capital-depreciation",
         "cat": "AI 轉型"
-      },
-      {
-        "date": "2026-09-15",
-        "title": "AI 法規訂在 2027，最貴的是回頭補紀錄",
-        "slug": "ai-compliance-2027-taiwan-sme",
-        "url": "/knowledge/ai-compliance-2027-taiwan-sme",
-        "cat": "AI 轉型"
       }
     ],
     "videoList": [
@@ -375,9 +375,9 @@
         "url": "https://www.youtube.com/watch?v=bir-n3c7EyM"
       },
       {
-        "title": "Dcard 的 100 個 Agent：差別不在工具，在流程",
+        "title": "AI 轉型不是導入，是重寫一條產線",
         "date": "2026-12-01",
-        "url": "https://www.youtube.com/watch?v=1wUcbuh9smQ"
+        "url": "https://www.youtube.com/watch?v=vBCvcyChGCw"
       }
     ],
     "latest": {
@@ -388,9 +388,9 @@
       },
       "newsletter": "🦞 榕賀觀點 第 40 期 — 2026-12-08",
       "video": {
-        "title": "AI 幫新人把工作做完，三年後資深人才從哪來？｜人才培育債 #Shorts",
-        "date": "2026-12-07",
-        "url": "https://www.youtube.com/watch?v=bir-n3c7EyM"
+        "title": "加州立法：AI 客服十五分鐘內要轉真人，否則罰款",
+        "date": "2026-12-09",
+        "url": "https://www.youtube.com/watch?v=Q836f2Cd0Ls"
       },
       "insight": "2026-W50.md"
     }
@@ -407,7 +407,7 @@
         "url": "https://rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.07
+        "seconds": 0.04
       },
       {
         "name": "第二大腦",
@@ -421,37 +421,37 @@
         "url": "https://ai.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.05
+        "seconds": 0.04
       },
       {
         "name": "職能評測",
         "url": "https://assess.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.03
+        "seconds": 0.05
       },
       {
         "name": "n8n 自動化",
         "url": "https://n8n.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.04
+        "seconds": 0.06
       },
       {
         "name": "管理後台",
         "url": "https://admin.rong-rise.com/",
         "code": "401",
         "ok": true,
-        "seconds": 0.02
+        "seconds": 0.04
       }
     ],
-    "liveAt": "2026-12-10 00:30 UTC"
+    "liveAt": "2026-12-11 00:30 UTC"
   },
   "schedule": {
     "incidents30d": 7,
     "incidentJobs": 7,
     "incidentDays": 4,
-    "open": 2,
+    "open": 1,
     "types": [
       {
         "type": "script",
@@ -467,15 +467,15 @@
       }
     ],
     "executions": 1002,
-    "executionsOk": 998,
-    "executionsFrom": "2026-12-09T12:20:48",
+    "executionsOk": 1000,
+    "executionsFrom": "2026-12-10T12:33:48",
     "incidents": [
       {
         "job": "315e2192dbcf",
         "type": "script",
-        "state": "alerted",
+        "state": "resolved",
         "first": "2026-12-09 21:00",
-        "closed": "",
+        "closed": "2026-12-10 21:00",
         "error": "Script exited with code 1"
       },
       {
@@ -792,15 +792,15 @@
       }
     ],
     "jobs": 99,
-    "jobsEnabled": 86
+    "jobsEnabled": 85
   },
   "management": {
-    "days": 67,
-    "medianOnline": 42.0,
+    "days": 68,
+    "medianOnline": 41.4,
     "experimentMedian": 37.1,
-    "avgOnline": 47.3,
-    "totalHours": 52.8,
-    "medianVisits": 15,
+    "avgOnline": 47.1,
+    "totalHours": 53.4,
+    "medianVisits": 15.5,
     "perVisit": 2.6,
     "daysUnder30": 19,
     "daily": [
@@ -1138,6 +1138,11 @@
         "date": "2026-12-08",
         "min": 44.7,
         "visits": 16
+      },
+      {
+        "date": "2026-12-09",
+        "min": 36.3,
+        "visits": 18
       }
     ]
   },
@@ -1145,7 +1150,7 @@
     "subscribers": 23,
     "confirmed": 15,
     "pending": 6,
-    "views": 2537,
+    "views": 2691,
     "channelSubscribers": 23
   },
   "rework": {
