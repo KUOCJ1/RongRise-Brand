@@ -19,14 +19,14 @@
       "url": "https://www.youtube.com/watch?v=bir-n3c7EyM"
     },
     {
-      "id": "1wUcbuh9smQ",
-      "title": "Dcard 的 100 個 Agent：差別不在工具，在流程",
+      "id": "vBCvcyChGCw",
+      "title": "AI 轉型不是導入，是重寫一條產線",
       "date": "2026-12-01",
-      "description": "Dcard 內部現在有一百多個 AI Agent 跑在生產環境，九成以上團隊成員每週靠它們完成任務。這不是實驗室裡的 demo，是每天在用的東西。",
-      "thumbnail": "https://img.youtube.com/vi/1wUcbuh9smQ/maxresdefault.jpg",
-      "thumbnailFallback": "https://img.youtube.com/vi/1wUcbuh9smQ/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=1wUcbuh9smQ"
+      "description": "AI 轉型最常卡住的地方，不是不會用工具，是不知道從哪裡開始。這支影片把三年陪跑的觀察收成三個卡點，加上一個做法：不要動全公司，先動一條產線。三個卡點 ・題目選錯：大家在挑工具，不是在挑流程。 ・假一致：會議上點頭，回去不動，因為點頭不用成本、改流程要。",
+      "thumbnail": "https://img.youtube.com/vi/vBCvcyChGCw/maxresdefault.jpg",
+      "thumbnailFallback": "https://img.youtube.com/vi/vBCvcyChGCw/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=vBCvcyChGCw"
     }
   ],
-  "fetchedAt": "2026-12-09T14:47:43Z"
+  "fetchedAt": "2026-12-12T04:15:49Z"
 }
