@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-12T05:20:54Z",
+ "generatedAt": "2026-12-12T05:28:18Z",
  "engine": {
   "name": "小哈內容引擎",
   "startDate": "2026-05-31",
   "daysRunning": 196
  },
  "stats": {
-  "scanDays": 173,
-  "weekArticles": 61,
+  "scanDays": 175,
+  "weekArticles": 83,
   "articles": 116,
   "newsItems": 79,
   "newsletterIssues": 41,
@@ -19,7 +19,7 @@
   "insights": 24,
   "socialPosts": 110,
   "igCards": 61,
-  "competitorReports": 172
+  "competitorReports": 174
  },
  "activity": [
   {
@@ -49,12 +49,12 @@
   },
   {
    "date": "2026-12-11",
-   "count": 0,
+   "count": 12,
    "topics": []
   },
   {
    "date": "2026-12-12",
-   "count": 0,
+   "count": 10,
    "topics": []
   }
  ],
@@ -76,31 +76,31 @@
   {
    "keyword": "組織與管理",
    "icon": "🏢",
-   "count": 33,
+   "count": 47,
    "momentum": "up"
   },
   {
    "keyword": "人力資源",
    "icon": "📋",
-   "count": 28,
-   "momentum": "down"
+   "count": 41,
+   "momentum": "up"
   },
   {
    "keyword": "成本與投資",
    "icon": "💰",
-   "count": 25,
+   "count": 36,
    "momentum": "up"
   },
   {
    "keyword": "晶片與算力",
    "icon": "🔩",
-   "count": 19,
-   "momentum": "down"
+   "count": 32,
+   "momentum": "up"
   },
   {
    "keyword": "企業導入",
    "icon": "🚀",
-   "count": 16,
+   "count": 25,
    "momentum": "up"
   }
  ]
