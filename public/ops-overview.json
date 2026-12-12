@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-11T00:30:49Z",
+  "generatedAt": "2026-12-12T00:30:49Z",
   "periods": {
-    "content": "累計至 2026-12-11；近 30 天＝2026-11-11 起",
+    "content": "累計至 2026-12-12；近 30 天＝2026-11-12 起",
     "health": "無",
     "schedule": "事故統計近 30 天；執行紀錄為資料庫保留區間",
-    "management": "2026-10-03 ~ 2026-12-09（68 天）"
+    "management": "2026-10-03 ~ 2026-12-10（69 天）"
   },
   "headline": [
     {
       "key": "content",
       "label": "內容產出",
-      "value": 115,
+      "value": 116,
       "unit": "篇文章",
       "note": "近 30 天新增 12 篇"
     },
@@ -24,22 +24,22 @@
     {
       "key": "incidents",
       "label": "未結事故",
-      "value": 1,
+      "value": 5,
       "unit": "件",
-      "note": "近 30 天 7 筆告警，涉及 7 支排程"
+      "note": "近 30 天 8 筆告警，涉及 8 支排程"
     },
     {
       "key": "attention",
       "label": "每天在場",
-      "value": 41.4,
+      "value": 40.8,
       "unit": "分鐘（中位數）",
-      "note": "實驗期 37.1 分；19/68 天達標"
+      "note": "實驗期 37.1 分；19/69 天達標"
     }
   ],
   "content": {
-    "articles": 115,
+    "articles": 116,
     "articles30d": 12,
-    "newsletters": 40,
+    "newsletters": 41,
     "videos": 44,
     "videos30d": 3,
     "igCards": 61,
@@ -382,11 +382,11 @@
     ],
     "latest": {
       "article": {
-        "title": "「做得出來」已經不值錢了，那客戶到底在付什麼？",
-        "date": "2026-12-09",
-        "url": "/knowledge/capability-inflation-what-clients-buy"
+        "title": "同一波漲價，農民和糧商的帳單為什麼差這麼多",
+        "date": "2026-12-10",
+        "url": "/knowledge/memory-farmer-vs-trader"
       },
-      "newsletter": "🦞 榕賀觀點 第 40 期 — 2026-12-08",
+      "newsletter": "🦞 榕賀觀點 第 41 期 — 2026-12-11",
       "video": {
         "title": "加州立法：AI 客服十五分鐘內要轉真人，否則罰款",
         "date": "2026-12-09",
@@ -407,14 +407,14 @@
         "url": "https://rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.04
+        "seconds": 0.07
       },
       {
         "name": "第二大腦",
         "url": "https://brain.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.13
+        "seconds": 0.09
       },
       {
         "name": "AI 落地頁",
@@ -428,7 +428,7 @@
         "url": "https://assess.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.05
+        "seconds": 0.07
       },
       {
         "name": "n8n 自動化",
@@ -445,17 +445,17 @@
         "seconds": 0.04
       }
     ],
-    "liveAt": "2026-12-11 00:30 UTC"
+    "liveAt": "2026-12-12 00:30 UTC"
   },
   "schedule": {
-    "incidents30d": 7,
-    "incidentJobs": 7,
-    "incidentDays": 4,
-    "open": 1,
+    "incidents30d": 8,
+    "incidentJobs": 8,
+    "incidentDays": 5,
+    "open": 5,
     "types": [
       {
         "type": "script",
-        "count": 4
+        "count": 5
       },
       {
         "type": "agent",
@@ -466,10 +466,18 @@
         "count": 1
       }
     ],
-    "executions": 1002,
-    "executionsOk": 1000,
-    "executionsFrom": "2026-12-10T12:33:48",
+    "executions": 1001,
+    "executionsOk": 999,
+    "executionsFrom": "2026-12-11T12:32:48",
     "incidents": [
+      {
+        "job": "d404c67238c7",
+        "type": "script",
+        "state": "alerted",
+        "first": "2026-12-11 07:30",
+        "closed": "",
+        "error": "Script exited with code 1"
+      },
       {
         "job": "315e2192dbcf",
         "type": "script",
@@ -481,9 +489,9 @@
       {
         "job": "aa62a75063f5",
         "type": "unknown",
-        "state": "alerted",
+        "state": "resolved",
         "first": "2026-12-09 16:30",
-        "closed": "",
+        "closed": "2026-12-11 16:37",
         "error": "RuntimeError: HTTP 402: Your OpenCode Go limit is used up. Use balance is on, but your balance is empty. Add b"
       },
       {
@@ -641,25 +649,25 @@
       {
         "job": "37cae42c3c2c",
         "type": "config",
-        "state": "resolved",
+        "state": "alerted",
         "first": "2026-10-23 14:00",
-        "closed": "2026-10-24 02:57",
+        "closed": "",
         "error": "RuntimeError: Cron job '37cae42c3c2c' blocked for safety: base_url 'https://openrouter.ai/api/v1' is not allow"
       },
       {
         "job": "ad60f2d67fb3",
         "type": "config",
-        "state": "resolved",
+        "state": "alerted",
         "first": "2026-10-23 11:30",
-        "closed": "2026-10-24 02:57",
+        "closed": "",
         "error": "RuntimeError: Cron job 'ad60f2d67fb3' blocked for safety: base_url 'https://openrouter.ai/api/v1' is not allow"
       },
       {
         "job": "04f1195a06a1",
         "type": "config",
-        "state": "resolved",
+        "state": "alerted",
         "first": "2026-10-23 10:00",
-        "closed": "2026-10-24 02:57",
+        "closed": "",
         "error": "RuntimeError: Cron job '04f1195a06a1' blocked for safety: base_url 'https://openrouter.ai/api/v1' is not allow"
       },
       {
@@ -681,9 +689,9 @@
       {
         "job": "ea88ad778aa7",
         "type": "config",
-        "state": "resolved",
+        "state": "alerted",
         "first": "2026-10-23 05:00",
-        "closed": "2026-10-24 02:57",
+        "closed": "",
         "error": "RuntimeError: Cron job 'ea88ad778aa7' blocked for safety: base_url 'https://openrouter.ai/api/v1' is not allow"
       },
       {
@@ -781,26 +789,18 @@
         "first": "2026-10-13 10:42",
         "closed": "2026-10-17 10:09",
         "error": "Script exited with code 1"
-      },
-      {
-        "job": "fa986d0d4cff",
-        "type": "unknown",
-        "state": "resolved",
-        "first": "2026-10-12 01:30",
-        "closed": "2026-10-19 01:30",
-        "error": "RuntimeError: HTTP 402: Insufficient Balance (request_id: 64e5f4b2-0335-4675-afb4-ee563c3b34dd)"
       }
     ],
     "jobs": 99,
-    "jobsEnabled": 85
+    "jobsEnabled": 86
   },
   "management": {
-    "days": 68,
-    "medianOnline": 41.4,
+    "days": 69,
+    "medianOnline": 40.8,
     "experimentMedian": 37.1,
-    "avgOnline": 47.1,
-    "totalHours": 53.4,
-    "medianVisits": 15.5,
+    "avgOnline": 47.0,
+    "totalHours": 54.0,
+    "medianVisits": 16,
     "perVisit": 2.6,
     "daysUnder30": 19,
     "daily": [
@@ -1143,6 +1143,11 @@
         "date": "2026-12-09",
         "min": 36.3,
         "visits": 18
+      },
+      {
+        "date": "2026-12-10",
+        "min": 35.0,
+        "visits": 17
       }
     ]
   },
@@ -1150,7 +1155,7 @@
     "subscribers": 23,
     "confirmed": 15,
     "pending": 6,
-    "views": 2691,
+    "views": 2695,
     "channelSubscribers": 23
   },
   "rework": {

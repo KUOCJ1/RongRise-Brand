@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-11 08:30",
- "today": "2026-12-11",
+ "generated_at": "2026-12-12 08:30",
+ "today": "2026-12-12",
  "horizon": {
-  "start": "2026-12-11",
-  "end": "2027-01-07",
+  "start": "2026-12-12",
+  "end": "2027-01-08",
   "days": 28
  },
  "channels": [
@@ -225,11 +225,6 @@
  ],
  "days": [
   {
-   "date": "2026-12-11",
-   "weekday": "五",
-   "items": []
-  },
-  {
    "date": "2026-12-12",
    "weekday": "六",
    "items": []
@@ -424,6 +419,11 @@
    "date": "2027-01-07",
    "weekday": "四",
    "items": []
+  },
+  {
+   "date": "2027-01-08",
+   "weekday": "五",
+   "items": []
   }
  ],
  "alerts": [
@@ -487,7 +487,7 @@
    "name": "li-batch-publish",
    "id": "377b5f6328cc",
    "display": "0 1 * * *",
-   "next_run_at": "2026-12-11T01:00"
+   "next_run_at": "2026-12-12T01:00"
   }
  ],
  "upcoming": [
@@ -518,6 +518,15 @@
    "time": "09:00",
    "source": "pending_batches.json（每日 09:00 自動發）",
    "_order": 3
+  },
+  {
+   "date": "2026-12-18",
+   "channel": "newsletter",
+   "title": "榕賀觀點第 40 期",
+   "slug": "newsletter-040",
+   "status": "planned",
+   "note": "雙週一期；實際寄出日以核准日為準，晚於台北 21:00 順延",
+   "_order": 0
   }
  ],
  "source_note": "plan.json＝計畫；published＝實際紀錄；scheduled＝已排定的 cron。"
