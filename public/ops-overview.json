@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-12T00:30:49Z",
+  "generatedAt": "2026-12-13T00:30:54Z",
   "periods": {
-    "content": "累計至 2026-12-12；近 30 天＝2026-11-12 起",
+    "content": "累計至 2026-12-13；近 30 天＝2026-11-13 起",
     "health": "無",
     "schedule": "事故統計近 30 天；執行紀錄為資料庫保留區間",
-    "management": "2026-10-03 ~ 2026-12-10（69 天）"
+    "management": "2026-10-03 ~ 2026-12-11（70 天）"
   },
   "headline": [
     {
@@ -12,7 +12,7 @@
       "label": "內容產出",
       "value": 116,
       "unit": "篇文章",
-      "note": "近 30 天新增 12 篇"
+      "note": "近 30 天新增 11 篇"
     },
     {
       "key": "uptime",
@@ -24,28 +24,28 @@
     {
       "key": "incidents",
       "label": "未結事故",
-      "value": 5,
+      "value": 3,
       "unit": "件",
-      "note": "近 30 天 8 筆告警，涉及 8 支排程"
+      "note": "近 30 天 9 筆告警，涉及 9 支排程"
     },
     {
       "key": "attention",
       "label": "每天在場",
-      "value": 40.8,
+      "value": 40.5,
       "unit": "分鐘（中位數）",
-      "note": "實驗期 37.1 分；19/69 天達標"
+      "note": "實驗期 37.1 分；20/70 天達標"
     }
   ],
   "content": {
     "articles": 116,
-    "articles30d": 12,
+    "articles30d": 11,
     "newsletters": 41,
     "videos": 44,
     "videos30d": 3,
     "igCards": 61,
     "socialPosts": 110,
-    "scanDays": 173,
-    "competitorReports": 172,
+    "scanDays": 175,
+    "competitorReports": 174,
     "insights": 24,
     "monthly": [
       {
@@ -301,7 +301,7 @@
       },
       {
         "date": "2026-09-28",
-        "title": "政府 AI 補助怎麼選：三種企業規模的三條路線",
+        "title": "政府 AI 補助怎麼選：30 人以下、中小企業與進修的三條路線",
         "slug": "gov-ai-subsidy-three-routes",
         "url": "/knowledge/gov-ai-subsidy-three-routes",
         "cat": "政府資源"
@@ -407,14 +407,14 @@
         "url": "https://rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.07
+        "seconds": 0.05
       },
       {
         "name": "第二大腦",
         "url": "https://brain.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.09
+        "seconds": 0.14
       },
       {
         "name": "AI 落地頁",
@@ -428,30 +428,30 @@
         "url": "https://assess.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.07
+        "seconds": 0.03
       },
       {
         "name": "n8n 自動化",
         "url": "https://n8n.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.06
+        "seconds": 0.04
       },
       {
         "name": "管理後台",
         "url": "https://admin.rong-rise.com/",
         "code": "401",
         "ok": true,
-        "seconds": 0.04
+        "seconds": 0.02
       }
     ],
-    "liveAt": "2026-12-12 00:30 UTC"
+    "liveAt": "2026-12-13 00:30 UTC"
   },
   "schedule": {
-    "incidents30d": 8,
-    "incidentJobs": 8,
-    "incidentDays": 5,
-    "open": 5,
+    "incidents30d": 9,
+    "incidentJobs": 9,
+    "incidentDays": 6,
+    "open": 3,
     "types": [
       {
         "type": "script",
@@ -464,18 +464,30 @@
       {
         "type": "unknown",
         "count": 1
+      },
+      {
+        "type": "config",
+        "count": 1
       }
     ],
     "executions": 1001,
     "executionsOk": 999,
-    "executionsFrom": "2026-12-11T12:32:48",
+    "executionsFrom": "2026-12-12T12:30:48",
     "incidents": [
+      {
+        "job": "86d46b83082e",
+        "type": "config",
+        "state": "alerted",
+        "first": "2026-12-12 02:00",
+        "closed": "",
+        "error": "RuntimeError: Cron job '86d46b83082e' blocked for safety: base_url 'https://openrouter.ai/api/v1' is not allow"
+      },
       {
         "job": "d404c67238c7",
         "type": "script",
-        "state": "alerted",
+        "state": "resolved",
         "first": "2026-12-11 07:30",
-        "closed": "",
+        "closed": "2026-12-12 07:30",
         "error": "Script exited with code 1"
       },
       {
@@ -649,9 +661,9 @@
       {
         "job": "37cae42c3c2c",
         "type": "config",
-        "state": "alerted",
+        "state": "resolved",
         "first": "2026-10-23 14:00",
-        "closed": "",
+        "closed": "2026-12-12 14:02",
         "error": "RuntimeError: Cron job '37cae42c3c2c' blocked for safety: base_url 'https://openrouter.ai/api/v1' is not allow"
       },
       {
@@ -689,9 +701,9 @@
       {
         "job": "ea88ad778aa7",
         "type": "config",
-        "state": "alerted",
+        "state": "resolved",
         "first": "2026-10-23 05:00",
-        "closed": "",
+        "closed": "2026-12-12 05:27",
         "error": "RuntimeError: Cron job 'ea88ad778aa7' blocked for safety: base_url 'https://openrouter.ai/api/v1' is not allow"
       },
       {
@@ -781,28 +793,20 @@
         "first": "2026-10-14 11:05",
         "closed": "2026-10-19 10:50",
         "error": "Script timed out after 3600s: /opt/data/scripts/cognee-ingest-daily.sh"
-      },
-      {
-        "job": "9d13dcdfb16c",
-        "type": "rate_limit",
-        "state": "resolved",
-        "first": "2026-10-13 10:42",
-        "closed": "2026-10-17 10:09",
-        "error": "Script exited with code 1"
       }
     ],
     "jobs": 99,
     "jobsEnabled": 86
   },
   "management": {
-    "days": 69,
-    "medianOnline": 40.8,
+    "days": 70,
+    "medianOnline": 40.5,
     "experimentMedian": 37.1,
-    "avgOnline": 47.0,
-    "totalHours": 54.0,
-    "medianVisits": 16,
+    "avgOnline": 46.5,
+    "totalHours": 54.2,
+    "medianVisits": 15.5,
     "perVisit": 2.6,
-    "daysUnder30": 19,
+    "daysUnder30": 20,
     "daily": [
       {
         "date": "2026-10-03",
@@ -1148,6 +1152,11 @@
         "date": "2026-12-10",
         "min": 35.0,
         "visits": 17
+      },
+      {
+        "date": "2026-12-11",
+        "min": 14.0,
+        "visits": 6
       }
     ]
   },
@@ -1155,17 +1164,17 @@
     "subscribers": 23,
     "confirmed": 15,
     "pending": 6,
-    "views": 2695,
+    "views": 2698,
     "channelSubscribers": 23
   },
   "rework": {
     "period": "近 30 天（重工帳本 state/rework_log.jsonl）",
-    "count": 23,
-    "minutes": 808,
+    "count": 17,
+    "minutes": 777,
     "byKind": [
       {
         "kind": "video",
-        "count": 14
+        "count": 9
       },
       {
         "kind": "deploy",
@@ -1177,7 +1186,7 @@
       },
       {
         "kind": "article",
-        "count": 2
+        "count": 1
       }
     ],
     "items": [
