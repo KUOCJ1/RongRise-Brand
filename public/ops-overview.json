@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-13T00:30:54Z",
+  "generatedAt": "2026-12-14T00:30:54Z",
   "periods": {
-    "content": "累計至 2026-12-13；近 30 天＝2026-11-13 起",
+    "content": "累計至 2026-12-14；近 30 天＝2026-11-14 起",
     "health": "無",
     "schedule": "事故統計近 30 天；執行紀錄為資料庫保留區間",
-    "management": "2026-10-03 ~ 2026-12-11（70 天）"
+    "management": "2026-10-03 ~ 2026-12-12（71 天）"
   },
   "headline": [
     {
@@ -12,7 +12,7 @@
       "label": "內容產出",
       "value": 116,
       "unit": "篇文章",
-      "note": "近 30 天新增 11 篇"
+      "note": "近 30 天新增 10 篇"
     },
     {
       "key": "uptime",
@@ -31,21 +31,21 @@
     {
       "key": "attention",
       "label": "每天在場",
-      "value": 40.5,
+      "value": 40.2,
       "unit": "分鐘（中位數）",
-      "note": "實驗期 37.1 分；20/70 天達標"
+      "note": "實驗期 37.1 分；21/71 天達標"
     }
   ],
   "content": {
     "articles": 116,
-    "articles30d": 11,
+    "articles30d": 10,
     "newsletters": 41,
     "videos": 44,
     "videos30d": 3,
-    "igCards": 61,
+    "igCards": 64,
     "socialPosts": 110,
-    "scanDays": 175,
-    "competitorReports": 174,
+    "scanDays": 176,
+    "competitorReports": 175,
     "insights": 24,
     "monthly": [
       {
@@ -414,28 +414,28 @@
         "url": "https://brain.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.14
+        "seconds": 0.13
       },
       {
         "name": "AI 落地頁",
         "url": "https://ai.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.04
+        "seconds": 0.08
       },
       {
         "name": "職能評測",
         "url": "https://assess.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.03
+        "seconds": 0.02
       },
       {
         "name": "n8n 自動化",
         "url": "https://n8n.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.04
+        "seconds": 0.05
       },
       {
         "name": "管理後台",
@@ -445,7 +445,7 @@
         "seconds": 0.02
       }
     ],
-    "liveAt": "2026-12-13 00:30 UTC"
+    "liveAt": "2026-12-14 00:30 UTC"
   },
   "schedule": {
     "incidents30d": 9,
@@ -470,9 +470,9 @@
         "count": 1
       }
     ],
-    "executions": 1001,
-    "executionsOk": 999,
-    "executionsFrom": "2026-12-12T12:30:48",
+    "executions": 1002,
+    "executionsOk": 1000,
+    "executionsFrom": "2026-12-13T12:33:53",
     "incidents": [
       {
         "job": "86d46b83082e",
@@ -795,18 +795,18 @@
         "error": "Script timed out after 3600s: /opt/data/scripts/cognee-ingest-daily.sh"
       }
     ],
-    "jobs": 99,
-    "jobsEnabled": 86
+    "jobs": 100,
+    "jobsEnabled": 88
   },
   "management": {
-    "days": 70,
-    "medianOnline": 40.5,
+    "days": 71,
+    "medianOnline": 40.2,
     "experimentMedian": 37.1,
-    "avgOnline": 46.5,
-    "totalHours": 54.2,
-    "medianVisits": 15.5,
+    "avgOnline": 46.2,
+    "totalHours": 54.7,
+    "medianVisits": 15,
     "perVisit": 2.6,
-    "daysUnder30": 20,
+    "daysUnder30": 21,
     "daily": [
       {
         "date": "2026-10-03",
@@ -1157,6 +1157,11 @@
         "date": "2026-12-11",
         "min": 14.0,
         "visits": 6
+      },
+      {
+        "date": "2026-12-12",
+        "min": 27.9,
+        "visits": 11
       }
     ]
   },
@@ -1164,7 +1169,7 @@
     "subscribers": 23,
     "confirmed": 15,
     "pending": 6,
-    "views": 2698,
+    "views": 2703,
     "channelSubscribers": 23
   },
   "rework": {
