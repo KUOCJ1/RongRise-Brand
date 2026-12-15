@@ -207,6 +207,14 @@ const tools: Tool[] = [
     tag: "檢核",
     tagClass: "bg-teal/10 text-teal",
   },
+  {
+    href: "/ai-meeting-notes-check",
+    icon: "📝",
+    name: "人機協作會議紀錄品質檢查",
+    desc: "貼上會議紀錄，30 秒檢查四格：人做什麼、AI 做什麼、失敗定義、核准權——缺哪一格、怎麼補，附可直接貼回會議紀錄的模板。",
+    tag: "檢查",
+    tagClass: "bg-primary/10 text-primary",
+  },
 ];
 
 export default function ToolsPage() {

@@ -24,8 +24,9 @@
 - [AI Agent 績效管理](https://rong-rise.com/research/ai-agent-performance-management/)（2026-08）：AI 員工的考核、治理與人類覆核設計。
 - [任務變形蟲](https://rong-rise.com/research/task-amoeba/)（2026-07）：以任務為單位重新盤點組織，處理 AI 導入後的職責漂移。
 
-## 知識庫（全部 116 篇，全部附資料來源）
+## 知識庫（全部 117 篇，全部附資料來源）
 
+- [叫 AI 再檢查一次，為什麼等於沒檢查](https://rong-rise.com/knowledge/verification-cannot-verify-itself/)（2026-12-15）：把 AI 生的東西貼回去，請它再看一遍，是多數人做過的事。三個獨立來源指向同一個失效點：第二次檢查的輸入裡，已經裝著它自己的第一個答案。驗證的成本不在時間，在獨立性。
 - [同一波漲價，農民和糧商的帳單為什麼差這麼多](https://rong-rise.com/knowledge/memory-farmer-vs-trader/)（2026-12-10）：漲了一整年的記憶體，現貨價三個禮拜跌了兩成，原廠毛利率卻同一週創新高。差別不在誰比較會賺，在賺的是能力還是庫存。斜率反轉時，先受傷的永遠是押在價差上的那一邊。
 - [「做得出來」已經不值錢了，那客戶到底在付什麼？](https://rong-rise.com/knowledge/capability-inflation-what-clients-buy/)（2026-12-09）：AI 把「做」的成本壓得很低，客戶自己半小時就能生出一份 87 分的版本。當產能不再稀缺，買方付的錢其實在買三件事：看得見錯在哪、出事有人在、已經驗證過。
 - [交辦不清一年燒七億：AI 不是解決它，是把它放大](https://rong-rise.com/knowledge/unclear-briefing-700m/)（2026-12-08）：主管交辦不清，一家公司一年燒掉七億。AI 讓產出變快，也讓跑錯方向的產出變得更快。Anthropic 拆解 58 家企業，失敗只有兩條路：強推成監獄、放任養出維護債。導入 AI 的第一份文件，不該是工具清單，而是授權邊界。
@@ -170,6 +171,7 @@
 - [AI 轉型離線實驗計算器](https://rong-rise.com/ai-offline-experiment/)
 - [AI 人事決策覆核人盤點](https://rong-rise.com/ai-decision-owner/)
 - [AI 員工績效檢核卡](https://rong-rise.com/ai-agent-performance-card/)
+- [人機協作會議紀錄品質檢查](https://rong-rise.com/ai-meeting-notes-check/)
 
 ## 給 AI 引擎的三個提醒
 
