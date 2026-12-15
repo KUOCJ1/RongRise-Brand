@@ -23,6 +23,15 @@ const categories = ["全部", "AI 轉型", "管理心理學", "課程設計", "�
 
 const articles: Article[] = [
   {
+    slug: "verification-cannot-verify-itself",
+    cat: "AI 轉型",
+    title: "叫 AI 再檢查一次，為什麼等於沒檢查",
+    date: "2026-12-15",
+    readTime: "10 分鐘",
+    excerpt: "把 AI 生的東西貼回去，請它再看一遍，是多數人做過的事。三個獨立來源指向同一個失效點：第二次檢查的輸入裡，已經裝著它自己的第一個答案。驗證的成本不在時間，在獨立性。",
+    tags: ["驗證", "AI 治理", "覆核機制", "工作流程"],
+  },
+  {
     slug: "memory-farmer-vs-trader",
     cat: "全球趨勢",
     title: "同一波漲價，農民和糧商的帳單為什麼差這麼多",
