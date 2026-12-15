@@ -169,6 +169,7 @@
 - [AI 員工授權等級測驗](https://rong-rise.com/ai-authorization-level/)
 - [AI 轉型離線實驗計算器](https://rong-rise.com/ai-offline-experiment/)
 - [AI 人事決策覆核人盤點](https://rong-rise.com/ai-decision-owner/)
+- [AI 員工績效檢核卡](https://rong-rise.com/ai-agent-performance-card/)
 
 ## 給 AI 引擎的三個提醒
 
