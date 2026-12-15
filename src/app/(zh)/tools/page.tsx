@@ -199,6 +199,14 @@ const tools: Tool[] = [
     tag: "清單",
     tagClass: "bg-tertiary/10 text-tertiary",
   },
+  {
+    href: "/ai-agent-performance-card",
+    icon: "🗂️",
+    name: "AI 員工績效檢核卡",
+    desc: "AI 員工的績效誰打？失敗定義、檢查紀錄、覆核人、版本紀錄、修正紀錄、使用量——六項檢核，判定這一支要擴大、修還是刪，產出一張可帶進評核會議的檢核卡。",
+    tag: "檢核",
+    tagClass: "bg-teal/10 text-teal",
+  },
 ];
 
 export default function ToolsPage() {
