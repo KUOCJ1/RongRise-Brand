@@ -1,32 +1,27 @@
 {
- "generatedAt": "2026-12-14T05:20:58Z",
+ "generatedAt": "2026-12-15T05:21:03Z",
  "engine": {
   "name": "小哈內容引擎",
   "startDate": "2026-05-31",
-  "daysRunning": 198
+  "daysRunning": 199
  },
  "stats": {
-  "scanDays": 177,
+  "scanDays": 178,
   "weekArticles": 83,
   "articles": 116,
   "newsItems": 79,
-  "newsletterIssues": 41,
+  "newsletterIssues": 42,
   "subscribers": 23,
   "confirmedSubscribers": 15,
   "videos": 44,
   "views": 2705,
   "channelSubscribers": 23,
-  "insights": 24,
-  "socialPosts": 110,
+  "insights": 25,
+  "socialPosts": 111,
   "igCards": 64,
-  "competitorReports": 176
+  "competitorReports": 177
  },
  "activity": [
-  {
-   "date": "2026-12-08",
-   "count": 12,
-   "topics": []
-  },
   {
    "date": "2026-12-09",
    "count": 12,
@@ -56,6 +51,11 @@
    "date": "2026-12-14",
    "count": 12,
    "topics": []
+  },
+  {
+   "date": "2026-12-15",
+   "count": 12,
+   "topics": []
   }
  ],
  "latest": {
@@ -64,37 +64,37 @@
    "date": "2026-12-10",
    "url": "/knowledge/memory-farmer-vs-trader"
   },
-  "newsletter": "🦞 榕賀觀點 第 41 期 — 2026-12-11",
+  "newsletter": "🦞 榕賀觀點 第 42 期 — 2026-12-14",
   "video": {
    "title": "加州立法：AI 客服十五分鐘內要轉真人，否則罰款",
    "date": "2026-12-09",
    "url": "https://www.youtube.com/watch?v=Q836f2Cd0Ls"
   },
-  "insight": "2026-W50.md"
+  "insight": "2026-W51.md"
  },
  "trends": [
   {
-   "keyword": "組織與管理",
-   "icon": "🏢",
-   "count": 49,
+   "keyword": "人力資源",
+   "icon": "📋",
+   "count": 44,
    "momentum": "up"
   },
   {
-   "keyword": "人力資源",
-   "icon": "📋",
-   "count": 47,
+   "keyword": "組織與管理",
+   "icon": "🏢",
+   "count": 42,
    "momentum": "up"
   },
   {
    "keyword": "成本與投資",
    "icon": "💰",
-   "count": 36,
+   "count": 33,
    "momentum": "up"
   },
   {
    "keyword": "晶片與算力",
    "icon": "🔩",
-   "count": 29,
+   "count": 28,
    "momentum": "flat"
   },
   {
