@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-14 08:30",
- "today": "2026-12-14",
+ "generated_at": "2026-12-15 08:30",
+ "today": "2026-12-15",
  "horizon": {
-  "start": "2026-12-14",
-  "end": "2027-01-10",
+  "start": "2026-12-15",
+  "end": "2027-01-11",
   "days": 28
  },
  "channels": [
@@ -225,11 +225,6 @@
  ],
  "days": [
   {
-   "date": "2026-12-14",
-   "weekday": "一",
-   "items": []
-  },
-  {
    "date": "2026-12-15",
    "weekday": "二",
    "items": [
@@ -414,6 +409,11 @@
    "date": "2027-01-10",
    "weekday": "日",
    "items": []
+  },
+  {
+   "date": "2027-01-11",
+   "weekday": "一",
+   "items": []
   }
  ],
  "alerts": [
@@ -482,7 +482,7 @@
    "name": "li-batch-publish",
    "id": "377b5f6328cc",
    "display": "0 1 * * *",
-   "next_run_at": "2026-12-14T01:00"
+   "next_run_at": "2026-12-15T01:00"
   }
  ],
  "upcoming": [
