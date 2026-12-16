@@ -1,32 +1,27 @@
 {
- "generatedAt": "2026-12-15T05:21:03Z",
+ "generatedAt": "2026-12-16T05:20:11Z",
  "engine": {
   "name": "小哈內容引擎",
   "startDate": "2026-05-31",
-  "daysRunning": 199
+  "daysRunning": 200
  },
  "stats": {
-  "scanDays": 178,
+  "scanDays": 179,
   "weekArticles": 83,
-  "articles": 116,
-  "newsItems": 79,
+  "articles": 117,
+  "newsItems": 80,
   "newsletterIssues": 42,
   "subscribers": 23,
   "confirmedSubscribers": 15,
   "videos": 44,
-  "views": 2705,
+  "views": 2707,
   "channelSubscribers": 23,
   "insights": 25,
-  "socialPosts": 111,
+  "socialPosts": 112,
   "igCards": 64,
-  "competitorReports": 177
+  "competitorReports": 178
  },
  "activity": [
-  {
-   "date": "2026-12-09",
-   "count": 12,
-   "topics": []
-  },
   {
    "date": "2026-12-10",
    "count": 13,
@@ -56,13 +51,18 @@
    "date": "2026-12-15",
    "count": 12,
    "topics": []
+  },
+  {
+   "date": "2026-12-16",
+   "count": 12,
+   "topics": []
   }
  ],
  "latest": {
   "article": {
-   "title": "同一波漲價，農民和糧商的帳單為什麼差這麼多",
-   "date": "2026-12-10",
-   "url": "/knowledge/memory-farmer-vs-trader"
+   "title": "叫 AI 再檢查一次，為什麼等於沒檢查",
+   "date": "2026-12-15",
+   "url": "/knowledge/verification-cannot-verify-itself"
   },
   "newsletter": "🦞 榕賀觀點 第 42 期 — 2026-12-14",
   "video": {
@@ -76,20 +76,20 @@
   {
    "keyword": "人力資源",
    "icon": "📋",
-   "count": 44,
-   "momentum": "up"
+   "count": 40,
+   "momentum": "flat"
   },
   {
    "keyword": "組織與管理",
    "icon": "🏢",
-   "count": 42,
-   "momentum": "up"
+   "count": 40,
+   "momentum": "flat"
   },
   {
    "keyword": "成本與投資",
    "icon": "💰",
-   "count": 33,
-   "momentum": "up"
+   "count": 30,
+   "momentum": "flat"
   },
   {
    "keyword": "晶片與算力",
@@ -100,7 +100,7 @@
   {
    "keyword": "企業導入",
    "icon": "🚀",
-   "count": 25,
+   "count": 21,
    "momentum": "up"
   }
  ]
