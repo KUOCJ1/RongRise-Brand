@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-15 08:30",
- "today": "2026-12-15",
+ "generated_at": "2026-12-16 08:30",
+ "today": "2026-12-16",
  "horizon": {
-  "start": "2026-12-15",
-  "end": "2027-01-11",
+  "start": "2026-12-16",
+  "end": "2027-01-12",
   "days": 28
  },
  "channels": [
@@ -109,11 +109,11 @@
    "color": "#E8912A",
    "weekly_target": 2,
    "policy": null,
-   "next14": 1,
+   "next14": 0,
    "weeks": [
     {
      "label": "12/14–12/20",
-     "count": 1,
+     "count": 2,
      "target": 2
     },
     {
@@ -132,7 +132,7 @@
      "target": 2
     }
    ],
-   "gap": false
+   "gap": true
   },
   {
    "id": "newsletter",
@@ -224,21 +224,6 @@
   }
  ],
  "days": [
-  {
-   "date": "2026-12-15",
-   "weekday": "二",
-   "items": [
-    {
-     "date": "2026-12-15",
-     "channel": "article",
-     "title": "小賀成長日記（兩週一則，草稿待審）",
-     "slug": "xiaoha-journey-2026-12-15",
-     "status": "planned",
-     "source": "cron 13d3f700c472",
-     "_order": 0
-    }
-   ]
-  },
   {
    "date": "2026-12-16",
    "weekday": "三",
@@ -414,6 +399,11 @@
    "date": "2027-01-11",
    "weekday": "一",
    "items": []
+  },
+  {
+   "date": "2027-01-12",
+   "weekday": "二",
+   "items": []
   }
  ],
  "alerts": [
@@ -426,6 +416,11 @@
    "level": "amber",
    "channel": "ig",
    "msg": "Instagram 未來 14 天沒有任何排程（週目標 2 篇）"
+  },
+  {
+   "level": "amber",
+   "channel": "article",
+   "msg": "官網文章 未來 14 天沒有任何排程（週目標 2 篇）"
   },
   {
    "level": "amber",
@@ -482,19 +477,10 @@
    "name": "li-batch-publish",
    "id": "377b5f6328cc",
    "display": "0 1 * * *",
-   "next_run_at": "2026-12-15T01:00"
+   "next_run_at": "2026-12-16T01:00"
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-12-15",
-   "channel": "article",
-   "title": "小賀成長日記（兩週一則，草稿待審）",
-   "slug": "xiaoha-journey-2026-12-15",
-   "status": "planned",
-   "source": "cron 13d3f700c472",
-   "_order": 0
-  },
   {
    "date": "2026-12-17",
    "channel": "linkedin",

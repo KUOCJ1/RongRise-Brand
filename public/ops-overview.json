@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-15T00:30:58Z",
+  "generatedAt": "2026-12-16T00:30:05Z",
   "periods": {
-    "content": "累計至 2026-12-15；近 30 天＝2026-11-15 起",
+    "content": "累計至 2026-12-16；近 30 天＝2026-11-16 起",
     "health": "無",
     "schedule": "事故統計近 30 天；執行紀錄為資料庫保留區間",
-    "management": "2026-10-03 ~ 2026-12-13（72 天）"
+    "management": "2026-10-03 ~ 2026-12-14（73 天）"
   },
   "headline": [
     {
@@ -24,29 +24,29 @@
     {
       "key": "incidents",
       "label": "未結事故",
-      "value": 3,
+      "value": 0,
       "unit": "件",
       "note": "近 30 天 9 筆告警，涉及 9 支排程"
     },
     {
       "key": "attention",
       "label": "每天在場",
-      "value": 40.1,
+      "value": 40.0,
       "unit": "分鐘（中位數）",
-      "note": "實驗期 37.1 分；22/72 天達標"
+      "note": "實驗期 37.1 分；22/73 天達標"
     }
   ],
   "content": {
     "articles": 116,
     "articles30d": 9,
-    "newsletters": 41,
+    "newsletters": 42,
     "videos": 44,
     "videos30d": 3,
     "igCards": 64,
-    "socialPosts": 110,
-    "scanDays": 177,
-    "competitorReports": 176,
-    "insights": 24,
+    "socialPosts": 111,
+    "scanDays": 178,
+    "competitorReports": 177,
+    "insights": 25,
     "monthly": [
       {
         "month": "2026-05",
@@ -78,10 +78,17 @@
       },
       {
         "month": "2026-12",
-        "count": 6
+        "count": 7
       }
     ],
     "articleList": [
+      {
+        "date": "2026-12-15",
+        "title": "叫 AI 再檢查一次，為什麼等於沒檢查",
+        "slug": "verification-cannot-verify-itself",
+        "url": "/knowledge/verification-cannot-verify-itself",
+        "cat": "AI 轉型"
+      },
       {
         "date": "2026-12-10",
         "title": "同一波漲價，農民和糧商的帳單為什麼差這麼多",
@@ -354,13 +361,6 @@
         "slug": "supervision-debt-ai-agents",
         "url": "/knowledge/supervision-debt-ai-agents",
         "cat": "AI 轉型"
-      },
-      {
-        "date": "2026-09-16",
-        "title": "認知資本折舊：AI 讓答案變便宜，為什麼公司的判斷力反而在貶值",
-        "slug": "cognitive-capital-depreciation",
-        "url": "/knowledge/cognitive-capital-depreciation",
-        "cat": "AI 轉型"
       }
     ],
     "videoList": [
@@ -386,13 +386,13 @@
         "date": "2026-12-10",
         "url": "/knowledge/memory-farmer-vs-trader"
       },
-      "newsletter": "🦞 榕賀觀點 第 41 期 — 2026-12-11",
+      "newsletter": "🦞 榕賀觀點 第 42 期 — 2026-12-14",
       "video": {
         "title": "加州立法：AI 客服十五分鐘內要轉真人，否則罰款",
         "date": "2026-12-09",
         "url": "https://www.youtube.com/watch?v=Q836f2Cd0Ls"
       },
-      "insight": "2026-W50.md"
+      "insight": "2026-W51.md"
     }
   },
   "health": {
@@ -407,28 +407,28 @@
         "url": "https://rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.07
+        "seconds": 0.1
       },
       {
         "name": "第二大腦",
         "url": "https://brain.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.2
+        "seconds": 0.12
       },
       {
         "name": "AI 落地頁",
         "url": "https://ai.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.24
+        "seconds": 0.04
       },
       {
         "name": "職能評測",
         "url": "https://assess.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.1
+        "seconds": 0.02
       },
       {
         "name": "n8n 自動化",
@@ -442,16 +442,16 @@
         "url": "https://admin.rong-rise.com/",
         "code": "401",
         "ok": true,
-        "seconds": 0.03
+        "seconds": 0.02
       }
     ],
-    "liveAt": "2026-12-15 00:30 UTC"
+    "liveAt": "2026-12-16 00:30 UTC"
   },
   "schedule": {
     "incidents30d": 9,
     "incidentJobs": 9,
     "incidentDays": 6,
-    "open": 3,
+    "open": 0,
     "types": [
       {
         "type": "script",
@@ -471,15 +471,15 @@
       }
     ],
     "executions": 1001,
-    "executionsOk": 1000,
-    "executionsFrom": "2026-12-14T12:31:53",
+    "executionsOk": 998,
+    "executionsFrom": "2026-12-15T12:48:57",
     "incidents": [
       {
         "job": "86d46b83082e",
         "type": "config",
-        "state": "alerted",
+        "state": "resolved",
         "first": "2026-12-12 02:00",
-        "closed": "",
+        "closed": "2026-12-15 10:05",
         "error": "RuntimeError: Cron job '86d46b83082e' blocked for safety: base_url 'https://openrouter.ai/api/v1' is not allow"
       },
       {
@@ -669,17 +669,17 @@
       {
         "job": "ad60f2d67fb3",
         "type": "config",
-        "state": "alerted",
+        "state": "resolved",
         "first": "2026-10-23 11:30",
-        "closed": "",
+        "closed": "2026-12-15 00:46",
         "error": "RuntimeError: Cron job 'ad60f2d67fb3' blocked for safety: base_url 'https://openrouter.ai/api/v1' is not allow"
       },
       {
         "job": "04f1195a06a1",
         "type": "config",
-        "state": "alerted",
+        "state": "resolved",
         "first": "2026-10-23 10:00",
-        "closed": "",
+        "closed": "2026-12-15 10:04",
         "error": "RuntimeError: Cron job '04f1195a06a1' blocked for safety: base_url 'https://openrouter.ai/api/v1' is not allow"
       },
       {
@@ -795,16 +795,16 @@
         "error": "Script timed out after 3600s: /opt/data/scripts/cognee-ingest-daily.sh"
       }
     ],
-    "jobs": 99,
-    "jobsEnabled": 88
+    "jobs": 100,
+    "jobsEnabled": 89
   },
   "management": {
-    "days": 72,
-    "medianOnline": 40.1,
+    "days": 73,
+    "medianOnline": 40.0,
     "experimentMedian": 37.1,
-    "avgOnline": 45.8,
-    "totalHours": 54.9,
-    "medianVisits": 15.0,
+    "avgOnline": 45.6,
+    "totalHours": 55.5,
+    "medianVisits": 15,
     "perVisit": 2.5,
     "daysUnder30": 22,
     "daily": [
@@ -1167,6 +1167,11 @@
         "date": "2026-12-13",
         "min": 12.4,
         "visits": 8
+      },
+      {
+        "date": "2026-12-14",
+        "min": 35.1,
+        "visits": 18
       }
     ]
   },
@@ -1179,12 +1184,12 @@
   },
   "rework": {
     "period": "近 30 天（重工帳本 state/rework_log.jsonl）",
-    "count": 16,
-    "minutes": 722,
+    "count": 15,
+    "minutes": 627,
     "byKind": [
       {
         "kind": "video",
-        "count": 9
+        "count": 8
       },
       {
         "kind": "deploy",
