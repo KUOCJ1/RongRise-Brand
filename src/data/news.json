@@ -1,6 +1,15 @@
 {
   "news": [
     {
+      "id": "n81",
+      "date": "2026-12-17",
+      "category": "資源",
+      "title": "張忠謀把裁員案丟回董事會，接班人沒送：例外發生時，誰有權簽字",
+      "summary": "主管排了 A、老闆又插單 B，員工只能自己猜。張忠謀的裁員案、貝恩的單一 D、七人法則的除法、若水那張沒人用的床，都在問同一件事：AI 把執行變便宜之後，組織要分的是判斷權，例外發生時要有人簽字。",
+      "link": "/knowledge/who-signs-the-exception",
+      "isNew": true
+    },
+    {
       "id": "n80",
       "date": "2026-12-15",
       "category": "資源",
@@ -25,7 +34,7 @@
       "title": "「做得出來」已經不值錢了，那客戶到底在付什麼？",
       "summary": "當客戶自己用 AI 半小時就能生出一份 87 分的版本，顧問還能賣什麼？買方付的錢可能不是產能，而是看得見錯在哪、出事有人在、以及已經驗證過。",
       "link": "/knowledge/capability-inflation-what-clients-buy",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "n77",

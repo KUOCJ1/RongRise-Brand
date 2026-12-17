@@ -23,6 +23,15 @@ const categories = ["全部", "AI 轉型", "管理心理學", "課程設計", "�
 
 const articles: Article[] = [
   {
+    slug: "who-signs-the-exception",
+    cat: "策略管理",
+    title: "張忠謀把裁員案丟回董事會，接班人沒送：例外發生時，誰有權簽字",
+    date: "2026-12-17",
+    readTime: "10 分鐘",
+    excerpt: "主管排了 A、老闆又插單 B，員工自己挑一個，猜錯兩邊都怪他。AI 把執行變便宜之後，組織要分的是判斷權。張忠謀的裁員案、貝恩的單一 D、七人法則的除法、若水那張沒人用的床，都在問同一件事：例外發生時，誰簽字。",
+    tags: ["決策權", "判斷權", "授權", "例外處理", "AI 導入"],
+  },
+  {
     slug: "verification-cannot-verify-itself",
     cat: "AI 轉型",
     title: "叫 AI 再檢查一次，為什麼等於沒檢查",

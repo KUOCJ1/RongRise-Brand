@@ -4,6 +4,7 @@
  */
 
 export const COVER_MAP: Record<string, string> = {
+  "who-signs-the-exception": "article-who-signs-the-exception.jpg",
   "verification-cannot-verify-itself": "article-verification-cannot-verify-itself.jpg",
   "memory-farmer-vs-trader": "article-memory-farmer-vs-trader.jpg",
   "unclear-briefing-700m": "article-unclear-briefing-700m.jpg",
