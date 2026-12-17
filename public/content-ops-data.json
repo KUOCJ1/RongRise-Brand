@@ -1,32 +1,27 @@
 {
- "generatedAt": "2026-12-16T05:20:11Z",
+ "generatedAt": "2026-12-17T05:20:11Z",
  "engine": {
   "name": "小哈內容引擎",
   "startDate": "2026-05-31",
-  "daysRunning": 200
+  "daysRunning": 201
  },
  "stats": {
-  "scanDays": 179,
-  "weekArticles": 83,
+  "scanDays": 180,
+  "weekArticles": 82,
   "articles": 117,
   "newsItems": 80,
   "newsletterIssues": 42,
   "subscribers": 23,
   "confirmedSubscribers": 15,
-  "videos": 44,
-  "views": 2707,
+  "videos": 45,
+  "views": 2708,
   "channelSubscribers": 23,
   "insights": 25,
   "socialPosts": 112,
   "igCards": 64,
-  "competitorReports": 178
+  "competitorReports": 179
  },
  "activity": [
-  {
-   "date": "2026-12-10",
-   "count": 13,
-   "topics": []
-  },
   {
    "date": "2026-12-11",
    "count": 12,
@@ -56,6 +51,11 @@
    "date": "2026-12-16",
    "count": 12,
    "topics": []
+  },
+  {
+   "date": "2026-12-17",
+   "count": 12,
+   "topics": []
   }
  ],
  "latest": {
@@ -66,9 +66,9 @@
   },
   "newsletter": "🦞 榕賀觀點 第 42 期 — 2026-12-14",
   "video": {
-   "title": "加州立法：AI 客服十五分鐘內要轉真人，否則罰款",
-   "date": "2026-12-09",
-   "url": "https://www.youtube.com/watch?v=Q836f2Cd0Ls"
+   "title": "叫 AI 再檢查一次，為什麼等於沒檢查",
+   "date": "2026-12-16",
+   "url": "https://www.youtube.com/watch?v=tVI0U13Mlfo"
   },
   "insight": "2026-W51.md"
  },
@@ -76,30 +76,30 @@
   {
    "keyword": "人力資源",
    "icon": "📋",
-   "count": 40,
+   "count": 38,
    "momentum": "flat"
   },
   {
    "keyword": "組織與管理",
    "icon": "🏢",
-   "count": 40,
+   "count": 37,
    "momentum": "flat"
   },
   {
    "keyword": "成本與投資",
    "icon": "💰",
-   "count": 30,
+   "count": 29,
    "momentum": "flat"
   },
   {
    "keyword": "晶片與算力",
    "icon": "🔩",
-   "count": 28,
+   "count": 27,
    "momentum": "flat"
   },
   {
-   "keyword": "企業導入",
-   "icon": "🚀",
+   "keyword": "AI Agent",
+   "icon": "🤖",
    "count": 21,
    "momentum": "up"
   }
