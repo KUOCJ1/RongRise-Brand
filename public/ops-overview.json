@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-16T00:30:05Z",
+  "generatedAt": "2026-12-17T00:30:05Z",
   "periods": {
-    "content": "累計至 2026-12-16；近 30 天＝2026-11-16 起",
+    "content": "累計至 2026-12-17；近 30 天＝2026-11-17 起",
     "health": "無",
     "schedule": "事故統計近 30 天；執行紀錄為資料庫保留區間",
-    "management": "2026-10-03 ~ 2026-12-14（73 天）"
+    "management": "2026-10-03 ~ 2026-12-15（74 天）"
   },
   "headline": [
     {
       "key": "content",
       "label": "內容產出",
-      "value": 116,
+      "value": 117,
       "unit": "篇文章",
       "note": "近 30 天新增 9 篇"
     },
@@ -24,28 +24,28 @@
     {
       "key": "incidents",
       "label": "未結事故",
-      "value": 0,
+      "value": 2,
       "unit": "件",
-      "note": "近 30 天 9 筆告警，涉及 9 支排程"
+      "note": "近 30 天 10 筆告警，涉及 10 支排程"
     },
     {
       "key": "attention",
       "label": "每天在場",
-      "value": 40.0,
+      "value": 40.1,
       "unit": "分鐘（中位數）",
-      "note": "實驗期 37.1 分；22/73 天達標"
+      "note": "實驗期 37.1 分；22/74 天達標"
     }
   ],
   "content": {
-    "articles": 116,
+    "articles": 117,
     "articles30d": 9,
     "newsletters": 42,
     "videos": 44,
     "videos30d": 3,
     "igCards": 64,
-    "socialPosts": 111,
-    "scanDays": 178,
-    "competitorReports": 177,
+    "socialPosts": 112,
+    "scanDays": 179,
+    "competitorReports": 178,
     "insights": 25,
     "monthly": [
       {
@@ -382,9 +382,9 @@
     ],
     "latest": {
       "article": {
-        "title": "同一波漲價，農民和糧商的帳單為什麼差這麼多",
-        "date": "2026-12-10",
-        "url": "/knowledge/memory-farmer-vs-trader"
+        "title": "叫 AI 再檢查一次，為什麼等於沒檢查",
+        "date": "2026-12-15",
+        "url": "/knowledge/verification-cannot-verify-itself"
       },
       "newsletter": "🦞 榕賀觀點 第 42 期 — 2026-12-14",
       "video": {
@@ -407,14 +407,14 @@
         "url": "https://rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.1
+        "seconds": 0.11
       },
       {
         "name": "第二大腦",
         "url": "https://brain.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.12
+        "seconds": 0.17
       },
       {
         "name": "AI 落地頁",
@@ -428,52 +428,68 @@
         "url": "https://assess.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.02
+        "seconds": 0.04
       },
       {
         "name": "n8n 自動化",
         "url": "https://n8n.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.06
+        "seconds": 0.05
       },
       {
         "name": "管理後台",
         "url": "https://admin.rong-rise.com/",
         "code": "401",
         "ok": true,
-        "seconds": 0.02
+        "seconds": 0.03
       }
     ],
-    "liveAt": "2026-12-16 00:30 UTC"
+    "liveAt": "2026-12-17 00:30 UTC"
   },
   "schedule": {
-    "incidents30d": 9,
-    "incidentJobs": 9,
+    "incidents30d": 10,
+    "incidentJobs": 10,
     "incidentDays": 6,
-    "open": 0,
+    "open": 2,
     "types": [
       {
         "type": "script",
         "count": 5
       },
       {
-        "type": "agent",
+        "type": "unknown",
         "count": 2
       },
       {
-        "type": "unknown",
-        "count": 1
+        "type": "agent",
+        "count": 2
       },
       {
         "type": "config",
         "count": 1
       }
     ],
-    "executions": 1001,
-    "executionsOk": 998,
-    "executionsFrom": "2026-12-15T12:48:57",
+    "executions": 1002,
+    "executionsOk": 999,
+    "executionsFrom": "2026-12-16T12:48:04",
     "incidents": [
+      {
+        "job": "e24542af2e15",
+        "type": "script",
+        "state": "alerted",
+        "first": "2026-12-16 21:00",
+        "closed": "",
+        "error": "Script exited with code 1"
+      },
+      {
+        "job": "61a857e890a7",
+        "type": "unknown",
+        "state": "alerted",
+        "first": "2026-12-16 12:21",
+        "closed": "",
+        "error": "RuntimeError: HTTP 402: This request would exceed your available credits given your current in-flight requests"
+      },
       {
         "job": "86d46b83082e",
         "type": "config",
@@ -777,34 +793,18 @@
         "first": "2026-10-16 10:00",
         "closed": "2026-10-24 02:57",
         "error": "RuntimeError: HTTP 402: Insufficient Balance (request_id: 72eff067-bd78-4c90-9226-8c16b9e331b2)"
-      },
-      {
-        "job": "d60e90e78d8e",
-        "type": "script",
-        "state": "resolved",
-        "first": "2026-10-15 19:30",
-        "closed": "2026-10-19 19:30",
-        "error": "Script not found: /opt/data/scripts/tmp_cleanup.py. Cron scripts are looked up only in this profile's folder ("
-      },
-      {
-        "job": "9d13dcdfb16c",
-        "type": "timeout",
-        "state": "resolved",
-        "first": "2026-10-14 11:05",
-        "closed": "2026-10-19 10:50",
-        "error": "Script timed out after 3600s: /opt/data/scripts/cognee-ingest-daily.sh"
       }
     ],
-    "jobs": 100,
+    "jobs": 99,
     "jobsEnabled": 89
   },
   "management": {
-    "days": 73,
-    "medianOnline": 40.0,
+    "days": 74,
+    "medianOnline": 40.1,
     "experimentMedian": 37.1,
-    "avgOnline": 45.6,
-    "totalHours": 55.5,
-    "medianVisits": 15,
+    "avgOnline": 46.0,
+    "totalHours": 56.7,
+    "medianVisits": 15.0,
     "perVisit": 2.5,
     "daysUnder30": 22,
     "daily": [
@@ -1172,6 +1172,11 @@
         "date": "2026-12-14",
         "min": 35.1,
         "visits": 18
+      },
+      {
+        "date": "2026-12-15",
+        "min": 74.9,
+        "visits": 15
       }
     ]
   },
@@ -1179,21 +1184,21 @@
     "subscribers": 23,
     "confirmed": 15,
     "pending": 6,
-    "views": 2705,
+    "views": 2707,
     "channelSubscribers": 23
   },
   "rework": {
     "period": "近 30 天（重工帳本 state/rework_log.jsonl）",
-    "count": 15,
-    "minutes": 627,
+    "count": 11,
+    "minutes": 402,
     "byKind": [
       {
         "kind": "video",
-        "count": 8
+        "count": 5
       },
       {
         "kind": "deploy",
-        "count": 4
+        "count": 3
       },
       {
         "kind": "post",
@@ -1205,13 +1210,6 @@
       }
     ],
     "items": [
-      {
-        "ts": "2026-11-17 01:20",
-        "kind": "deploy",
-        "what": "官網影片 ID 換版後二次部署（發布日 11-16→11-17）",
-        "cause": "換版後才發現 YouTube 實際發布日已跨日，站上日期與平台不一致",
-        "minutes": 10
-      },
       {
         "ts": "2026-11-18 21:10",
         "kind": "video",
