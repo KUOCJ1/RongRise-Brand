@@ -23,6 +23,15 @@ const categories = ["全部", "AI 轉型", "管理心理學", "課程設計", "�
 
 const articles: Article[] = [
   {
+    slug: "ai-arbitrage-window",
+    cat: "AI 轉型",
+    title: "95% 的人不想學 AI，那正是你的窗口",
+    date: "2026-12-17",
+    readTime: "6 分鐘",
+    excerpt: "會用 AI 的人是少數，不想學、沒空學、懶得學的人是絕大多數。你不用教會他們：你用 AI 把事做完，他們照傳統的方式衡量價值，這是一個 win-win。",
+    tags: ["AI 普及", "套利", "銷售", "Dan Martell", "win-win"],
+  },
+  {
     slug: "who-signs-the-exception",
     cat: "策略管理",
     title: "張忠謀把裁員案丟回董事會，接班人沒送：例外發生時，誰有權簽字",

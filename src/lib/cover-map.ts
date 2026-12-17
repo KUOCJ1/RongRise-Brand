@@ -93,6 +93,7 @@ export const COVER_MAP: Record<string, string> = {
   "taiwan-baili-lin-wen-an": "article-taiwan-baili-lin-wen-an.jpg",
   "algorithmic-fairness-four-layers": "article-algorithmic-fairness-four-layers.jpg",
   "capability-inflation-what-clients-buy": "article-capability-inflation-what-clients-buy.jpg",
+  "ai-arbitrage-window": "article-ai-arbitrage-window.jpg",
 };
 
 export function coverImg(slug: string): string {
