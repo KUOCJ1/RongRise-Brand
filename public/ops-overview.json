@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-17T00:30:05Z",
+  "generatedAt": "2026-12-18T00:30:06Z",
   "periods": {
-    "content": "累計至 2026-12-17；近 30 天＝2026-11-17 起",
+    "content": "累計至 2026-12-18；近 30 天＝2026-11-18 起",
     "health": "無",
     "schedule": "事故統計近 30 天；執行紀錄為資料庫保留區間",
-    "management": "2026-10-03 ~ 2026-12-15（74 天）"
+    "management": "2026-10-03 ~ 2026-12-16（75 天）"
   },
   "headline": [
     {
@@ -12,7 +12,7 @@
       "label": "內容產出",
       "value": 117,
       "unit": "篇文章",
-      "note": "近 30 天新增 9 篇"
+      "note": "近 30 天新增 10 篇"
     },
     {
       "key": "uptime",
@@ -24,28 +24,28 @@
     {
       "key": "incidents",
       "label": "未結事故",
-      "value": 2,
+      "value": 1,
       "unit": "件",
       "note": "近 30 天 10 筆告警，涉及 10 支排程"
     },
     {
       "key": "attention",
       "label": "每天在場",
-      "value": 40.1,
+      "value": 40.0,
       "unit": "分鐘（中位數）",
-      "note": "實驗期 37.1 分；22/74 天達標"
+      "note": "實驗期 37.1 分；23/75 天達標"
     }
   ],
   "content": {
     "articles": 117,
-    "articles30d": 9,
+    "articles30d": 10,
     "newsletters": 42,
-    "videos": 44,
+    "videos": 45,
     "videos30d": 3,
     "igCards": 64,
     "socialPosts": 112,
-    "scanDays": 179,
-    "competitorReports": 178,
+    "scanDays": 180,
+    "competitorReports": 179,
     "insights": 25,
     "monthly": [
       {
@@ -78,10 +78,24 @@
       },
       {
         "month": "2026-12",
-        "count": 7
+        "count": 9
       }
     ],
     "articleList": [
+      {
+        "date": "2026-12-17",
+        "title": "95% 的人不想學 AI，那正是你的窗口",
+        "slug": "ai-arbitrage-window",
+        "url": "/knowledge/ai-arbitrage-window",
+        "cat": "AI 轉型"
+      },
+      {
+        "date": "2026-12-17",
+        "title": "張忠謀把裁員案丟回董事會，接班人沒送：例外發生時，誰有權簽字",
+        "slug": "who-signs-the-exception",
+        "url": "/knowledge/who-signs-the-exception",
+        "cat": "策略管理"
+      },
       {
         "date": "2026-12-15",
         "title": "叫 AI 再檢查一次，為什麼等於沒檢查",
@@ -347,23 +361,14 @@
         "slug": "hr-function-three-possible-positions",
         "url": "/knowledge/hr-function-three-possible-positions",
         "cat": "人才策略"
-      },
-      {
-        "date": "2026-09-20",
-        "title": "先裁掉人資，再高薪請回來：AI 時代的 HR，問題不在員額",
-        "slug": "hr-function-ai-layoff-rehire-paradox",
-        "url": "/knowledge/hr-function-ai-layoff-rehire-paradox",
-        "cat": "人才策略"
-      },
-      {
-        "date": "2026-09-17",
-        "title": "監督債：導入 AI 代理不是省人力，是每個月欠下一筆監督工時",
-        "slug": "supervision-debt-ai-agents",
-        "url": "/knowledge/supervision-debt-ai-agents",
-        "cat": "AI 轉型"
       }
     ],
     "videoList": [
+      {
+        "title": "叫 AI 再檢查一次，為什麼等於沒檢查",
+        "date": "2026-12-16",
+        "url": "https://www.youtube.com/watch?v=tVI0U13Mlfo"
+      },
       {
         "title": "加州立法：AI 客服十五分鐘內要轉真人，否則罰款",
         "date": "2026-12-09",
@@ -373,11 +378,6 @@
         "title": "AI 幫新人把工作做完，三年後資深人才從哪來？｜人才培育債 #Shorts",
         "date": "2026-12-07",
         "url": "https://www.youtube.com/watch?v=bir-n3c7EyM"
-      },
-      {
-        "title": "AI 轉型不是導入，是重寫一條產線",
-        "date": "2026-12-01",
-        "url": "https://www.youtube.com/watch?v=vBCvcyChGCw"
       }
     ],
     "latest": {
@@ -388,9 +388,9 @@
       },
       "newsletter": "🦞 榕賀觀點 第 42 期 — 2026-12-14",
       "video": {
-        "title": "加州立法：AI 客服十五分鐘內要轉真人，否則罰款",
-        "date": "2026-12-09",
-        "url": "https://www.youtube.com/watch?v=Q836f2Cd0Ls"
+        "title": "叫 AI 再檢查一次，為什麼等於沒檢查",
+        "date": "2026-12-16",
+        "url": "https://www.youtube.com/watch?v=tVI0U13Mlfo"
       },
       "insight": "2026-W51.md"
     }
@@ -407,51 +407,51 @@
         "url": "https://rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.11
+        "seconds": 0.13
       },
       {
         "name": "第二大腦",
         "url": "https://brain.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.17
+        "seconds": 0.21
       },
       {
         "name": "AI 落地頁",
         "url": "https://ai.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.04
+        "seconds": 0.14
       },
       {
         "name": "職能評測",
         "url": "https://assess.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.04
+        "seconds": 0.14
       },
       {
         "name": "n8n 自動化",
         "url": "https://n8n.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.05
+        "seconds": 0.21
       },
       {
         "name": "管理後台",
         "url": "https://admin.rong-rise.com/",
         "code": "401",
         "ok": true,
-        "seconds": 0.03
+        "seconds": 0.12
       }
     ],
-    "liveAt": "2026-12-17 00:30 UTC"
+    "liveAt": "2026-12-18 00:30 UTC"
   },
   "schedule": {
     "incidents30d": 10,
     "incidentJobs": 10,
     "incidentDays": 6,
-    "open": 2,
+    "open": 1,
     "types": [
       {
         "type": "script",
@@ -471,15 +471,15 @@
       }
     ],
     "executions": 1002,
-    "executionsOk": 999,
-    "executionsFrom": "2026-12-16T12:48:04",
+    "executionsOk": 1000,
+    "executionsFrom": "2026-12-17T12:49:04",
     "incidents": [
       {
         "job": "e24542af2e15",
         "type": "script",
-        "state": "alerted",
+        "state": "resolved",
         "first": "2026-12-16 21:00",
-        "closed": "",
+        "closed": "2026-12-17 21:00",
         "error": "Script exited with code 1"
       },
       {
@@ -795,18 +795,18 @@
         "error": "RuntimeError: HTTP 402: Insufficient Balance (request_id: 72eff067-bd78-4c90-9226-8c16b9e331b2)"
       }
     ],
-    "jobs": 99,
+    "jobs": 98,
     "jobsEnabled": 89
   },
   "management": {
-    "days": 74,
-    "medianOnline": 40.1,
+    "days": 75,
+    "medianOnline": 40.0,
     "experimentMedian": 37.1,
-    "avgOnline": 46.0,
-    "totalHours": 56.7,
-    "medianVisits": 15.0,
+    "avgOnline": 45.6,
+    "totalHours": 57.0,
+    "medianVisits": 15,
     "perVisit": 2.5,
-    "daysUnder30": 22,
+    "daysUnder30": 23,
     "daily": [
       {
         "date": "2026-10-03",
@@ -1177,6 +1177,11 @@
         "date": "2026-12-15",
         "min": 74.9,
         "visits": 15
+      },
+      {
+        "date": "2026-12-16",
+        "min": 16.6,
+        "visits": 10
       }
     ]
   },
@@ -1184,13 +1189,13 @@
     "subscribers": 23,
     "confirmed": 15,
     "pending": 6,
-    "views": 2707,
+    "views": 2708,
     "channelSubscribers": 23
   },
   "rework": {
     "period": "近 30 天（重工帳本 state/rework_log.jsonl）",
-    "count": 11,
-    "minutes": 402,
+    "count": 12,
+    "minutes": 410,
     "byKind": [
       {
         "kind": "video",
@@ -1206,7 +1211,7 @@
       },
       {
         "kind": "article",
-        "count": 1
+        "count": 2
       }
     ],
     "items": [
@@ -1286,6 +1291,13 @@
         "what": "官網課程頁重新上架＋JSON-LD 日期修正",
         "cause": "VPS build 失敗（.next 殘留 ENOENT）但部署腳本照樣重啟、回報 200，舊版被當成新版",
         "minutes": 20
+      },
+      {
+        "ts": "2026-12-17 19:11",
+        "kind": "article",
+        "what": "who-signs-the-exception 摘要＋二次部署",
+        "cause": "excerpt 105 字超出 100 字上限，改後需重 build、amend commit、重新 push 與 VPS 部署",
+        "minutes": 8
       }
     ]
   }

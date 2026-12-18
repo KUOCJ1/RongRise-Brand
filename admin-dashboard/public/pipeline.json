@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-17 08:30",
- "today": "2026-12-17",
+ "generated_at": "2026-12-18 08:30",
+ "today": "2026-12-18",
  "horizon": {
-  "start": "2026-12-17",
-  "end": "2027-01-13",
+  "start": "2026-12-18",
+  "end": "2027-01-14",
   "days": 28
  },
  "channels": [
@@ -16,11 +16,11 @@
     "max_per_day": 1,
     "min_gap_hours": 24
    },
-   "next14": 4,
+   "next14": 3,
    "weeks": [
     {
      "label": "12/14–12/20",
-     "count": 4,
+     "count": 5,
      "target": 4
     },
     {
@@ -113,7 +113,7 @@
    "weeks": [
     {
      "label": "12/14–12/20",
-     "count": 2,
+     "count": 4,
      "target": 2
     },
     {
@@ -224,22 +224,6 @@
   }
  ],
  "days": [
-  {
-   "date": "2026-12-17",
-   "weekday": "四",
-   "items": [
-    {
-     "date": "2026-12-17",
-     "channel": "linkedin",
-     "title": "叫 AI 再檢查一次，為什麼等於沒檢查",
-     "slug": "verification-cannot-verify-itself",
-     "status": "published",
-     "source": "pending_batches.json（每日台北 09:00 批次發布）",
-     "note": "手動即時發布（台北 12/17 00:30）",
-     "_order": 4
-    }
-   ]
-  },
   {
    "date": "2026-12-18",
    "weekday": "五",
@@ -414,6 +398,11 @@
    "date": "2027-01-13",
    "weekday": "三",
    "items": []
+  },
+  {
+   "date": "2027-01-14",
+   "weekday": "四",
+   "items": []
   }
  ],
  "alerts": [
@@ -487,20 +476,10 @@
    "name": "li-batch-publish",
    "id": "377b5f6328cc",
    "display": "0 1 * * *",
-   "next_run_at": "2026-12-17T01:00"
+   "next_run_at": "2026-12-18T01:00"
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-12-17",
-   "channel": "linkedin",
-   "title": "叫 AI 再檢查一次，為什麼等於沒檢查",
-   "slug": "verification-cannot-verify-itself",
-   "status": "published",
-   "source": "pending_batches.json（每日台北 09:00 批次發布）",
-   "note": "手動即時發布（台北 12/17 00:30）",
-   "_order": 4
-  },
   {
    "date": "2026-12-18",
    "channel": "linkedin",
