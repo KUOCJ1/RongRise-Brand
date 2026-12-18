@@ -1,32 +1,27 @@
 {
- "generatedAt": "2026-12-17T05:20:11Z",
+ "generatedAt": "2026-12-18T05:20:11Z",
  "engine": {
   "name": "小哈內容引擎",
   "startDate": "2026-05-31",
-  "daysRunning": 201
+  "daysRunning": 202
  },
  "stats": {
-  "scanDays": 180,
-  "weekArticles": 82,
-  "articles": 117,
-  "newsItems": 80,
+  "scanDays": 181,
+  "weekArticles": 81,
+  "articles": 119,
+  "newsItems": 82,
   "newsletterIssues": 42,
   "subscribers": 23,
   "confirmedSubscribers": 15,
   "videos": 45,
-  "views": 2708,
+  "views": 2710,
   "channelSubscribers": 23,
   "insights": 25,
-  "socialPosts": 112,
+  "socialPosts": 114,
   "igCards": 64,
-  "competitorReports": 179
+  "competitorReports": 180
  },
  "activity": [
-  {
-   "date": "2026-12-11",
-   "count": 12,
-   "topics": []
-  },
   {
    "date": "2026-12-12",
    "count": 10,
@@ -56,13 +51,18 @@
    "date": "2026-12-17",
    "count": 12,
    "topics": []
+  },
+  {
+   "date": "2026-12-18",
+   "count": 12,
+   "topics": []
   }
  ],
  "latest": {
   "article": {
-   "title": "叫 AI 再檢查一次，為什麼等於沒檢查",
-   "date": "2026-12-15",
-   "url": "/knowledge/verification-cannot-verify-itself"
+   "title": "95% 的人不想學 AI，那正是你的窗口",
+   "date": "2026-12-17",
+   "url": "/knowledge/ai-arbitrage-window"
   },
   "newsletter": "🦞 榕賀觀點 第 42 期 — 2026-12-14",
   "video": {
@@ -76,32 +76,32 @@
   {
    "keyword": "人力資源",
    "icon": "📋",
-   "count": 38,
-   "momentum": "flat"
+   "count": 33,
+   "momentum": "down"
   },
   {
    "keyword": "組織與管理",
    "icon": "🏢",
-   "count": 37,
+   "count": 28,
+   "momentum": "down"
+  },
+  {
+   "keyword": "晶片與算力",
+   "icon": "🔩",
+   "count": 25,
    "momentum": "flat"
   },
   {
    "keyword": "成本與投資",
    "icon": "💰",
-   "count": 29,
-   "momentum": "flat"
-  },
-  {
-   "keyword": "晶片與算力",
-   "icon": "🔩",
-   "count": 27,
-   "momentum": "flat"
+   "count": 24,
+   "momentum": "down"
   },
   {
    "keyword": "AI Agent",
    "icon": "🤖",
-   "count": 21,
-   "momentum": "up"
+   "count": 17,
+   "momentum": "flat"
   }
  ]
 }
