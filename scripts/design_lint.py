@@ -117,6 +117,31 @@ def signature(violations):
         sig[rule] = {f: 1 for f in files} if rule.startswith("R4") else dict(files)
     return sig
 
+def color_pair_key(item):
+    """Normalize an R4 diagnostic from either a scan or a legacy baseline."""
+    colors = HEX.findall(item)
+    if len(colors) != 2:
+        return item
+    return tuple(sorted(norm_hex(color) for color in colors))
+
+def new_violations(sig, base_sig):
+    new = []
+    for rule, files in sig.items():
+        old_files = base_sig.get(rule, {})
+        if rule.startswith("R4"):
+            known_pairs = {color_pair_key(item) for item in old_files}
+            for item in files:
+                if color_pair_key(item) not in known_pairs:
+                    new.append(f"{rule} → 新色對：{item}")
+            continue
+        for f, n in files.items():
+            old_n = old_files.get(f, 0)
+            if f not in old_files:
+                new.append(f"{rule} → 新檔案：{f}")
+            elif n > old_n * 1.15 + 2:
+                new.append(f"{rule} → {f} 增加 {old_n}→{n}")
+    return new
+
 def main():
     quiet = "--quiet" in sys.argv
     violations, summary = scan()
@@ -143,16 +168,7 @@ def main():
             return
 
     base = json.load(open(BASE, encoding="utf-8"))
-    base_sig = base.get("signature", {})
-    new = []
-    for rule, files in sig.items():
-        old_files = base_sig.get(rule, {})
-        for f, n in files.items():
-            old_n = old_files.get(f, 0)
-            if f not in old_files:
-                new.append(f"{rule} → 新檔案：{f}")
-            elif n > old_n * 1.15 + 2:
-                new.append(f"{rule} → {f} 增加 {old_n}→{n}")
+    new = new_violations(sig, base.get("signature", {}))
 
     if new:
         print("❌ 設計一致性閘門：發現新增違規")
