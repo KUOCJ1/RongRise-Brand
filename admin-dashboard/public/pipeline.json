@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-18 08:30",
- "today": "2026-12-18",
+ "generated_at": "2026-12-19 08:30",
+ "today": "2026-12-19",
  "horizon": {
-  "start": "2026-12-18",
-  "end": "2027-01-14",
+  "start": "2026-12-19",
+  "end": "2027-01-15",
   "days": 28
  },
  "channels": [
@@ -16,7 +16,7 @@
     "max_per_day": 1,
     "min_gap_hours": 24
    },
-   "next14": 3,
+   "next14": 2,
    "weeks": [
     {
      "label": "12/14–12/20",
@@ -140,7 +140,7 @@
    "color": "#2EC4B6",
    "weekly_target": 0.5,
    "policy": null,
-   "next14": 1,
+   "next14": 0,
    "weeks": [
     {
      "label": "12/14–12/20",
@@ -224,31 +224,6 @@
   }
  ],
  "days": [
-  {
-   "date": "2026-12-18",
-   "weekday": "五",
-   "items": [
-    {
-     "date": "2026-12-18",
-     "channel": "linkedin",
-     "slug": "c07",
-     "status": "scheduled",
-     "title": "退過那麼多件，最花時間的不是改稿…（審查標準）",
-     "source": "pending_batches.json（每日台北 09:00 批次發布）",
-     "note": "原 12/17 順延（與 12/17 凌晨的驗證篇間隔不足 24h）",
-     "_order": 3
-    },
-    {
-     "date": "2026-12-18",
-     "channel": "newsletter",
-     "title": "榕賀觀點第 40 期",
-     "slug": "newsletter-040",
-     "status": "planned",
-     "note": "雙週一期；實際寄出日以核准日為準，晚於台北 21:00 順延",
-     "_order": 0
-    }
-   ]
-  },
   {
    "date": "2026-12-19",
    "weekday": "六",
@@ -403,6 +378,11 @@
    "date": "2027-01-14",
    "weekday": "四",
    "items": []
+  },
+  {
+   "date": "2027-01-15",
+   "weekday": "五",
+   "items": []
   }
  ],
  "alerts": [
@@ -420,11 +400,6 @@
    "level": "amber",
    "channel": "article",
    "msg": "官網文章 未來 14 天沒有任何排程（週目標 2 篇）"
-  },
-  {
-   "level": "amber",
-   "channel": "newsletter",
-   "msg": "電子報 本週已排/已發 1 篇，超過週目標 0.5 篇"
   },
   {
    "level": "amber",
@@ -476,29 +451,10 @@
    "name": "li-batch-publish",
    "id": "377b5f6328cc",
    "display": "0 1 * * *",
-   "next_run_at": "2026-12-18T01:00"
+   "next_run_at": "2026-12-19T01:00"
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-12-18",
-   "channel": "linkedin",
-   "slug": "c07",
-   "status": "scheduled",
-   "title": "退過那麼多件，最花時間的不是改稿…（審查標準）",
-   "source": "pending_batches.json（每日台北 09:00 批次發布）",
-   "note": "原 12/17 順延（與 12/17 凌晨的驗證篇間隔不足 24h）",
-   "_order": 3
-  },
-  {
-   "date": "2026-12-18",
-   "channel": "newsletter",
-   "title": "榕賀觀點第 40 期",
-   "slug": "newsletter-040",
-   "status": "planned",
-   "note": "雙週一期；實際寄出日以核准日為準，晚於台北 21:00 順延",
-   "_order": 0
-  },
   {
    "date": "2026-12-20",
    "channel": "linkedin",

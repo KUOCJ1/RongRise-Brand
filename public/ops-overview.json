@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-18T00:30:06Z",
+  "generatedAt": "2026-12-19T00:30:05Z",
   "periods": {
-    "content": "累計至 2026-12-18；近 30 天＝2026-11-18 起",
+    "content": "累計至 2026-12-19；近 30 天＝2026-11-19 起",
     "health": "無",
     "schedule": "事故統計近 30 天；執行紀錄為資料庫保留區間",
-    "management": "2026-10-03 ~ 2026-12-16（75 天）"
+    "management": "2026-10-03 ~ 2026-12-17（76 天）"
   },
   "headline": [
     {
       "key": "content",
       "label": "內容產出",
-      "value": 117,
+      "value": 119,
       "unit": "篇文章",
       "note": "近 30 天新增 10 篇"
     },
@@ -31,21 +31,21 @@
     {
       "key": "attention",
       "label": "每天在場",
-      "value": 40.0,
+      "value": 39.6,
       "unit": "分鐘（中位數）",
-      "note": "實驗期 37.1 分；23/75 天達標"
+      "note": "實驗期 37.1 分；23/76 天達標"
     }
   ],
   "content": {
-    "articles": 117,
+    "articles": 119,
     "articles30d": 10,
     "newsletters": 42,
     "videos": 45,
     "videos30d": 3,
     "igCards": 64,
-    "socialPosts": 112,
-    "scanDays": 180,
-    "competitorReports": 179,
+    "socialPosts": 114,
+    "scanDays": 181,
+    "competitorReports": 180,
     "insights": 25,
     "monthly": [
       {
@@ -382,9 +382,9 @@
     ],
     "latest": {
       "article": {
-        "title": "叫 AI 再檢查一次，為什麼等於沒檢查",
-        "date": "2026-12-15",
-        "url": "/knowledge/verification-cannot-verify-itself"
+        "title": "95% 的人不想學 AI，那正是你的窗口",
+        "date": "2026-12-17",
+        "url": "/knowledge/ai-arbitrage-window"
       },
       "newsletter": "🦞 榕賀觀點 第 42 期 — 2026-12-14",
       "video": {
@@ -407,45 +407,45 @@
         "url": "https://rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.13
+        "seconds": 0.06
       },
       {
         "name": "第二大腦",
         "url": "https://brain.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.21
+        "seconds": 0.13
       },
       {
         "name": "AI 落地頁",
         "url": "https://ai.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.14
+        "seconds": 0.06
       },
       {
         "name": "職能評測",
         "url": "https://assess.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.14
+        "seconds": 0.02
       },
       {
         "name": "n8n 自動化",
         "url": "https://n8n.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.21
+        "seconds": 0.03
       },
       {
         "name": "管理後台",
         "url": "https://admin.rong-rise.com/",
         "code": "401",
         "ok": true,
-        "seconds": 0.12
+        "seconds": 0.03
       }
     ],
-    "liveAt": "2026-12-18 00:30 UTC"
+    "liveAt": "2026-12-19 00:30 UTC"
   },
   "schedule": {
     "incidents30d": 10,
@@ -472,7 +472,7 @@
     ],
     "executions": 1002,
     "executionsOk": 1000,
-    "executionsFrom": "2026-12-17T12:49:04",
+    "executionsFrom": "2026-12-18T12:48:04",
     "incidents": [
       {
         "job": "e24542af2e15",
@@ -799,12 +799,12 @@
     "jobsEnabled": 89
   },
   "management": {
-    "days": 75,
-    "medianOnline": 40.0,
+    "days": 76,
+    "medianOnline": 39.6,
     "experimentMedian": 37.1,
-    "avgOnline": 45.6,
-    "totalHours": 57.0,
-    "medianVisits": 15,
+    "avgOnline": 45.5,
+    "totalHours": 57.6,
+    "medianVisits": 15.0,
     "perVisit": 2.5,
     "daysUnder30": 23,
     "daily": [
@@ -1182,6 +1182,11 @@
         "date": "2026-12-16",
         "min": 16.6,
         "visits": 10
+      },
+      {
+        "date": "2026-12-17",
+        "min": 35.0,
+        "visits": 13
       }
     ]
   },
@@ -1189,17 +1194,17 @@
     "subscribers": 23,
     "confirmed": 15,
     "pending": 6,
-    "views": 2708,
+    "views": 2710,
     "channelSubscribers": 23
   },
   "rework": {
     "period": "近 30 天（重工帳本 state/rework_log.jsonl）",
-    "count": 12,
-    "minutes": 410,
+    "count": 10,
+    "minutes": 375,
     "byKind": [
       {
         "kind": "video",
-        "count": 5
+        "count": 3
       },
       {
         "kind": "deploy",
@@ -1215,20 +1220,6 @@
       }
     ],
     "items": [
-      {
-        "ts": "2026-11-18 21:10",
-        "kind": "video",
-        "what": "w47-efficiency-dividend 旁白重錄",
-        "cause": "ASR 校準複驗抓到 Evan 把「下班」唸成近似「下單」（b→d），改寫「回家」",
-        "minutes": 20
-      },
-      {
-        "ts": "2026-11-18 21:10",
-        "kind": "video",
-        "what": "w47-efficiency-dividend B-roll 重壓暗",
-        "cause": "vision 抽幀抓到 3 支 clip 用 -0.55 太暗（場景只剩輪廓）＋1 支金黃底金字對比不足",
-        "minutes": 15
-      },
       {
         "ts": "2026-11-20 15:24",
         "kind": "video",
