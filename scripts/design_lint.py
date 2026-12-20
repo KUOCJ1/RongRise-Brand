@@ -26,7 +26,9 @@ ARB_FS = re.compile(r"text-\[(\d+)px\]")
 INLINE = re.compile(r"style=\{\{")
 
 def walk(exts):
-    for dirpath, _, files in os.walk(SRC):
+    for dirpath, dirs, files in os.walk(SRC):
+        dirs.sort()
+        files.sort()
         for f in files:
             if any(f.endswith(e) for e in exts):
                 p = os.path.join(dirpath, f)
@@ -110,11 +112,21 @@ def scan():
     return violations, summary
 
 def signature(violations):
-    """穩定指紋：只比對「哪些檔案出現哪一種違規」，不比次數（改一個檔案加一行不該算新違規）。"""
+    """穩定指紋：只比對「哪些檔案出現哪一種違規」，不比次數（改一個檔案加一行不該算新違規）。
+    R4 的鍵只記「哪一對顏色」，色序與次數都不進鍵：os.walk 順序會讓同一個顏色對
+    排出不同字串，次數浮動也會被誤判成新違規。"""
     sig = {}
     for rule, items in violations.items():
-        files = Counter(i.split(":")[0] for i in items)
-        sig[rule] = {f: 1 for f in files} if rule.startswith("R4") else dict(files)
+        if rule.startswith("R4"):
+            pairs = set()
+            for item in items:
+                hs = sorted(HEX.findall(item))
+                if len(hs) >= 2:
+                    pairs.add("≈".join(hs[:2]))
+            sig[rule] = {p: 1 for p in sorted(pairs)}
+        else:
+            files = Counter(i.split(":")[0] for i in items)
+            sig[rule] = dict(files)
     return sig
 
 def main():
