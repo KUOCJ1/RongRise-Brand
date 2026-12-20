@@ -56,9 +56,9 @@ const tools: Tool[] = [
     tagClass: "bg-tertiary/10 text-tertiary",
   },
   {
-    href: "/ai-assessment",
+    href: "https://assess.rong-rise.com/ai-check?utm_source=website&utm_medium=website&utm_campaign=ai_check_2026h1&ref=tools-card",
     icon: "📊",
-    name: "AI 成熟度評測",
+    name: "免費 AI 成熟度量表",
     desc: "以 HR 的 AI 轉型五層責任架構為基礎，評估你與團隊目前的 AI 成熟度落點。",
     tag: "自評",
     tagClass: "bg-teal/10 text-teal",

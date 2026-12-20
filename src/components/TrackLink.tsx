@@ -16,7 +16,7 @@ interface TrackLinkProps {
 }
 
 export default function TrackLink({ href, className, trackLabel, trackLocation, target, rel, children }: TrackLinkProps) {
-  const shouldAppend = href.startsWith("http") || href.includes("n8n.rong-rise.com");
+  const shouldAppend = href.startsWith("http");
   const [finalHref, setFinalHref] = useState(href);
 
   useEffect(() => {

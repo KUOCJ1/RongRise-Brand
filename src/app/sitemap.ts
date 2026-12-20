@@ -154,12 +154,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
-      url: `${baseUrl}/ai-assessment`,
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 0.6,
-    },
-    {
       url: `${baseUrl}/events/draco-ai-training-2026-11`,
       lastModified: new Date("2026-11-22"),
       changeFrequency: "monthly",

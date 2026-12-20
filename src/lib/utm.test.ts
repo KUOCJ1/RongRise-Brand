@@ -111,7 +111,7 @@ describe("withUtmPayload", () => {
 
 describe("appendUtmToUrl", () => {
   it("appends stored utm and keeps existing query params", () => {
-    const url = appendUtmToUrl("https://n8n.rong-rise.com/form/ai-maturity?foo=1", {
+    const url = appendUtmToUrl("https://assess.rong-rise.com/ai-check?foo=1", {
       utm_source: "threads",
       utm_medium: "social",
     });
@@ -122,7 +122,7 @@ describe("appendUtmToUrl", () => {
   });
 
   it("does not overwrite utm already on the url", () => {
-    const url = appendUtmToUrl("https://n8n.rong-rise.com/form/ai-maturity?utm_source=hero", {
+    const url = appendUtmToUrl("https://assess.rong-rise.com/ai-check?utm_source=hero", {
       utm_source: "threads",
       utm_medium: "social",
     });
