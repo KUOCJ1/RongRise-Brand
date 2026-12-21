@@ -1,32 +1,27 @@
 {
- "generatedAt": "2026-12-20T05:20:51Z",
+ "generatedAt": "2026-12-21T05:20:52Z",
  "engine": {
   "name": "小哈內容引擎",
   "startDate": "2026-05-31",
-  "daysRunning": 204
+  "daysRunning": 205
  },
  "stats": {
-  "scanDays": 183,
+  "scanDays": 184,
   "weekArticles": 83,
   "articles": 119,
   "newsItems": 82,
   "newsletterIssues": 42,
   "subscribers": 23,
   "confirmedSubscribers": 15,
-  "videos": 45,
-  "views": 2715,
+  "videos": 46,
+  "views": 2722,
   "channelSubscribers": 23,
   "insights": 25,
-  "socialPosts": 114,
+  "socialPosts": 115,
   "igCards": 67,
-  "competitorReports": 182
+  "competitorReports": 183
  },
  "activity": [
-  {
-   "date": "2026-12-14",
-   "count": 12,
-   "topics": []
-  },
   {
    "date": "2026-12-15",
    "count": 12,
@@ -56,6 +51,11 @@
    "date": "2026-12-20",
    "count": 12,
    "topics": []
+  },
+  {
+   "date": "2026-12-21",
+   "count": 12,
+   "topics": []
   }
  ],
  "latest": {
@@ -66,9 +66,9 @@
   },
   "newsletter": "🦞 榕賀觀點 第 42 期 — 2026-12-14",
   "video": {
-   "title": "叫 AI 再檢查一次，為什麼等於沒檢查",
-   "date": "2026-12-16",
-   "url": "https://www.youtube.com/watch?v=tVI0U13Mlfo"
+   "title": "MIT 調查 268 位青年數學家：八成重新考慮要不要留下來",
+   "date": "2026-12-21",
+   "url": "https://www.youtube.com/watch?v=75YKsiHjjkg"
   },
   "insight": "2026-W51.md"
  },
@@ -76,7 +76,7 @@
   {
    "keyword": "人力資源",
    "icon": "📋",
-   "count": 33,
+   "count": 28,
    "momentum": "down"
   },
   {
@@ -88,19 +88,19 @@
   {
    "keyword": "晶片與算力",
    "icon": "🔩",
-   "count": 21,
+   "count": 22,
    "momentum": "down"
-  },
-  {
-   "keyword": "安全與風險",
-   "icon": "🛡️",
-   "count": 17,
-   "momentum": "flat"
   },
   {
    "keyword": "成本與投資",
    "icon": "💰",
    "count": 17,
+   "momentum": "down"
+  },
+  {
+   "keyword": "AI Agent",
+   "icon": "🤖",
+   "count": 16,
    "momentum": "down"
   }
  ]
