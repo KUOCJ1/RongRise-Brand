@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-20T00:30:47Z",
+  "generatedAt": "2026-12-21T00:30:47Z",
   "periods": {
-    "content": "累計至 2026-12-20；近 30 天＝2026-11-20 起",
+    "content": "累計至 2026-12-21；近 30 天＝2026-11-21 起",
     "health": "無",
     "schedule": "事故統計近 30 天；執行紀錄為資料庫保留區間",
-    "management": "2026-10-03 ~ 2026-12-18（77 天）"
+    "management": "2026-10-03 ~ 2026-12-19（78 天）"
   },
   "headline": [
     {
@@ -31,9 +31,9 @@
     {
       "key": "attention",
       "label": "每天在場",
-      "value": 39.2,
+      "value": 38.6,
       "unit": "分鐘（中位數）",
-      "note": "實驗期 37.1 分；24/77 天達標"
+      "note": "實驗期 37.1 分；25/78 天達標"
     }
   ],
   "content": {
@@ -42,10 +42,10 @@
     "newsletters": 42,
     "videos": 45,
     "videos30d": 3,
-    "igCards": 64,
+    "igCards": 67,
     "socialPosts": 114,
-    "scanDays": 182,
-    "competitorReports": 181,
+    "scanDays": 183,
+    "competitorReports": 182,
     "insights": 25,
     "monthly": [
       {
@@ -407,28 +407,28 @@
         "url": "https://rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.07
+        "seconds": 0.04
       },
       {
         "name": "第二大腦",
         "url": "https://brain.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.13
+        "seconds": 0.11
       },
       {
         "name": "AI 落地頁",
         "url": "https://ai.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.04
+        "seconds": 0.07
       },
       {
         "name": "職能評測",
         "url": "https://assess.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.03
+        "seconds": 0.04
       },
       {
         "name": "n8n 自動化",
@@ -442,10 +442,10 @@
         "url": "https://admin.rong-rise.com/",
         "code": "401",
         "ok": true,
-        "seconds": 0.02
+        "seconds": 0.03
       }
     ],
-    "liveAt": "2026-12-20 00:30 UTC"
+    "liveAt": "2026-12-21 00:30 UTC"
   },
   "schedule": {
     "incidents30d": 10,
@@ -471,8 +471,8 @@
       }
     ],
     "executions": 1002,
-    "executionsOk": 999,
-    "executionsFrom": "2026-12-19T12:47:04",
+    "executionsOk": 1000,
+    "executionsFrom": "2026-12-20T12:49:46",
     "incidents": [
       {
         "job": "e24542af2e15",
@@ -796,17 +796,17 @@
       }
     ],
     "jobs": 98,
-    "jobsEnabled": 89
+    "jobsEnabled": 84
   },
   "management": {
-    "days": 77,
-    "medianOnline": 39.2,
+    "days": 78,
+    "medianOnline": 38.6,
     "experimentMedian": 37.1,
-    "avgOnline": 45.1,
-    "totalHours": 57.9,
-    "medianVisits": 15,
+    "avgOnline": 44.9,
+    "totalHours": 58.3,
+    "medianVisits": 15.0,
     "perVisit": 2.5,
-    "daysUnder30": 24,
+    "daysUnder30": 25,
     "daily": [
       {
         "date": "2026-10-03",
@@ -1192,6 +1192,11 @@
         "date": "2026-12-18",
         "min": 15.5,
         "visits": 10
+      },
+      {
+        "date": "2026-12-19",
+        "min": 27.7,
+        "visits": 12
       }
     ]
   },
@@ -1199,21 +1204,21 @@
     "subscribers": 23,
     "confirmed": 15,
     "pending": 6,
-    "views": 2711,
+    "views": 2715,
     "channelSubscribers": 23
   },
   "rework": {
     "period": "近 30 天（重工帳本 state/rework_log.jsonl）",
-    "count": 10,
-    "minutes": 375,
+    "count": 9,
+    "minutes": 280,
     "byKind": [
-      {
-        "kind": "video",
-        "count": 3
-      },
       {
         "kind": "deploy",
         "count": 3
+      },
+      {
+        "kind": "video",
+        "count": 2
       },
       {
         "kind": "post",
@@ -1225,13 +1230,6 @@
       }
     ],
     "items": [
-      {
-        "ts": "2026-11-20 15:24",
-        "kind": "video",
-        "what": "IG/FB AI 工具使用率 23.5s → 重製 48.6s 旁白版",
-        "cause": "外部製作版：字卡『工具』被拆行、六步 7 秒跑完無解釋、無旁白、CTA 只靠留言（API 403 接不到）",
-        "minutes": 95
-      },
       {
         "ts": "2026-11-22 21:53",
         "kind": "video",
