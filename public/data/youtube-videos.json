@@ -1,6 +1,24 @@
 {
   "videos": [
     {
+      "id": "75YKsiHjjkg",
+      "title": "MIT 調查 268 位青年數學家：八成重新考慮要不要留下來",
+      "date": "2026-12-21",
+      "description": "麻省理工數學系三位博士生問了 268 位年輕數學家：大約八成，因為 AI，開始重新考慮自己的職涯規劃。這支影片講的不是「數學界會怎樣」，而是這份調查真正量到的東西——「專業養成的確定性」。",
+      "thumbnail": "https://img.youtube.com/vi/75YKsiHjjkg/maxresdefault.jpg",
+      "thumbnailFallback": "https://img.youtube.com/vi/75YKsiHjjkg/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=75YKsiHjjkg"
+    },
+    {
+      "id": "tVI0U13Mlfo",
+      "title": "叫 AI 再檢查一次，為什麼等於沒檢查",
+      "date": "2026-12-16",
+      "description": "我盯著螢幕，把同一段話再丟給 AI 檢查一次——它的輸入裡，早就裝著自己剛剛的答案。",
+      "thumbnail": "https://img.youtube.com/vi/tVI0U13Mlfo/maxresdefault.jpg",
+      "thumbnailFallback": "https://img.youtube.com/vi/tVI0U13Mlfo/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=tVI0U13Mlfo"
+    },
+    {
       "id": "Q836f2Cd0Ls",
       "title": "加州立法：AI 客服十五分鐘內要轉真人，否則罰款",
       "date": "2026-12-09",
@@ -8,25 +26,7 @@
       "thumbnail": "https://img.youtube.com/vi/Q836f2Cd0Ls/maxresdefault.jpg",
       "thumbnailFallback": "https://img.youtube.com/vi/Q836f2Cd0Ls/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=Q836f2Cd0Ls"
-    },
-    {
-      "id": "bir-n3c7EyM",
-      "title": "AI 幫新人把工作做完，三年後資深人才從哪來？｜人才培育債 #Shorts",
-      "date": "2026-12-07",
-      "description": "公司把新人最常做的工作交給 AI，三年後，資深人才從哪來？11 月 23 日 Fortune 刊出 LinkedIn 執行長 Dan Shapero 的訪問，他說現在的市場是「凍結的就業市場」，對職涯前期的人特別不友善。",
-      "thumbnail": "https://img.youtube.com/vi/bir-n3c7EyM/maxresdefault.jpg",
-      "thumbnailFallback": "https://img.youtube.com/vi/bir-n3c7EyM/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=bir-n3c7EyM"
-    },
-    {
-      "id": "vBCvcyChGCw",
-      "title": "AI 轉型不是導入，是重寫一條產線",
-      "date": "2026-12-01",
-      "description": "AI 轉型最常卡住的地方，不是不會用工具，是不知道從哪裡開始。這支影片把三年陪跑的觀察收成三個卡點，加上一個做法：不要動全公司，先動一條產線。三個卡點 ・題目選錯：大家在挑工具，不是在挑流程。 ・假一致：會議上點頭，回去不動，因為點頭不用成本、改流程要。",
-      "thumbnail": "https://img.youtube.com/vi/vBCvcyChGCw/maxresdefault.jpg",
-      "thumbnailFallback": "https://img.youtube.com/vi/vBCvcyChGCw/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=vBCvcyChGCw"
     }
   ],
-  "fetchedAt": "2026-12-12T04:15:49Z"
+  "fetchedAt": "2026-12-21T04:48:10Z"
 }
