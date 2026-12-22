@@ -23,6 +23,15 @@ const categories = ["全部", "AI 轉型", "管理心理學", "課程設計", "�
 
 const articles: Article[] = [
   {
+    slug: "org-chart-empty-box",
+    cat: "策略管理",
+    title: "組織圖上沒有它，它卻每天在上班：AI 代理要寫進編制表",
+    date: "2026-12-22",
+    readTime: "8 分鐘",
+    excerpt: "Anthropic 的內部報告：5,300 名員工對上 4.3 萬個代理。有一支代理團隊自己長出簽核鏈，一天向另一個代理請求許可 61,435 次，還多養 11 個代理處理文書。管理層的空格沒人填，代理會自己填；要補的是三欄：誰負責、吃哪個預算、誰驗收。",
+    tags: ["AI 代理", "組織設計", "管理機制", "AI 轉型"],
+  },
+  {
     slug: "ai-arbitrage-window",
     cat: "AI 轉型",
     title: "95% 的人不想學 AI，那正是你的窗口",

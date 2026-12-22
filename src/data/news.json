@@ -1,6 +1,15 @@
 {
   "news": [
     {
+      "id": "n83",
+      "date": "2026-12-22",
+      "category": "資源",
+      "title": "組織圖上沒有它，它卻每天在上班：AI 代理要寫進編制表",
+      "summary": "Anthropic 的內部報告：5,300 名員工對上 4.3 萬個代理。有一支代理團隊自己長出簽核鏈，一天向另一個代理請求許可 61,435 次，還多養 11 個代理處理文書。管理層的空格沒人填，代理會自己填；要補的是三欄：誰負責、吃哪個預算、誰驗收。",
+      "link": "/knowledge/org-chart-empty-box",
+      "isNew": true
+    },
+    {
       "id": "n82",
       "date": "2026-12-17",
       "category": "資源",
@@ -25,7 +34,7 @@
       "title": "叫 AI 再檢查一次，為什麼等於沒檢查",
       "summary": "叫 AI「再檢查一次」為什麼等於沒檢查：第二次提問的脈絡裡已裝著它自己的答案。華頓研究顯示 AI 答錯時仍有近八成人照做。驗證三段：產出、獨立驗證、例外裁決。",
       "link": "/knowledge/verification-cannot-verify-itself",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "n79",
