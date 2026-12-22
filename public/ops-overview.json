@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-21T00:30:47Z",
+  "generatedAt": "2026-12-22T00:30:47Z",
   "periods": {
-    "content": "累計至 2026-12-21；近 30 天＝2026-11-21 起",
+    "content": "累計至 2026-12-22；近 30 天＝2026-11-22 起",
     "health": "無",
     "schedule": "事故統計近 30 天；執行紀錄為資料庫保留區間",
-    "management": "2026-10-03 ~ 2026-12-19（78 天）"
+    "management": "2026-10-03 ~ 2026-12-20（79 天）"
   },
   "headline": [
     {
@@ -24,28 +24,28 @@
     {
       "key": "incidents",
       "label": "未結事故",
-      "value": 1,
+      "value": 0,
       "unit": "件",
       "note": "近 30 天 10 筆告警，涉及 10 支排程"
     },
     {
       "key": "attention",
       "label": "每天在場",
-      "value": 38.6,
+      "value": 38.0,
       "unit": "分鐘（中位數）",
-      "note": "實驗期 37.1 分；25/78 天達標"
+      "note": "實驗期 37.1 分；26/79 天達標"
     }
   ],
   "content": {
     "articles": 119,
     "articles30d": 10,
     "newsletters": 42,
-    "videos": 45,
+    "videos": 46,
     "videos30d": 3,
     "igCards": 67,
-    "socialPosts": 114,
-    "scanDays": 183,
-    "competitorReports": 182,
+    "socialPosts": 115,
+    "scanDays": 184,
+    "competitorReports": 183,
     "insights": 25,
     "monthly": [
       {
@@ -365,6 +365,11 @@
     ],
     "videoList": [
       {
+        "title": "MIT 調查 268 位青年數學家：八成重新考慮要不要留下來",
+        "date": "2026-12-21",
+        "url": "https://www.youtube.com/watch?v=75YKsiHjjkg"
+      },
+      {
         "title": "叫 AI 再檢查一次，為什麼等於沒檢查",
         "date": "2026-12-16",
         "url": "https://www.youtube.com/watch?v=tVI0U13Mlfo"
@@ -373,11 +378,6 @@
         "title": "加州立法：AI 客服十五分鐘內要轉真人，否則罰款",
         "date": "2026-12-09",
         "url": "https://www.youtube.com/watch?v=Q836f2Cd0Ls"
-      },
-      {
-        "title": "AI 幫新人把工作做完，三年後資深人才從哪來？｜人才培育債 #Shorts",
-        "date": "2026-12-07",
-        "url": "https://www.youtube.com/watch?v=bir-n3c7EyM"
       }
     ],
     "latest": {
@@ -388,9 +388,9 @@
       },
       "newsletter": "🦞 榕賀觀點 第 42 期 — 2026-12-14",
       "video": {
-        "title": "叫 AI 再檢查一次，為什麼等於沒檢查",
-        "date": "2026-12-16",
-        "url": "https://www.youtube.com/watch?v=tVI0U13Mlfo"
+        "title": "MIT 調查 268 位青年數學家：八成重新考慮要不要留下來",
+        "date": "2026-12-21",
+        "url": "https://www.youtube.com/watch?v=75YKsiHjjkg"
       },
       "insight": "2026-W51.md"
     }
@@ -407,51 +407,51 @@
         "url": "https://rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.04
+        "seconds": 0.06
       },
       {
         "name": "第二大腦",
         "url": "https://brain.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.11
+        "seconds": 0.14
       },
       {
         "name": "AI 落地頁",
         "url": "https://ai.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.07
+        "seconds": 0.03
       },
       {
         "name": "職能評測",
         "url": "https://assess.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.04
+        "seconds": 0.03
       },
       {
         "name": "n8n 自動化",
         "url": "https://n8n.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.04
+        "seconds": 0.03
       },
       {
         "name": "管理後台",
         "url": "https://admin.rong-rise.com/",
         "code": "401",
         "ok": true,
-        "seconds": 0.03
+        "seconds": 0.04
       }
     ],
-    "liveAt": "2026-12-21 00:30 UTC"
+    "liveAt": "2026-12-22 00:30 UTC"
   },
   "schedule": {
     "incidents30d": 10,
     "incidentJobs": 10,
     "incidentDays": 6,
-    "open": 1,
+    "open": 0,
     "types": [
       {
         "type": "script",
@@ -470,9 +470,9 @@
         "count": 1
       }
     ],
-    "executions": 1002,
+    "executions": 1001,
     "executionsOk": 1000,
-    "executionsFrom": "2026-12-20T12:49:46",
+    "executionsFrom": "2026-12-21T12:48:46",
     "incidents": [
       {
         "job": "e24542af2e15",
@@ -485,9 +485,9 @@
       {
         "job": "61a857e890a7",
         "type": "unknown",
-        "state": "alerted",
+        "state": "resolved",
         "first": "2026-12-16 12:21",
-        "closed": "",
+        "closed": "2026-12-21 01:09",
         "error": "RuntimeError: HTTP 402: This request would exceed your available credits given your current in-flight requests"
       },
       {
@@ -799,14 +799,14 @@
     "jobsEnabled": 84
   },
   "management": {
-    "days": 78,
-    "medianOnline": 38.6,
+    "days": 79,
+    "medianOnline": 38.0,
     "experimentMedian": 37.1,
-    "avgOnline": 44.9,
-    "totalHours": 58.3,
-    "medianVisits": 15.0,
+    "avgOnline": 44.7,
+    "totalHours": 58.8,
+    "medianVisits": 15,
     "perVisit": 2.5,
-    "daysUnder30": 25,
+    "daysUnder30": 26,
     "daily": [
       {
         "date": "2026-10-03",
@@ -1197,6 +1197,11 @@
         "date": "2026-12-19",
         "min": 27.7,
         "visits": 12
+      },
+      {
+        "date": "2026-12-20",
+        "min": 28.9,
+        "visits": 12
       }
     ]
   },
@@ -1204,21 +1209,21 @@
     "subscribers": 23,
     "confirmed": 15,
     "pending": 6,
-    "views": 2715,
+    "views": 2722,
     "channelSubscribers": 23
   },
   "rework": {
     "period": "近 30 天（重工帳本 state/rework_log.jsonl）",
-    "count": 9,
-    "minutes": 280,
+    "count": 11,
+    "minutes": 315,
     "byKind": [
+      {
+        "kind": "video",
+        "count": 4
+      },
       {
         "kind": "deploy",
         "count": 3
-      },
-      {
-        "kind": "video",
-        "count": 2
       },
       {
         "kind": "post",
@@ -1292,6 +1297,20 @@
         "what": "who-signs-the-exception 摘要＋二次部署",
         "cause": "excerpt 105 字超出 100 字上限，改後需重 build、amend commit、重新 push 與 VPS 部署",
         "minutes": 8
+      },
+      {
+        "ts": "2026-12-21 09:08",
+        "kind": "video",
+        "what": "w51-formation-certainty: 旁白第4段重錄＋全片重合成（納維－斯托克斯破折號被唸成多一音節）",
+        "cause": "TTS 把全形破折號唸成『一』，ASR 回讀發現",
+        "minutes": 25
+      },
+      {
+        "ts": "2026-12-21 09:08",
+        "kind": "video",
+        "what": "w51-formation-certainty: stat/year 字卡副標壓到大數字（shared video_cards.py bug）",
+        "cause": "副標 y 用 textbbox 高度（b[3]-b[1]）而非字底 b[3]，大字級頂部偏移大",
+        "minutes": 10
       }
     ]
   }
