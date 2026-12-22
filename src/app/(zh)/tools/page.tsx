@@ -215,6 +215,14 @@ const tools: Tool[] = [
     tag: "檢查",
     tagClass: "bg-primary/10 text-primary",
   },
+  {
+    href: "/ai-agent-jd",
+    icon: "🧾",
+    name: "AI 員工職務說明書產生器",
+    desc: "開 AI 員工像在開缺，先有職務說明書。填任務邊界、接觸資料、對外影響與授權，產出一份可貼進 SOP 的 JD：失敗定義、覆核人、檢查點、退場條件，並對齊績效檢核卡的六個入職欄位。",
+    tag: "產生",
+    tagClass: "bg-tertiary/10 text-tertiary",
+  },
 ];
 
 export default function ToolsPage() {

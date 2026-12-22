@@ -11,7 +11,7 @@
     "check:design": "/usr/bin/python3 scripts/design_lint.py",
     "report:design": "/usr/bin/python3 scripts/design_lint.py --report",
     "check:tokens": "/usr/bin/python3 scripts/extract_tokens.py --check",
-    "test": "node --experimental-strip-types --test src/lib/utm.test.ts src/lib/ai-agent-performance-card.test.ts src/lib/meeting-notes-check.test.ts"
+    "test": "node --experimental-strip-types --test src/lib/utm.test.ts src/lib/ai-agent-performance-card.test.ts src/lib/meeting-notes-check.test.ts src/lib/ai-agent-jd.test.ts"
   },
   "dependencies": {
     "@google-analytics/admin": "^9.1.0",
