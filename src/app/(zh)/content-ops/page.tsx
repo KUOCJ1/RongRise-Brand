@@ -142,8 +142,11 @@ export default function ContentOpsPage() {
   // 最後更新時間換算台北時間，精確到分鐘（心跳用）
   const fmtTime = (iso: string) => {
     try {
-      return new Date(iso).toLocaleString("zh-TW", {
+      const d = new Date(iso);
+      if (Number.isNaN(d.getTime())) return "";
+      return d.toLocaleString("zh-TW", {
         timeZone: "Asia/Taipei",
+        year: "numeric",
         month: "2-digit",
         day: "2-digit",
         hour: "2-digit",
@@ -154,6 +157,7 @@ export default function ContentOpsPage() {
       return "";
     }
   };
+  const updatedAt = fmtTime(data.generatedAt);
   const hb = data.heartbeat;
   const scannedToday = hb ? hb.todayScanned : (data.activity[data.activity.length - 1]?.count ?? 0) > 0;
   const maxCount = Math.max(1, ...data.activity.map((a) => a.count));
@@ -198,7 +202,7 @@ export default function ContentOpsPage() {
                 連續 <strong className="text-gold">{hb.streakDays}</strong> 天全勤
               </span>
             )}
-            <span className="text-mist">最後更新 台北 {fmtTime(data.generatedAt)}</span>
+            {updatedAt && <span className="text-mist">最後更新 台北 {updatedAt}</span>}
           </div>
           <h1 className="text-3xl md:text-5xl font-black leading-tight mb-5">
             一台<span className="text-gold">每天自己運作</span>的內容引擎
@@ -337,7 +341,7 @@ export default function ContentOpsPage() {
               </a>
             </div>
             <p className="text-sm text-sky mb-5">
-              引擎長出來的不只文章：每週一個小工具，直接掛在官網給人用。
+              引擎長出來的不只文章：一個接一個的小工具，直接掛在官網給人用。
             </p>
             <div className="bg-white/5 border border-white/10 rounded-xl divide-y divide-white/10">
               {(data.recentTools ?? []).map((t) => (
@@ -382,7 +386,7 @@ export default function ContentOpsPage() {
             <strong className="text-white">資料方法：</strong>
             本頁數據由榕耀管顧「小哈內容引擎」自動彙整，每日更新。數字直接來自內容引擎的產出記錄（知識掃描、文章、電子報、競對監測）、
             YouTube 頻道公開統計與電子報訂閱資料庫。訂閱數與影片數據為真實統計，非估算值。最後更新：
-            {fmtTime(data.generatedAt)}（台北）。
+            {updatedAt}（台北）。
           </p>
         </div>
 
