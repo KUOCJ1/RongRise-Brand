@@ -223,6 +223,14 @@ const tools: Tool[] = [
     tag: "產生",
     tagClass: "bg-tertiary/10 text-tertiary",
   },
+  {
+    href: "/ai-labor-rights-check",
+    icon: "⚖️",
+    name: "AI 勞權指引自檢表",
+    desc: "對照勞動部 2026-12-15《雇主運用人工智慧之勞動權益保障指引》五問自檢：哪些人事決策用到 AI、誰是最終決定者、有沒有告知、誰重審、紀錄存哪裡。不給分數，回你到位／半套／缺與一句可貼進 SOP 的話。",
+    tag: "自檢",
+    tagClass: "bg-primary/10 text-primary",
+  },
 ];
 
 export default function ToolsPage() {
