@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T05:20:52Z",
+ "generatedAt": "2026-12-22T10:17:49Z",
  "engine": {
   "name": "小哈內容引擎",
   "startDate": "2026-05-31",
@@ -103,5 +103,33 @@
    "count": 15,
    "momentum": "down"
   }
- ]
+ ],
+ "heartbeat": {
+  "todayScanned": true,
+  "streakDays": 60,
+  "lastScanDate": "2026-12-22"
+ },
+ "recentTools": [
+  {
+   "name": "AI 員工績效檢核卡產生器",
+   "date": "2026-12-15"
+  },
+  {
+   "name": "人機協作會議紀錄品質檢查器",
+   "date": "2026-12-15"
+  },
+  {
+   "name": "課程學習路徑推薦器",
+   "date": "2026-12-08"
+  },
+  {
+   "name": "AI 人事決策覆核人盤點",
+   "date": "2026-12-08"
+  },
+  {
+   "name": "AI 轉型離線實驗計算器",
+   "date": "2026-11-17"
+  }
+ ],
+ "toolsTotal": 26
 }

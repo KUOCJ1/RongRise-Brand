@@ -40,6 +40,9 @@ type OpsData = {
     insight: string | null;
   };
   trends: { keyword: string; icon: string; count: number; momentum: string }[];
+  heartbeat?: { todayScanned: boolean; streakDays: number; lastScanDate: string | null };
+  recentTools?: { name: string; date: string }[];
+  toolsTotal?: number;
 };
 
 const MOMENTUM_META: Record<string, { label: string; cls: string; arrow: string }> = {
@@ -136,10 +139,23 @@ export default function ContentOpsPage() {
 
   const s = data.stats;
   const fmt = (n: number) => n.toLocaleString("zh-TW");
-  const fmtDate = (iso: string) => {
-    const d = new Date(iso);
-    return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+  // 最後更新時間換算台北時間，精確到分鐘（心跳用）
+  const fmtTime = (iso: string) => {
+    try {
+      return new Date(iso).toLocaleString("zh-TW", {
+        timeZone: "Asia/Taipei",
+        month: "2-digit",
+        day: "2-digit",
+        hour: "2-digit",
+        minute: "2-digit",
+        hour12: false,
+      });
+    } catch {
+      return "";
+    }
   };
+  const hb = data.heartbeat;
+  const scannedToday = hb ? hb.todayScanned : (data.activity[data.activity.length - 1]?.count ?? 0) > 0;
   const maxCount = Math.max(1, ...data.activity.map((a) => a.count));
 
   const coreCards = [
@@ -163,8 +179,26 @@ export default function ContentOpsPage() {
       <div className="max-w-5xl mx-auto px-4 py-12 md:py-16">
         {/* ===== Hero ===== */}
         <div className="text-center mb-12">
-          <div className="inline-flex items-center gap-2 bg-secondary/20 border border-accent/30 rounded-full px-4 py-1.5 mb-6">
+          <div className="inline-flex items-center gap-2 bg-secondary/20 border border-accent/30 rounded-full px-4 py-1.5 mb-5">
             <span className="text-sm text-accent font-semibold">🦞 每日自動更新 · 內容引擎戰情室</span>
+          </div>
+
+          {/* 引擎心跳：今天有沒有掃描、連續全勤幾天、資料到幾分 */}
+          <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-sm mb-5">
+            <span className="inline-flex items-center gap-2 font-semibold">
+              <span
+                className={`inline-block w-2 h-2 rounded-full ${scannedToday ? "bg-accent animate-pulse" : "bg-amber"}`}
+              />
+              <span className={scannedToday ? "text-accent" : "text-amber"}>
+                {scannedToday ? "今日掃描已完成" : "今日尚未掃描"}
+              </span>
+            </span>
+            {hb && hb.streakDays > 0 && (
+              <span className="text-sky">
+                連續 <strong className="text-gold">{hb.streakDays}</strong> 天全勤
+              </span>
+            )}
+            <span className="text-mist">最後更新 台北 {fmtTime(data.generatedAt)}</span>
           </div>
           <h1 className="text-3xl md:text-5xl font-black leading-tight mb-5">
             一台<span className="text-gold">每天自己運作</span>的內容引擎
@@ -293,6 +327,36 @@ export default function ContentOpsPage() {
           </div>
         </section>
 
+        {/* ===== 工具上線紀錄 ===== */}
+        {(data.recentTools?.length ?? 0) > 0 && (
+          <section className="mb-12">
+            <div className="flex items-center justify-between mb-6">
+              <h2 className="text-2xl md:text-3xl font-bold">🧰 工具上線紀錄</h2>
+              <a href="/tools" className="text-sm text-accent hover:text-white transition-colors">
+                工具總覽 →
+              </a>
+            </div>
+            <p className="text-sm text-sky mb-5">
+              引擎長出來的不只文章：每週一個小工具，直接掛在官網給人用。
+            </p>
+            <div className="bg-white/5 border border-white/10 rounded-xl divide-y divide-white/10">
+              {(data.recentTools ?? []).map((t) => (
+                <a
+                  key={t.name}
+                  href="/tools"
+                  className="flex items-center gap-3 md:gap-4 px-4 md:px-5 py-4 hover:bg-white/5 transition-colors"
+                >
+                  <span className="text-xs text-mist shrink-0 tabular-nums">
+                    {t.date.slice(5).replace("-", "/")}
+                  </span>
+                  <span className="font-bold flex-1 leading-snug">{t.name}</span>
+                  <span className="text-mist shrink-0">→</span>
+                </a>
+              ))}
+            </div>
+          </section>
+        )}
+
         {/* ===== 營運方法 ===== */}
         <section className="mb-12">
           <h2 className="text-2xl md:text-3xl font-bold mb-6">🔧 它怎麼運作</h2>
@@ -318,7 +382,7 @@ export default function ContentOpsPage() {
             <strong className="text-white">資料方法：</strong>
             本頁數據由榕耀管顧「小哈內容引擎」自動彙整，每日更新。數字直接來自內容引擎的產出記錄（知識掃描、文章、電子報、競對監測）、
             YouTube 頻道公開統計與電子報訂閱資料庫。訂閱數與影片數據為真實統計，非估算值。最後更新：
-            {fmtDate(data.generatedAt)}。
+            {fmtTime(data.generatedAt)}（台北）。
           </p>
         </div>
 
