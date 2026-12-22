@@ -1,32 +1,27 @@
 {
- "generatedAt": "2026-12-21T05:20:52Z",
+ "generatedAt": "2026-12-22T05:20:52Z",
  "engine": {
   "name": "小哈內容引擎",
   "startDate": "2026-05-31",
-  "daysRunning": 205
+  "daysRunning": 206
  },
  "stats": {
-  "scanDays": 184,
+  "scanDays": 185,
   "weekArticles": 83,
   "articles": 119,
   "newsItems": 82,
-  "newsletterIssues": 42,
+  "newsletterIssues": 44,
   "subscribers": 23,
   "confirmedSubscribers": 15,
   "videos": 46,
-  "views": 2722,
+  "views": 2731,
   "channelSubscribers": 23,
-  "insights": 25,
+  "insights": 26,
   "socialPosts": 115,
   "igCards": 67,
-  "competitorReports": 183
+  "competitorReports": 184
  },
  "activity": [
-  {
-   "date": "2026-12-15",
-   "count": 12,
-   "topics": []
-  },
   {
    "date": "2026-12-16",
    "count": 12,
@@ -56,6 +51,11 @@
    "date": "2026-12-21",
    "count": 12,
    "topics": []
+  },
+  {
+   "date": "2026-12-22",
+   "count": 12,
+   "topics": []
   }
  ],
  "latest": {
@@ -64,43 +64,43 @@
    "date": "2026-12-17",
    "url": "/knowledge/ai-arbitrage-window"
   },
-  "newsletter": "🦞 榕賀觀點 第 42 期 — 2026-12-14",
+  "newsletter": "🦞 榕賀觀點 第 44 期 — 2026-12-22",
   "video": {
    "title": "MIT 調查 268 位青年數學家：八成重新考慮要不要留下來",
    "date": "2026-12-21",
    "url": "https://www.youtube.com/watch?v=75YKsiHjjkg"
   },
-  "insight": "2026-W51.md"
+  "insight": "2026-W52.md"
  },
  "trends": [
   {
-   "keyword": "人力資源",
-   "icon": "📋",
-   "count": 28,
-   "momentum": "down"
+   "keyword": "晶片與算力",
+   "icon": "🔩",
+   "count": 26,
+   "momentum": "flat"
   },
   {
    "keyword": "組織與管理",
    "icon": "🏢",
-   "count": 23,
+   "count": 25,
    "momentum": "down"
   },
   {
-   "keyword": "晶片與算力",
-   "icon": "🔩",
-   "count": 22,
+   "keyword": "人力資源",
+   "icon": "📋",
+   "count": 24,
    "momentum": "down"
   },
   {
    "keyword": "成本與投資",
    "icon": "💰",
-   "count": 17,
+   "count": 22,
    "momentum": "down"
   },
   {
-   "keyword": "AI Agent",
-   "icon": "🤖",
-   "count": 16,
+   "keyword": "安全與風險",
+   "icon": "🛡️",
+   "count": 15,
    "momentum": "down"
   }
  ]

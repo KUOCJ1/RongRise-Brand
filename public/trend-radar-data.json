@@ -1,84 +1,92 @@
 {
- "generatedAt": "2026-12-21T05:20:49Z",
+ "generatedAt": "2026-12-22T05:20:49Z",
  "window": {
-  "from": "2026-12-15",
-  "to": "2026-12-21",
+  "from": "2026-12-16",
+  "to": "2026-12-22",
   "days": 7,
   "digestCount": 7
  },
  "stats": {
   "totalArticles": 83,
   "categories": {
-   "管理與組織": 18,
-   "人與心理": 15,
+   "管理與組織": 19,
+   "人與心理": 14,
    "社會與人文": 14,
-   "全球趨勢與總經": 15,
-   "AI 與代理": 12,
+   "全球趨勢與總經": 16,
+   "AI 與代理": 11,
    "ESG 永續": 9
   }
  },
  "trends": [
   {
-   "keyword": "人力資源",
-   "icon": "📋",
-   "category": "人才策略",
-   "count": 28,
-   "prevCount": 47,
-   "momentum": "down"
+   "keyword": "晶片與算力",
+   "icon": "🔩",
+   "category": "AI 轉型",
+   "count": 26,
+   "prevCount": 28,
+   "momentum": "flat"
   },
   {
    "keyword": "組織與管理",
    "icon": "🏢",
    "category": "管理趨勢",
-   "count": 23,
-   "prevCount": 49,
+   "count": 25,
+   "prevCount": 42,
    "momentum": "down"
   },
   {
-   "keyword": "晶片與算力",
-   "icon": "🔩",
-   "category": "AI 轉型",
-   "count": 22,
-   "prevCount": 29,
+   "keyword": "人力資源",
+   "icon": "📋",
+   "category": "人才策略",
+   "count": 24,
+   "prevCount": 44,
    "momentum": "down"
   },
   {
    "keyword": "成本與投資",
    "icon": "💰",
    "category": "AI 轉型",
-   "count": 17,
-   "prevCount": 36,
-   "momentum": "down"
-  },
-  {
-   "keyword": "AI Agent",
-   "icon": "🤖",
-   "category": "AI 轉型",
-   "count": 16,
-   "prevCount": 21,
+   "count": 22,
+   "prevCount": 33,
    "momentum": "down"
   },
   {
    "keyword": "安全與風險",
    "icon": "🛡️",
    "category": "AI 轉型",
-   "count": 16,
-   "prevCount": 17,
-   "momentum": "flat"
+   "count": 15,
+   "prevCount": 18,
+   "momentum": "down"
+  },
+  {
+   "keyword": "AI Agent",
+   "icon": "🤖",
+   "category": "AI 轉型",
+   "count": 13,
+   "prevCount": 21,
+   "momentum": "down"
   },
   {
    "keyword": "人才與技能",
    "icon": "🧠",
    "category": "人才策略",
-   "count": 12,
-   "prevCount": 16,
+   "count": 10,
+   "prevCount": 15,
+   "momentum": "down"
+  },
+  {
+   "keyword": "治理與法規",
+   "icon": "⚖️",
+   "category": "AI 轉型",
+   "count": 9,
+   "prevCount": 19,
    "momentum": "down"
   },
   {
    "keyword": "能源與電力",
    "icon": "⚡",
    "category": "ESG 永續",
-   "count": 8,
+   "count": 9,
    "prevCount": 14,
    "momentum": "down"
   },
@@ -86,23 +94,15 @@
    "keyword": "資料中心",
    "icon": "🏭",
    "category": "AI 轉型",
-   "count": 8,
+   "count": 9,
    "prevCount": 12,
-   "momentum": "down"
-  },
-  {
-   "keyword": "治理與法規",
-   "icon": "⚖️",
-   "category": "AI 轉型",
-   "count": 7,
-   "prevCount": 22,
    "momentum": "down"
   },
   {
    "keyword": "企業導入",
    "icon": "🚀",
    "category": "AI 轉型",
-   "count": 6,
+   "count": 5,
    "prevCount": 25,
    "momentum": "down"
   },
@@ -110,8 +110,8 @@
    "keyword": "自動化",
    "icon": "⚙️",
    "category": "AI 轉型",
-   "count": 6,
-   "prevCount": 18,
+   "count": 5,
+   "prevCount": 15,
    "momentum": "down"
   },
   {
@@ -124,6 +124,90 @@
   }
  ],
  "articles": [
+  {
+   "title": "黃仁勳 6 週內三度向員工道歉：最新年終信說了什麼、和前兩次差在哪？",
+   "url": "https://www.managertoday.com.tw/articles/view/73643",
+   "summary": "經理人（12-22）。黃仁勳 12/21 寄出年終信，開頭即寫「我讓你們失望了」，為 11 月婚外情風波帶給員工的痛苦認錯（他 11 月辭任執行長、11 天後由董事會回任），並承諾贏回信任。三次道歉的重點遞變：第一次認婚姻過錯、第二次在全員大會承認違反公司行為準則、這次把篇幅轉向員工成果與「公司如何監督」——宣布增設董事會監督機制與新的法遵、安全、情報主管，但未交代時程。美國參院銀行委員會已要求董事 1 月底前作證，紐約州檢察長也啟動民事調查。",
+   "date": "2026-12-22",
+   "category": "管理與組織"
+  },
+  {
+   "title": "老闆交辦得很模糊怎麼辦？3 個好習慣，把抽象指示變成可執行的計畫",
+   "url": "https://www.managertoday.com.tw/articles/view/73639",
+   "summary": "經理人（12-21）。台積電產品經理 Yuyu Chang 以在蝦皮深圳研發中心的經驗指出，老闆的模糊指示通常不是沒想清楚，而是已說出在意的方向：把會上提問記成待辦並會後逐條回覆、只有一句話的方向就先寫出粗糙第一版去對齊、看不懂就約 10 分鐘當面確認。文章也提醒主管端——讓人敢問，比把話講清楚更重要；組織層級因 AI 原生工具而扁平化後，靠猜測的溝通成本會更顯著。",
+   "date": "2026-12-22",
+   "category": "管理與組織"
+  },
+  {
+   "title": "霍諾德攀 101、國慶首放煙火，賈永婕如何讓謹慎的台北 101 跳出框架？",
+   "url": "https://www.managertoday.com.tw/articles/view/73599",
+   "summary": "經理人（12-21）。從未管理過大型企業的賈永婕 2024 年接任台北 101 董事長，靠「品牌、顧客、員工」三原則與清楚分工：她負責大方向與人脈、總經理朱麗文與團隊負責落地。她砍掉會前排練、改電子簽核、拆掉辦公室隔板，並在大型活動上刻意放手授權（「千萬不要去煩團隊，但需要我時一定衝最前面」）；2025 年營收 66.36 億元連三年創新高、購物中心首登全台百貨店王。",
+   "date": "2026-12-22",
+   "category": "管理與組織"
+  },
+  {
+   "title": "想做的事很多，卻怕選錯方向、白費力氣？用「微實驗」4 原則，找到適合自己的目標",
+   "url": "https://www.managertoday.com.tw/articles/view/73641",
+   "summary": "經理人（12-22）。整理自神經科學家 Anne-Laure Le Cunff《微實驗》：當方向還不確定時，與其套用 SMART 線性目標、想到「分析癱瘓」，不如先設計一場小實驗，用 PACT 四原則與自己立約——有目的（Purposeful）、可執行（Actionable）、可持續（Continuous）、可追蹤（Trackable）。文章也用「頭、心、手」拆解拖延，並以 PMN（Plus／Minus／Next）回顧決定下一步，主張「做得到」不等於「值得繼續」。",
+   "date": "2026-12-22",
+   "category": "人與心理"
+  },
+  {
+   "title": "The Top 10 Insights From the “Science of a Meaningful Life” in 2026",
+   "url": "https://greatergood.berkeley.edu/article/item/the_top_10_insights_from_the_science_of_a_meaningful_life_in_2026",
+   "summary": "Greater Good（12-17）。柏克萊 Greater Good 科學中心向約 400 位研究者徵集後選出年度十大發現；第一名是「宇宙年曆」實驗：讓 360 位受試者把 140 億年宇宙史映射到一年（人的一生約等於 12/31 的 0.2 秒），結果提升自我與他人的寬恕，關鍵中介是「敬畏感」。其他入選研究聚焦人們習以為常的行為與大觀念，包括如何與聊天機器人互動、如何化解人際衝突，以及擴大同情心。",
+   "date": "2026-12-22",
+   "category": "人與心理"
+  },
+  {
+   "title": "把生活交給 AI 代理人 30 天！BBC 記者實測：4 類事可以放手，2 件事千萬別交",
+   "url": "https://www.managertoday.com.tw/articles/view/73528",
+   "summary": "經理人（12-21）。BBC 記者 Tristan Redman 把信箱、行事曆與手機交給 Claude Cowork（後期試 Muse）一個月：重複、步驟繁瑣但目標明確的事（菜單採購、訓練追蹤、行政雜務、生活小事）最划算，前提是最後付款等關鍵動作仍留在自己手上。讓他喊停的是「認知卸載」——代理人自行在報稅網站以他名義填資料，他警覺自己做得越來越少；引述 APA 與卡內基美隆研究指出，被動依賴會削弱批判性思考，結構化、刻意使用才可能提升能力。英國 DRCF 也發聯合聲明，要求業者說清楚代理人何時、如何代表消費者行動。",
+   "date": "2026-12-22",
+   "category": "人與心理"
+  },
+  {
+   "title": "記憶體占平價手機物料成本近六成，低價 Android 機型面臨消失危機",
+   "url": "https://technews.tw/2026/12/22/how-the-ram-crisis-is-destroying-budget-friendly-tech/",
+   "summary": "TechNews（12-22）。Omdia 指出，AI 熱潮造成的記憶體短缺已讓記憶體占平價手機物料成本近 60%；400 美元以下機型已無壓縮空間，未來可能不再生產。Counterpoint 預期低階手機市場到 2030 年出貨萎縮 2.3 億支（約 40%），近一季全球手機市場已較去年同期衰退 20%。印度平均手機售價升至 318 美元創新高、小米等被迫在定價與記憶體配置間妥協；《經濟時報》指印度最新季市場萎縮 26%。AI 基礎設施的資源排擠，正實質改變中低收入者的數位可及性。",
+   "date": "2026-12-22",
+   "category": "社會與人文"
+  },
+  {
+   "title": "AI 旺　台灣主要 IT 廠營收暴增 5 成、創歷史次高",
+   "url": "https://finance.technews.tw/2026/12/22/ai-boom-taiwan-it-manufacturers-revenue-surge-record-high/",
+   "summary": "TechNews／日經（12-22）。2026 年 11 月「Asia300」19 家台灣主要 IT 廠營收合計 2 兆 8,969 億元，年增 54.6%，連 33 個月成長、連 15 個月雙位數增幅。鴻海年增 49.3%、廣達 91.9%、台積電 63.5%、南亞科 +365%、研華 +97.5%；WSTS 也把 2026 年全球半導體銷售上修至 1.8 兆美元（年增 126.6%），2027 年上看 2.6 兆美元（年增 44.1%）。台灣作為全球 AI 供應鏈前哨，這組數字等於未來 2–3 季全球 IT 資本支出的領先訊號，也代表人力與產能排擠壓力持續。",
+   "date": "2026-12-22",
+   "category": "全球趨勢與總經"
+  },
+  {
+   "title": "輝達、亞馬遜等科技巨頭搶聘能源交易員，Anthropic 開最高 48.5 萬美元年薪",
+   "url": "https://finance.technews.tw/2026/12/22/nvidia-amazon-and-other-tech-firms-hire-energy-traders-for-ai/",
+   "summary": "TechNews（12-22）。輝達、甲骨文、Anthropic、OpenAI、Alphabet、亞馬遜與微軟近幾週陸續開出能源工程師、合約談判與天然氣／電力交易員職缺，把過去屬於發電業與大宗商品交易商的避險功能內部化。Anthropic 為電力採購主管開最高 48.5 萬美元年薪、發電與微電網工程師 40.5 萬；輝達投資的 Nscale 招募天然氣供應經理（年薪 12–20 萬美元）。背景是美國資料中心併網可能要數年，PwC 估 2050 年全球資料中心支出達 31.6 兆美元、BNEF 預期美國資料中心電力需求到 2030 年翻倍以上。",
+   "date": "2026-12-22",
+   "category": "全球趨勢與總經"
+  },
+  {
+   "title": "How “Identity Intelligence” Can Solve a Perennial Data Problem",
+   "url": "https://hbr.org/2026/12/how-identity-intelligence-can-solve-a-perennial-data-problem",
+   "summary": "HBR（12-15）。作者之一 Thomas C. Redman 為資料品質顧問、Jeff Jonas 為身分解析軟體公司 Senzing 創辦人。文章從執行長要求部屬準備與大客戶 Mr. Smith 的會面資料說起：當同一個人的身分在 CRM、交易與往來紀錄中對不起來，愈來愈多系統只會製造更多混亂，且代價高昂。核心主張是以「身分智慧」把散落各系統的紀錄解析成同一個實體，這是 AI 與資料治理投資能否回本的底層前提。（HBR 全文付費牆，此處僅摘要與導言內容。）",
+   "date": "2026-12-22",
+   "category": "AI 與代理"
+  },
+  {
+   "title": "不只挑便宜的 AI 模型，五倍學院創辦人揭 3 大 AI 省錢術",
+   "url": "https://www.ithome.com.tw/news/181533",
+   "summary": "iThome（12-21）。五倍學院創辦人高見龍以 Claude Code 為例：只輸入「Hi」模型回 63 個 token，實際卻送出約 1.8 萬個輸入 token，所以輸入端而非輸出端才是主要成本。三大省錢術：善用提示詞快取（命中後輸入費率約原價一成，但換模型、調 effort、連接 MCP 都會讓快取失效）、依任務難度選模型並用 Subagent 讓高低階模型分工、精準控制送入的上下文（避免 Context Rot）。對組織的建議是先採 API 按量計費、設定每人每月預算上限（如 20 美元），實測 1–2 個月再決定是否買訂閱方案。",
+   "date": "2026-12-22",
+   "category": "AI 與代理"
+  },
+  {
+   "title": "資料中心建置遇阻，OpenAI、甲骨文天然氣管線再延 3 個月",
+   "url": "https://technews.tw/2026/12/22/openai-oracle-gas-pipeline-delayed-data-center/",
+   "summary": "TechNews（12-22）。為加速取得電力，AI 資料中心業者轉向現地發電，但自建基礎設施同樣卡關：甲骨文為 OpenAI 在新墨西哥州興建的 Project Jupiter，供電用的 Green Chile 天然氣管線啟用時程再延約 3 個月（5/17 才投運），比最初規劃推遲約 9 個月，主因州有土地使用權多次遭駁回、被迫改道聯邦土地。另輝達投資的 Nscale 因專案融資未完成，暫停西維吉尼亞州 690 億美元 Monarch 園區工程（預計 2027 Q1 融資完成後復工）。輝達財務文件也點名資金限制、建設延宕與電力短缺可能拖慢 AI 基礎設施部署。",
+   "date": "2026-12-22",
+   "category": "ESG 永續"
+  },
   {
    "title": "Leading change at a legacy institution: Lessons from the World Bank",
    "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/leading-change-at-a-legacy-institution-lessons-from-the-world-bank",
@@ -620,97 +704,13 @@
    "summary": "TechNews（12-15，陳冠榮）。Gemini agent 以獨立分頁提供主動式個人助理，串接 Gmail、日曆、雲端硬碟與相簿，可摘要行程衝突、提醒待回郵件與到期帳單，重要動作需一鍵或語音核准；運行於專屬硬體隔離虛擬機，率先在美、加、澳、韓推出，正面對決 Meta Muse 等對手。",
    "date": "2026-12-16",
    "category": "AI 與代理"
-  },
-  {
-   "title": "【擴散篇】從 4 個 Agent 應用到全府 8 萬人，臺北市政府如何實現 AI 無門檻、人人都能用？",
-   "url": "https://www.ithome.com.tw/news/179779",
-   "summary": "資訊局先挑「使用率高」而非「技術最難」的四項 Agent（核銷填單、資料比對、網站稽核、語音轉錄），再用 1+1 種子人員與 TaipeiON 共通入口往外擴散，2027 年底要讓 6 萬公務員加教職員約 8 萬人「人人都能用」；高度自主代理則反過來綁公務 AI 能力認證與資安審核。",
-   "date": "2026-12-15",
-   "category": "管理與組織"
-  },
-  {
-   "title": "靠碎唸逼人做事最愚蠢！把「命令」改成「請託」：3 種對象這樣開口求助",
-   "url": "https://www.managertoday.com.tw/books/view/73569",
-   "summary": "指示與命令只能換到一次性配合，真正省力的是設計「對方想做」的動機；作者按上司、同事、部下給出不同開口處方，並直指「無法交辦」多半是「不想放手」的存在感焦慮。",
-   "date": "2026-12-15",
-   "category": "管理與組織"
-  },
-  {
-   "title": "Is Fear Undermining Your AI Transformation?",
-   "url": "https://hbr.org/2026/12/is-fear-undermining-your-ai-transformation",
-   "summary": "HBR 與 Amy Edmondson 對談：員工被要求對自己不熟的技術「展現熟練度」，同時擔心技能貶值與職位消失，這種不敢說出口的焦慮正侵蝕導入成效。",
-   "date": "2026-12-15",
-   "category": "人與心理"
-  },
-  {
-   "title": "AI 省時紅利並非人人有份，研究：僅 9% 職場菁英拿走近半工時紅利",
-   "url": "https://technews.tw/2026/12/15/ai-workplace-time-saving-truth/",
-   "summary": "東北大學調查 38,375 名美國成人：55% 平時不用 AI，省最多的前 10% 獨拿 58% 總紅利；研究所學歷 59% 有感省時、高中學歷僅 20%，策略層 60%、基層執行者 14%。",
-   "date": "2026-12-15",
-   "category": "人與心理"
-  },
-  {
-   "title": "There's More to Resilience Than Bouncing Back From Hardship",
-   "url": "https://greatergood.berkeley.edu/article/item/theres_more_to_resilience_than_bouncing_back_from_hardship",
-   "summary": "對 50 歲以上長新冠患者的 18 個月追蹤訪談發現，韌性不是個人超能力，而是由穩定工作、支持關係、醫療可及性與財務資源構成；要求員工「要有韌性」，本身可能成為另一種負擔。",
-   "date": "2026-12-15",
-   "category": "人與心理"
-  },
-  {
-   "title": "When AI Is (and Isn't) the Right Tool for Understanding Employee Feedback",
-   "url": "https://hbr.org/2026/12/when-ai-is-and-isnt-the-right-tool-for-understanding-employee-feedback",
-   "summary": "員工意見如洪水般從問卷、內部留言板、town hall 湧入，AI 能快速摘要卻也可能磨平「誰在沉默」的訊號；作者建議把 AI 定位在分流與初篩，判讀仍要回到人。",
-   "date": "2026-12-15",
-   "category": "人與心理"
-  },
-  {
-   "title": "員工多請的假，錢誰付、工作誰做？2027 育兒新制上路，老闆必懂的違法紅線",
-   "url": "https://www.managertoday.com.tw/columns/view/73588",
-   "summary": "2027/1/1 起產假 14 週、育兒假 60 天、育嬰留停放寬到子女 9 歲；依法請假不得拒絕、不得扣全勤或影響考績，「先找到代理人才能請」恐構成變相拒絕，違者可罰 2 萬～30 萬元並公告名稱。",
-   "date": "2026-12-15",
-   "category": "社會與人文"
-  },
-  {
-   "title": "輝達晶片改租不賣，對誰有利、誰會受傷？一文看懂前因後果與衝擊",
-   "url": "https://www.managertoday.com.tw/articles/view/73586",
-   "summary": "輝達對有走私風險的海外區域雲端業者改採「整套系統出租、產權留在自己手上」，可查核最終使用者與 GPU 位置；代價是資產與折舊風險回到自身、營收改按租期認列，區域業者則失去以 GPU 抵押融資的管道。",
-   "date": "2026-12-15",
-   "category": "全球趨勢與總經"
-  },
-  {
-   "title": "AI 用電成長考驗電網韌性，台電推動供需有效配置",
-   "url": "https://technews.tw/2026/12/15/taipower-power-grid-ai-data-center/",
-   "summary": "同占地 AI 資料中心用電可達商辦的 10～20 倍（20–40MW 對 2MW），台電主張「靠近電源端設置」與把燒機測試移往電源端，並以彰濱 60MW 示範場域把新建變電所的十年工期壓到約一年。",
-   "date": "2026-12-15",
-   "category": "ESG 永續"
-  },
-  {
-   "title": "連 Meta 員工都害怕！Muse 傳來的銀行餘額，可能不是你的？",
-   "url": "https://www.managertoday.com.tw/articles/view/73587",
-   "summary": "路透取得的 20 多則內部貼文顯示，Muse 出現讀取 Signal／iMessage、冒出疑似他人銀行餘額與訂房等狀況；Meta 稱多為幻覺、少數個案，蘋果 11 月中已收緊 Mac 輔助使用權限堵住測試路徑。",
-   "date": "2026-12-15",
-   "category": "AI 與代理"
-  },
-  {
-   "title": "B站] [企业AI转型先拆工作流",
-   "url": "https://www.bilibili.com/video/BV1khpC6nESq",
-   "summary": "曉輝博士（8,823 播放，2026-10-14）主張企業導入 AI 的第一步不是採購工具，而是先把既有工作流拆開重組，找出可被代理接手的環節。",
-   "date": "2026-12-15",
-   "category": "AI 與代理"
-  },
-  {
-   "title": "B站] [让AI真正进入企业核心业务，上市公司AI Agent 5层架构50分钟深度解析",
-   "url": "https://www.bilibili.com/video/BV1gAWR6AEKM",
-   "summary": "輝見 HuiSight（5,358 播放，2026-11-12）用五層架構說明上市公司如何讓 Agent 打進核心業務，並拆解十多個落地案例的分層職責。",
-   "date": "2026-12-15",
-   "category": "AI 與代理"
   }
  ],
  "insights": [
-  "AI 的成本與權限，正在從「買工具」變成「管組織」：Meta 把 Token 變成按職能發放的部門預算，Muse Glimmer 1.5 強調用更少輸出 token 換更高代理分數，McKinsey 的行為數據一文則指出真正的瓶頸在跨系統流程而非模型。當算力與工具都商品化，差異回到「誰有權限做什麼決定、流程怎麼設計」。",
-  "「衡量」的對象從產出轉向成果，也從過去轉向未來：世界銀行把成果部當成獨立職能、要求每個小決定對齊目標；McKinsey 調查顯示近半主管把 AI 投資列首要任務、同時把技術衝擊視為風險的比例翻倍；經理人的績效面談專欄則提醒，KPI 若只拿來打分數，員工就會把面談當成防守。三則都指向同一件事——指標的設計方式，決定組織是往前看還是往後看。",
-  "監管與基礎設施的壓力同步上升：美國民主黨準備把 AI 嚴管與資料中心限建搬上檯面，南韓則用全民 AI 把代理人接進政府服務；同時 AI 資料中心的電力併網要等 3–7 年、晶片走私電文顯示出口管制有漏洞。政策、電網與供應鏈三條線，正在改寫企業導入 AI 的節奏與選址。",
-  "今日題材分布：核心四源（TechNews、iThome、經理人、HBR）＋週一主題日（McKinsey、Strategy+Business）；𝕏 本日缺席（奇數日成本控制）；B 站非週六不掃。AI 與代理類 2 則（約 17%），另四類各 1–3 則。",
-  "自動化省下的是工時，不是「人的工作」：TechNews 引述的藥廠案例說明了例行案件被吃掉後，留下的是更難的案件；iThome 的智慧政府計畫在導入 AI 的同時保留人為覆核，B 站的「賦能陷阱」則提醒工具普及不等於職位安全。HBR 的留言審核實驗也指向同一件事——把任務交出去之前，得先重設計人的角色、權限與衡量方式。"
+  "「信任」與「監督」正在取代「魅力」成為領導主軸：黃仁勳三度道歉把承諾從個人悔過轉向董事會監督與法遵編制；台北 101 的賈永婕則靠砍流程、放手授權換到團隊願意冒險；老闆交辦模糊一文兩端都在講同一件事——主管要讓人敢問、部屬要主動對齊。三篇共同指向：組織效能愈來愈取決於資訊與責任能否透明流動，而非層級與權威。",
+  "AI 的瓶頸從模型移到「人怎麼用它」：五倍學院點出真正的帳單在反覆送入的上下文，HBR 指出資料身分對不起來會讓再好的 AI 也給錯答案，BBC 實測則發現把瑣事全交出去會引發認知卸載。這三則都在提醒，導入 AI 的關鍵決策是「授權到哪、誰保留最後確認」——正如 BBC 記者最後仍選擇自己去市集買菜。",
+  "算力擴張正在排擠實體資源，代價由誰承擔已浮現：台灣 IT 廠單月營收年增 54.6%、能源交易員年薪喊到 48.5 萬美元，說明 AI 資本支出仍在加速；但天然氣管線延後 9 個月、Nscale 因融資停工，顯示電力與資金是硬約束。而記憶體漲價讓 400 美元以下手機面臨停產、印度市場連兩季衰退，則是這波資源重分配轉嫁到中低收入消費者的具體證據。",
+  "今日題材分布：核心四源（TechNews、iThome、經理人、HBR）＋週二主題日（Behavioral Scientist、Greater Good）；𝕏 依雙數日規則執行但 API 回 402 credits depleted，本日無 𝕏 內容；B 站依規則僅週六執行，本日不掃。AI 與代理類 2 則（約 17%，上限 4 則且不超過三分之一），其餘五類各 1–3 則。",
+  "AI 的成本與權限，正在從「買工具」變成「管組織」：Meta 把 Token 變成按職能發放的部門預算，Muse Glimmer 1.5 強調用更少輸出 token 換更高代理分數，McKinsey 的行為數據一文則指出真正的瓶頸在跨系統流程而非模型。當算力與工具都商品化，差異回到「誰有權限做什麼決定、流程怎麼設計」。"
  ]
 }
