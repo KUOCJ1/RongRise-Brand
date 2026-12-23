@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-22T00:30:47Z",
+  "generatedAt": "2026-12-23T00:30:47Z",
   "periods": {
-    "content": "累計至 2026-12-22；近 30 天＝2026-11-22 起",
+    "content": "累計至 2026-12-23；近 30 天＝2026-11-23 起",
     "health": "無",
     "schedule": "事故統計近 30 天；執行紀錄為資料庫保留區間",
-    "management": "2026-10-03 ~ 2026-12-20（79 天）"
+    "management": "2026-10-03 ~ 2026-12-21（80 天）"
   },
   "headline": [
     {
@@ -12,7 +12,7 @@
       "label": "內容產出",
       "value": 119,
       "unit": "篇文章",
-      "note": "近 30 天新增 10 篇"
+      "note": "近 30 天新增 11 篇"
     },
     {
       "key": "uptime",
@@ -31,22 +31,22 @@
     {
       "key": "attention",
       "label": "每天在場",
-      "value": 38.0,
+      "value": 38.6,
       "unit": "分鐘（中位數）",
-      "note": "實驗期 37.1 分；26/79 天達標"
+      "note": "實驗期 37.1 分；26/80 天達標"
     }
   ],
   "content": {
     "articles": 119,
-    "articles30d": 10,
-    "newsletters": 42,
+    "articles30d": 11,
+    "newsletters": 44,
     "videos": 46,
     "videos30d": 3,
     "igCards": 67,
     "socialPosts": 115,
-    "scanDays": 184,
-    "competitorReports": 183,
-    "insights": 25,
+    "scanDays": 185,
+    "competitorReports": 184,
+    "insights": 26,
     "monthly": [
       {
         "month": "2026-05",
@@ -78,10 +78,17 @@
       },
       {
         "month": "2026-12",
-        "count": 9
+        "count": 10
       }
     ],
     "articleList": [
+      {
+        "date": "2026-12-22",
+        "title": "很多企業接受 AI 代理，但你能接受它自己長出組織層級嗎？",
+        "slug": "org-chart-empty-box",
+        "url": "/knowledge/org-chart-empty-box",
+        "cat": "策略管理"
+      },
       {
         "date": "2026-12-17",
         "title": "95% 的人不想學 AI，那正是你的窗口",
@@ -354,13 +361,6 @@
         "slug": "verification-economy",
         "url": "/knowledge/verification-economy",
         "cat": "AI 轉型"
-      },
-      {
-        "date": "2026-09-21",
-        "title": "人資還需不需要存在？三個正在發生的答案",
-        "slug": "hr-function-three-possible-positions",
-        "url": "/knowledge/hr-function-three-possible-positions",
-        "cat": "人才策略"
       }
     ],
     "videoList": [
@@ -386,13 +386,13 @@
         "date": "2026-12-17",
         "url": "/knowledge/ai-arbitrage-window"
       },
-      "newsletter": "🦞 榕賀觀點 第 42 期 — 2026-12-14",
+      "newsletter": "🦞 榕賀觀點 第 44 期 — 2026-12-22",
       "video": {
         "title": "MIT 調查 268 位青年數學家：八成重新考慮要不要留下來",
         "date": "2026-12-21",
         "url": "https://www.youtube.com/watch?v=75YKsiHjjkg"
       },
-      "insight": "2026-W51.md"
+      "insight": "2026-W52.md"
     }
   },
   "health": {
@@ -407,21 +407,21 @@
         "url": "https://rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.06
+        "seconds": 0.03
       },
       {
         "name": "第二大腦",
         "url": "https://brain.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.14
+        "seconds": 0.12
       },
       {
         "name": "AI 落地頁",
         "url": "https://ai.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.03
+        "seconds": 0.05
       },
       {
         "name": "職能評測",
@@ -442,10 +442,10 @@
         "url": "https://admin.rong-rise.com/",
         "code": "401",
         "ok": true,
-        "seconds": 0.04
+        "seconds": 0.03
       }
     ],
-    "liveAt": "2026-12-22 00:30 UTC"
+    "liveAt": "2026-12-23 00:30 UTC"
   },
   "schedule": {
     "incidents30d": 10,
@@ -472,7 +472,7 @@
     ],
     "executions": 1001,
     "executionsOk": 1000,
-    "executionsFrom": "2026-12-21T12:48:46",
+    "executionsFrom": "2026-12-22T12:48:46",
     "incidents": [
       {
         "job": "e24542af2e15",
@@ -795,16 +795,16 @@
         "error": "RuntimeError: HTTP 402: Insufficient Balance (request_id: 72eff067-bd78-4c90-9226-8c16b9e331b2)"
       }
     ],
-    "jobs": 98,
+    "jobs": 97,
     "jobsEnabled": 84
   },
   "management": {
-    "days": 79,
-    "medianOnline": 38.0,
+    "days": 80,
+    "medianOnline": 38.6,
     "experimentMedian": 37.1,
-    "avgOnline": 44.7,
-    "totalHours": 58.8,
-    "medianVisits": 15,
+    "avgOnline": 44.8,
+    "totalHours": 59.8,
+    "medianVisits": 15.0,
     "perVisit": 2.5,
     "daysUnder30": 26,
     "daily": [
@@ -1202,6 +1202,11 @@
         "date": "2026-12-20",
         "min": 28.9,
         "visits": 12
+      },
+      {
+        "date": "2026-12-21",
+        "min": 57.6,
+        "visits": 19
       }
     ]
   },
@@ -1209,18 +1214,14 @@
     "subscribers": 23,
     "confirmed": 15,
     "pending": 6,
-    "views": 2722,
+    "views": 2731,
     "channelSubscribers": 23
   },
   "rework": {
     "period": "近 30 天（重工帳本 state/rework_log.jsonl）",
-    "count": 11,
-    "minutes": 315,
+    "count": 9,
+    "minutes": 150,
     "byKind": [
-      {
-        "kind": "video",
-        "count": 4
-      },
       {
         "kind": "deploy",
         "count": 3
@@ -1232,23 +1233,13 @@
       {
         "kind": "article",
         "count": 2
+      },
+      {
+        "kind": "video",
+        "count": 2
       }
     ],
     "items": [
-      {
-        "ts": "2026-11-22 21:53",
-        "kind": "video",
-        "what": "登泰客戶版橫式影片（字卡）",
-        "cause": "字卡被評為空洞像 PPT",
-        "minutes": 45
-      },
-      {
-        "ts": "2026-11-22 21:53",
-        "kind": "video",
-        "what": "登泰影片轉場與字級（前幾版）",
-        "cause": "字卡重疊、字太小、結尾出框",
-        "minutes": 120
-      },
       {
         "ts": "2026-11-25 18:21",
         "kind": "deploy",
