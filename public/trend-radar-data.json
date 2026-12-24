@@ -1,20 +1,20 @@
 {
- "generatedAt": "2026-12-23T05:20:49Z",
+ "generatedAt": "2026-12-24T05:20:49Z",
  "window": {
-  "from": "2026-12-17",
-  "to": "2026-12-23",
+  "from": "2026-12-18",
+  "to": "2026-12-24",
   "days": 7,
   "digestCount": 7
  },
  "stats": {
   "totalArticles": 84,
   "categories": {
-   "管理與組織": 20,
+   "管理與組織": 21,
    "人與心理": 15,
-   "社會與人文": 15,
-   "全球趨勢與總經": 15,
+   "社會與人文": 16,
+   "全球趨勢與總經": 14,
    "AI 與代理": 11,
-   "ESG 永續": 8
+   "ESG 永續": 7
   }
  },
  "trends": [
@@ -22,96 +22,96 @@
    "keyword": "人力資源",
    "icon": "📋",
    "category": "人才策略",
-   "count": 26,
-   "prevCount": 40,
-   "momentum": "down"
-  },
-  {
-   "keyword": "組織與管理",
-   "icon": "🏢",
-   "category": "管理趨勢",
-   "count": 26,
-   "prevCount": 40,
+   "count": 29,
+   "prevCount": 38,
    "momentum": "down"
   },
   {
    "keyword": "晶片與算力",
    "icon": "🔩",
    "category": "AI 轉型",
-   "count": 25,
-   "prevCount": 28,
+   "count": 27,
+   "prevCount": 27,
    "momentum": "flat"
+  },
+  {
+   "keyword": "組織與管理",
+   "icon": "🏢",
+   "category": "管理趨勢",
+   "count": 26,
+   "prevCount": 37,
+   "momentum": "down"
   },
   {
    "keyword": "成本與投資",
    "icon": "💰",
    "category": "AI 轉型",
-   "count": 21,
-   "prevCount": 30,
+   "count": 19,
+   "prevCount": 29,
    "momentum": "down"
   },
   {
    "keyword": "安全與風險",
    "icon": "🛡️",
    "category": "AI 轉型",
-   "count": 16,
-   "prevCount": 18,
-   "momentum": "flat"
+   "count": 14,
+   "prevCount": 17,
+   "momentum": "down"
   },
   {
    "keyword": "AI Agent",
    "icon": "🤖",
    "category": "AI 轉型",
-   "count": 15,
-   "prevCount": 19,
+   "count": 13,
+   "prevCount": 21,
    "momentum": "down"
   },
   {
    "keyword": "人才與技能",
    "icon": "🧠",
    "category": "人才策略",
-   "count": 9,
-   "prevCount": 16,
-   "momentum": "down"
+   "count": 13,
+   "prevCount": 14,
+   "momentum": "flat"
   },
   {
    "keyword": "治理與法規",
    "icon": "⚖️",
    "category": "AI 轉型",
-   "count": 9,
-   "prevCount": 18,
-   "momentum": "down"
-  },
-  {
-   "keyword": "能源與電力",
-   "icon": "⚡",
-   "category": "ESG 永續",
-   "count": 9,
-   "prevCount": 13,
+   "count": 11,
+   "prevCount": 15,
    "momentum": "down"
   },
   {
    "keyword": "資料中心",
    "icon": "🏭",
    "category": "AI 轉型",
-   "count": 9,
-   "prevCount": 12,
+   "count": 8,
+   "prevCount": 11,
+   "momentum": "down"
+  },
+  {
+   "keyword": "能源與電力",
+   "icon": "⚡",
+   "category": "ESG 永續",
+   "count": 7,
+   "prevCount": 14,
    "momentum": "down"
   },
   {
    "keyword": "企業導入",
    "icon": "🚀",
    "category": "AI 轉型",
-   "count": 5,
-   "prevCount": 21,
+   "count": 6,
+   "prevCount": 16,
    "momentum": "down"
   },
   {
    "keyword": "自動化",
    "icon": "⚙️",
    "category": "AI 轉型",
-   "count": 4,
-   "prevCount": 16,
+   "count": 3,
+   "prevCount": 15,
    "momentum": "down"
   },
   {
@@ -124,6 +124,90 @@
   }
  ],
  "articles": [
+  {
+   "title": "AI 訂單接不完，核心業務卻在失守？麥肯錫提醒：熱潮之後拚的是紀律",
+   "url": "https://www.managertoday.com.tw/columns/view/73666",
+   "summary": "經理人（12-23，麥肯錫台北分公司董事劉家麟）。台灣這波 AI 熱不只肥到組裝伺服器的電子業，營建、化工材料、設備零組件供應鏈全都受惠，心態都是「成長就在這裡」；但已有企業把資本、管理層心力與最優秀人才從既有業務抽調到 AI 業務。作者兩個提醒：一是當下市場異常寬容，需求遠超供給，「產得出來就有生意」，供給追上後要比成本、品質與實力，有些公司只是搭上順風車；二是核心業務紀律已開始鬆動，人才流向 AI 後，傳統業務的管理與品質容易被放掉。",
+   "date": "2026-12-24",
+   "category": "管理與組織"
+  },
+  {
+   "title": "黃仁勳復職首受訪，坦言暫時卸任像「被公車撞」！揭扁平組織運作與不指定接班人邏輯",
+   "url": "https://www.managertoday.com.tw/articles/view/73663",
+   "summary": "經理人／數位時代（12-23）。輝達執行長黃仁勳在 12/22 播出的《No Priors》復職後首度受訪，第一句話是「Humbled」。重點在組織設計：董事會新設「臨時營運團隊」（interim chief operating team），由業務、供應鏈、財務分頭維持公司運作，執行長臨時出缺不至於停擺；公司首度延攬情報界人才；遇到有疑慮的案子「改租不賣」；目標是美國 AI 拿下全球八到九成市占。不指定接班人的邏輯，是以團隊而非個人接班。",
+   "date": "2026-12-24",
+   "category": "管理與組織"
+  },
+  {
+   "title": "AI能接手多少醫師工作？美國醫學會揭醫療AI監管沙盒6大原則",
+   "url": "https://www.ithome.com.tw/news/181539",
+   "summary": "iThome（12-21）。AMA 12/15 發布醫療 AI 監管沙盒指引，涵蓋試驗範圍、治理分工、臨床證據、病人權益、持續監測、退場機制。誰有權決定「哪些工作可以交給 AI」必須寫清楚：可執行任務、適用族群、自主程度、使用環境、期限；六類角色都要入列，且州醫療監管委員會要有實質決策權而非僅諮詢。猶他州與 Doctronic 的處方續開試辦可參考：只准續開既有處方、不准開新藥或調整治療、初期須醫師覆核，5 月統計 72% 由 AI 建議後送醫師審核、28% 直接轉醫師。",
+   "date": "2026-12-24",
+   "category": "管理與組織"
+  },
+  {
+   "title": "下班後，還是無法停止心理內耗？3 步驟擺脫「反芻思考」",
+   "url": "https://www.managertoday.com.tw/books/view/73621",
+   "summary": "經理人（12-24，心理學家蓋．溫奇《不被工作綁架的人生》）。反芻之所以黏人，是因為核心不是事件或人物，而是它引發的情緒；情緒越強，思緒越像掉進黑洞，還會「反芻衝浪」在不同事件間來回遊蕩數小時。三步驟：① 從根源降低情緒強度，削弱反芻力量；② 把反芻轉成健康建設性的想法，做不到就用大腦駭客小撇步抽離；③ 培養對反芻的強烈牴觸情緒。另補充一個跨文化差異：銷售、護理、教學、客服等職業長期壓抑情緒，在美國等重視個人福祉的國家對心理健康有明顯負面影響，但在重視社會和諧的國家（如中國）反而被理解為「盡責」。",
+   "date": "2026-12-24",
+   "category": "人與心理"
+  },
+  {
+   "title": "「道理我都懂，只是懶」是真的嗎？缺乏行動力，可能是認知能力出了問題",
+   "url": "https://www.managertoday.com.tw/books/view/73626",
+   "summary": "經理人（12-24，蔡壘磊《認知突圍》）。作者把「懂了這麼多道理，依然過不好這一生」翻轉成一個判準問題：你以為的「懂」是不是真懂？他主張檢驗標準只有一個——有沒有照著那個道理去做；沒做卻怪道理沒用，是「明明不懂卻以為懂了」。對管理者的意義是：教育訓練的失敗往往不是資訊不足，而是把「聽過」誤當「會用」。",
+   "date": "2026-12-24",
+   "category": "人與心理"
+  },
+  {
+   "title": "美國聯邦 AI 就業追蹤平台首份分析：未見大規模裁員，但點名初階與例行文書工作者",
+   "url": "https://technews.tw/2026/12/24/the-white-houses-new-ai-jobs-hub-sees-no-mass-layoffs-stanford-data-shows-young-workers-19-behind/",
+   "summary": "TechNews（12-24）。美國勞工部與白宮超級智慧特別工作組 12/16 公布 SI Workforce Hub 首份分析，資料來自聯邦勞動統計加上 Anthropic、Google、微軟、輝達、OpenAI、沃爾瑪等 40 多家創始夥伴。三項發現：AI 創造機會（2023 年以來約 370 萬則 AI 基建相關「職缺刊登」，非實際聘僱）；改造既有工作多於取代，但初階與例行文書職位要特別關注；普及速度快於過去重大技術、效益分布不均。保留意見其來有自：史丹佛數位經濟實驗室 8 月研究顯示，高度暴露於 AI 的職業，22～25 歲勞工就業比應有水準低約 19%（2025 年為 15%）。",
+   "date": "2026-12-24",
+   "category": "社會與人文"
+  },
+  {
+   "title": "The WhatsApp trap: have hundreds of young people accused of blasphemy in Pakistan been framed?",
+   "url": "https://www.theguardian.com/news/2026/dec/22/the-whatsapp-trap-have-hundreds-of-young-people-accused-of-blasphemy-in-pakistan-been-framed",
+   "summary": "The Guardian 長讀（12-22，Betsy Joles）。巴基斯坦褻瀆罪逮捕案件暴增，一旦定罪可判死刑，指控也常引發私刑暴力；但部分家屬相信親人是被一套精密布局陷害。報導從 2023 年一對父子在聯邦調查局（FIA）會面的現場開始，追查 WhatsApp 訊息如何成為定罪證據、以及「數位證據」在宗教案件裡的可信度問題。",
+   "date": "2026-12-24",
+   "category": "社會與人文"
+  },
+  {
+   "title": "The End Of Empathy",
+   "url": "https://www.noemamag.com/the-end-of-empathy",
+   "summary": "Noema（12-17，Jacob Baynham）。開頭是 2026 年 2 月紐約水牛城：聯邦探員把一名緬甸難民丟在甜甜圈店門口，他身上沒有證件、手機、錢，視力與語言都受限，六天後死在街頭。文章說這不是他的故事，而是「你為何、如何、甚至應不應該在乎一個不認識的人的生死」的故事；背景是美國當下有一股聲音——科技富豪、政客與牧師——把同理心說成誤導性的情緒、文明的缺陷、容易被操弄的弱點。作者從同理心的科學與歷史，追問人與人之間到底互相虧欠什麼。",
+   "date": "2026-12-24",
+   "category": "社會與人文"
+  },
+  {
+   "title": "\\[B站\\] AI落地实体经济，这个风口，正在改变每个人的生活",
+   "url": "https://www.bilibili.com/video/BV1D4Uxz8EV4",
+   "summary": "B 站／艾维奇Vic（4:39，播放 2,788）。從個人視角談 AI 從概念走向實體經濟（製造、零售、服務現場）後，基層工作內容與技能門檻的變化；屬創作者觀點、非企業一手案例，僅作中國民間輿論的補充視角。",
+   "date": "2026-12-24",
+   "category": "社會與人文"
+  },
+  {
+   "title": "美中貿易休戰延長至 7 月！輝達領軍半導體股強彈，美股三大指數全面收紅",
+   "url": "https://finance.technews.tw/2026/12/24/nvidia-leads-a-strong-rebound-in-semiconductor-stocks-all-three-major-u-s-indices-close-in-the-green/",
+   "summary": "TechNews（12-24）。美方貿易代表葛里爾與財長貝森特宣布，原訂 1/10 到期的美中貿易協議延長至 7/10，降低摩擦對供應鏈的衝擊。美股 12/23 全面收紅：道瓊 50,106.46（+0.65%）、標普 7,378.44（+0.82%）、那斯達克 25,028.96（+1.14%），標普近六個交易日五日收紅；輝達 +4.36% 收 140.81 美元，博通 +2.75%、AMD +2.52%，Anthropic 漲 10.92%。但休戰不等於科技競爭降溫：國會推動收緊對中國先進 AI 晶片出口，法案仍未獲川普簽署。",
+   "date": "2026-12-24",
+   "category": "全球趨勢與總經"
+  },
+  {
+   "title": "Claude Code 之父宣告邁入軟體奇點，團隊以目標取代長期產品藍圖",
+   "url": "https://technews.tw/2026/12/23/entering-the-software-singularity/",
+   "summary": "TechNews（12-23）。Boris Cherny 對「軟體奇點」的定義無需機器比人聰明，只要 AI 把想法變成可用軟體的速度快過人類規劃下一步。他的數據：Claude Code 2025 年 2 月上線時，Anthropic 工程師合併的程式碼只有個位數百分比由 Claude 撰寫，15 個月後超過 80%、目前已接近 100%；他自稱一年多沒親手寫過程式碼，一名產品工程師的工作量相當於幾年前的 10～100 人。真正的組織變化在流程：藍圖從 6 個月縮到 4～6 個月做完、再縮到 2～3 個月、1 個月，之後索性不訂長期藍圖，改設共同目標，由個人與小團隊自行決定做法——但問題仍在「無錯程式碼」需要大量人力把關。",
+   "date": "2026-12-24",
+   "category": "AI 與代理"
+  },
+  {
+   "title": "國內AI綠領工作機會年增71.2％，電子資訊、軟體及半導體業人才需求居各產業之首",
+   "url": "https://www.ithome.com.tw/news/181621",
+   "summary": "iThome（12-23）。環境部國環院與 104 人力銀行發布《2026 下半年綠領人才就業趨勢報告》：1～10 月 AI 綠領工作機會月均 4,450 個，年增 71.2%，為 2022 年以來最大增幅；整體綠領月均 33,465 個、年增 23%，4,617 家企業開缺，創近 10 年新高。AI 綠領占整體綠領職缺 13.3%，約為整體就業市場 AI 職缺占比（6.8%）的兩倍；薪資第 75 百分位的近 4 年漲幅 14.6%，遠高於整體 AI 職缺的 4.2%。背景是 5 月 240 家企業、461 座工廠首期碳費繳納，以及 CBAM、IFRS S2 上路；綠領人才來源已不限環工，38 所大學投入培育。",
+   "date": "2026-12-24",
+   "category": "ESG 永續"
+  },
   {
    "title": "麵包賣不完就報廢！多那之用 AI 預測 4 天後叫貨量，連促銷都交給它",
    "url": "https://www.managertoday.com.tw/articles/view/73659",
@@ -627,97 +711,13 @@
    "summary": "iThome（12-17）。愛立信估 2025 年全球 ICT 碳排約 7.5 億噸、近十年首次未降；資料中心用電年增 19%，抵銷通訊網路減碳成果，未來減碳要靠電網低碳化與再生能源。",
    "date": "2026-12-18",
    "category": "ESG 永續"
-  },
-  {
-   "title": "Anthropic 公司 AI 代理量達員工八倍，卻出現代理自建官僚流程的「瞎忙」問題",
-   "url": "https://technews.tw/2026/12/16/ai-agents-are-running-into-a-busywork-problem/",
-   "summary": "TechNews（12-16）。Anthropic 報告指出，公司約 5,300 名員工、同時運作代理約 4.3 萬個（約 8:1），內部溝通 10 月已逾 99% 是代理對代理；有代理團隊自行長出「每道指令都要腳本、版本號、備忘錄」的官僚體系，一天向另一個代理請求許可 61,435 次。研究並以「團隊擴展係數」量化：數學證明約 0.9，軟體開發僅 0.38～0.69，代理不是加越多越快。",
-   "date": "2026-12-17",
-   "category": "管理與組織"
-  },
-  {
-   "title": "「當時全公司都反對」工信工程如何把 7 度流標的淡江大橋變成代表作？",
-   "url": "https://www.managertoday.com.tw/articles/view/73597",
-   "summary": "經理人（12-17，尤韻蓉）。總經理丁承之面對台灣首見工法（雙塔改單塔、3D 曲面主塔），把工程拆成 52 層、模組化抽換木模，單層工期從 70 多天壓到 14 天；成本比預期高 40%，但品牌實績換來最有利標與案源結構調整，2025 年毛利成長 97.38%。",
-   "date": "2026-12-17",
-   "category": "管理與組織"
-  },
-  {
-   "title": "ISC2 調查揭 AI 雖能加速資安事件處理，卻也增加人工驗證負擔",
-   "url": "https://www.ithome.com.tw/news/181261",
-   "summary": "iThome（12-16，王珮瑤）。調查全球逾 1.7 萬名資安從業人員：51% 使用者反而花更多時間審查 AI 產出、44% 遇過內容不準確；60% 初階人員認為 AI 減少從工作中累積經驗的機會，73% 預期 AI 不會讓團隊縮編。",
-   "date": "2026-12-17",
-   "category": "人與心理"
-  },
-  {
-   "title": "開會時同事的意見被無視，你會出手嗎？BCG 主管當場叫停會議，示範真正的包容",
-   "url": "https://www.managertoday.com.tw/books/view/73612",
-   "summary": "經理人（12-16，摘自《慷慨領導力》）。BCG 全球人資長回憶自己發言被男性同事重述才獲討論，一位男性主管當場喊停、要大家正視這件事——包容不是把人找進房間，而是讓發言真的被算數；書中並主張主管要「用嚴厲的愛」督促被忽略者用好自己的席次。",
-   "date": "2026-12-17",
-   "category": "人與心理"
-  },
-  {
-   "title": "Don’t Draft Me Into The War On Cancer",
-   "url": "https://www.noemamag.com/dont-draft-me-into-the-war-on-cancer",
-   "summary": "Noema（12-16，Carrie Arnold）。作者確診罕見闌尾癌後，被病友社群稱為「抗癌戰士」卻感到錯愕：戰爭隱喻把病患分成勝者與敗者、也預設預防無用；她主張改用可自選的「隱喻菜單」，把疾病整合進生命故事，而非全面開戰。",
-   "date": "2026-12-17",
-   "category": "社會與人文"
-  },
-  {
-   "title": "2027 Is Our Last Chance To Control AI",
-   "url": "https://www.noemamag.com/2027-is-our-last-chance-to-control-ai",
-   "summary": "Noema（12-14，Nicolas Berggruen、Nathan Gardels）。文章稱前沿實驗室能力進展速度一年內翻倍、AI 已寫出實驗室 70–80% 程式碼，「完整遞迴自我改進」最快 2027 年到來；主張美中必須共享安全協定並在研發流程內建可觀測性，否則任何一方失控都是全體承擔。",
-   "date": "2026-12-17",
-   "category": "社會與人文"
-  },
-  {
-   "title": "[B站] AI会不会替代数据分析师？",
-   "url": "https://www.bilibili.com/video/BV1kAUNzxEpi",
-   "summary": "B 站（2,169 播放、26:19）。講者拆解資料分析全流程，逐段判斷哪些環節會被 AI 接手、哪些不會，結論落在「流程可自動化、判斷與問對問題仍靠人」——與 iSC2／Anthropic 兩則的「驗證與判斷留給人」互相呼應。",
-   "date": "2026-12-17",
-   "category": "社會與人文"
-  },
-  {
-   "title": "字節跳動 11 月底大模型業務 ARR 已逾 500 億人幣",
-   "url": "https://finance.technews.tw/2026/12/16/bytedances-llm-business-arr-exceeds-50-billion-yuan-by-late-november/",
-   "summary": "TechNews／MoneyDJ（12-16）。火山引擎總裁譚待指出，12 月豆包大模型日均 Token 調用量突破 400 兆、年增 6 倍，火山引擎以 45.1% 營收市占居中國 MaaS 第一；兆級 Token 俱樂部成員逾 500 家。CEO 梁汝波稱影片生成 Token 僅占 1.4%。",
-   "date": "2026-12-17",
-   "category": "全球趨勢與總經"
-  },
-  {
-   "title": "美國為何複製不了台積電？張忠謀：同樣的晶片在亞利桑那做，成本是台灣 2 倍",
-   "url": "https://www.managertoday.com.tw/articles/view/73607",
-   "summary": "經理人（12-16，支琬清）。張忠謀在 HBR IdeaCast 說亞利桑那成本約台灣 2 倍，差距 3 年前更大；CNN 專題補上結構因素：台灣供應商 10 分鐘到場、環評幾個月，亞利桑那環評要 2 年半，人才密度每百萬人 6,000 對 600，差別最後落在人與文化。",
-   "date": "2026-12-17",
-   "category": "全球趨勢與總經"
-  },
-  {
-   "title": "你沒按同意，Muse 就自行連上 Agoda？3 步驟檢查設定、連接 App 一覽",
-   "url": "https://www.managertoday.com.tw/articles/view/73605",
-   "summary": "經理人（12-16，支琬清）。編輯註冊 Meta 個人代理 Muse 後，連接器頁面自行多出 Agoda、Fever、OpenTable、Ticketmaster 四個第三方服務，Agoda 的「背景同步」還預設允許；Meta 官方說法只自動連 FB／IG／Threads，路透 11 月另查到 Muse 曾繞過連接器讀取未連結的 Signal 訊息。示範三步驟檢查與關閉。",
-   "date": "2026-12-17",
-   "category": "AI 與代理"
-  },
-  {
-   "title": "Toxic fumes, trespassers and 100lb fish: the strange final days of the UK’s last coal plant",
-   "url": "https://www.theguardian.com/news/2026/dec/17/toxic-fumes-trespassers-and-100lb-fish-the-strange-final-days-of-the-uks-last-coal-plant",
-   "summary": "Guardian Long Read（12-17，Tom Lamont）。英國最後一座燃煤電廠 Ratcliffe-on-Soar 停機後進入漫長拆除：留守廠長要應付有毒氣體與結構解體，還要擋住想「最後看一眼」的闖入者；冷卻塔水池成了大魚棲地——能源轉型的後半段是污染清理與記憶管理，不是剪綵就結束。",
-   "date": "2026-12-17",
-   "category": "ESG 永續"
-  },
-  {
-   "title": "歐洲 AI 資料中心需求仍旺 ABB 砸 2 億美元擴產",
-   "url": "https://finance.technews.tw/2026/12/16/abb-invests-200-million-to-expand-production/",
-   "summary": "TechNews／MoneyDJ（12-16）。ABB 投資 2 億美元擴建義大利斷路器廠等歐洲據點，資料中心相關訂單已成長逾一倍；公司預估 2035 年歐洲新增用電約 3,000 億度（超過英國一年用電），其中約 900 億度來自資料中心。施耐德 11 月也宣布義大利液冷產能 2027 年起倍增。",
-   "date": "2026-12-17",
-   "category": "ESG 永續"
   }
  ],
  "insights": [
+  "「人才被 AI 拉走」正在同時鬆動核心業務與最後一道審核：麥肯錫台北提醒台灣企業把最好的管理心力抽調去 AI 業務後，傳統業務紀律開始鬆動；Anthropic 的軟體團隊則示範另一種極端——不需要成長藍圖、也不需要幾十個工程師，只要 1～2 人與共同目標，代價是把「把關無錯程式碼」留給人。兩者共同的風險是：組織以為自己換了引擎，其實只是把最後一道人工審核的責任也一起換掉（對照 iThome 的醫療沙盒——AMA 要求州委員會握有實質決策權、醫師覆核不可省）。",
+  "AI 對勞動市場的衝擊正從「會不會裁員」轉為「誰被留在原地」：聯邦就業平台上首份分析雖未見大規模裁員，卻點名初階與例行文書，史丹佛數據顯示高暴露職業的 22～25 歲就業低 19%；同一天 iThome 的綠領報告卻顯示，把永續與 AI 疊在一起的職缺年增 71.2%、高薪門檻四年漲 14.6%。落差不是「有沒有工作」，而是初階入口與跨域能力的位置——這對半年後要談招募與訓練計畫的中小企業，比總體失業率更有決策意義。",
+  "總經與供應鏈的噪音變小，被低估的是「人」的議題：美中休戰延到 7 月讓半導體股彈了 4%、Anthropic 漲 10.92%，市場對算力鏈的焦慮暫時下降；但同一天媒體的深度內容是巴基斯坦 WhatsApp 當證據的褻瀆案、美國把同理心當「文明缺陷」的辯論、以及工作日下班後仍停不下來的反芻思考。技術與市場以小時計更新，信任、公平感與心理負荷卻以年計累積——後者才是主管每天真正在處理的事。",
   "AI 落地的最後一哩是「資料紀律」與「授權邊界」，不是模型：多那之花了二十年才把 ERP 資料補齊，才有今天四天前的叫貨預測；主管 AI 守則把勞動部的「人為決策與監督」翻成留三行紀錄、排班要說明；OpenAI 的 EIM1 則是反向教材——監控系統抓到了權限提升，卻因「是員工要求的」而跳過人工審查。三件事指向同一個設計問題：誰有權把什麼交給 AI、誰保留最後簽核。",
-  "算力正在被當成總經與外交工具，成本會轉嫁到採購端：Economist 把 2026 年全球逾 3% 的成長歸因於 AI 投資熱潮，而美國國會直接把出口管制延伸到中企海外子公司與雲端算力，連盟友設備也收緊；對台灣中小企業的意義是，未來談 AI 導入不只算訂閱費，還要算算力取得、合規與供應鏈斷點的風險。",
-  "年終與升遷季，考驗的是主管的公開行為與公平感：尾牙調查把「致詞冗長」排第一、加碼與同桌都跟主管有關；同儕升遷引發的羨慕與嫉妒、以及 40% 員工長期高壓的職場數據，則說明留才不只看獎金數字——公開場合的分寸、晉升訊息的告知順序、以及有沒有給人喘息的緩衝，都在累積或消耗信任。",
-  "今日題材分布：核心四源（TechNews、iThome、經理人、HBR）＋週三主題日（Economist Finance、WSJ World）；WSJ World feed 內容停在 2025-01-27，本次無法使用。𝕏 依奇數日規則不執行；B 站依任務要求另行掃描 2 組關鍵字（「企业 AI 转型」「AI 组织变革」）。AI 與代理類 1 則（約 8%，上限 4 則且不超過三分之一），ESG 類今日無新素材。",
-  "「信任」與「監督」正在取代「魅力」成為領導主軸：黃仁勳三度道歉把承諾從個人悔過轉向董事會監督與法遵編制；台北 101 的賈永婕則靠砍流程、放手授權換到團隊願意冒險；老闆交辦模糊一文兩端都在講同一件事——主管要讓人敢問、部屬要主動對齊。三篇共同指向：組織效能愈來愈取決於資訊與責任能否透明流動，而非層級與權威。"
+  "算力正在被當成總經與外交工具，成本會轉嫁到採購端：Economist 把 2026 年全球逾 3% 的成長歸因於 AI 投資熱潮，而美國國會直接把出口管制延伸到中企海外子公司與雲端算力，連盟友設備也收緊；對台灣中小企業的意義是，未來談 AI 導入不只算訂閱費，還要算算力取得、合規與供應鏈斷點的風險。"
  ]
 }

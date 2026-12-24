@@ -1,32 +1,27 @@
 {
- "generatedAt": "2026-12-23T05:20:53Z",
+ "generatedAt": "2026-12-24T05:20:53Z",
  "engine": {
   "name": "小哈內容引擎",
   "startDate": "2026-05-31",
-  "daysRunning": 207
+  "daysRunning": 208
  },
  "stats": {
-  "scanDays": 186,
+  "scanDays": 187,
   "weekArticles": 84,
   "articles": 120,
   "newsItems": 83,
   "newsletterIssues": 44,
   "subscribers": 23,
   "confirmedSubscribers": 15,
-  "videos": 46,
-  "views": 2747,
+  "videos": 47,
+  "views": 2752,
   "channelSubscribers": 23,
   "insights": 26,
-  "socialPosts": 116,
+  "socialPosts": 117,
   "igCards": 67,
-  "competitorReports": 185
+  "competitorReports": 186
  },
  "activity": [
-  {
-   "date": "2026-12-17",
-   "count": 12,
-   "topics": []
-  },
   {
    "date": "2026-12-18",
    "count": 12,
@@ -56,6 +51,11 @@
    "date": "2026-12-23",
    "count": 12,
    "topics": []
+  },
+  {
+   "date": "2026-12-24",
+   "count": 12,
+   "topics": []
   }
  ],
  "latest": {
@@ -66,9 +66,9 @@
   },
   "newsletter": "🦞 榕賀觀點 第 44 期 — 2026-12-22",
   "video": {
-   "title": "MIT 調查 268 位青年數學家：八成重新考慮要不要留下來",
-   "date": "2026-12-21",
-   "url": "https://www.youtube.com/watch?v=75YKsiHjjkg"
+   "title": "密西根大學實測：同一道題換一種語言，AI 耗電差 179 倍",
+   "date": "2026-12-23",
+   "url": "https://www.youtube.com/watch?v=LCuzsMBWOz8"
   },
   "insight": "2026-W52.md"
  },
@@ -76,8 +76,14 @@
   {
    "keyword": "人力資源",
    "icon": "📋",
-   "count": 26,
+   "count": 29,
    "momentum": "down"
+  },
+  {
+   "keyword": "晶片與算力",
+   "icon": "🔩",
+   "count": 27,
+   "momentum": "flat"
   },
   {
    "keyword": "組織與管理",
@@ -86,28 +92,22 @@
    "momentum": "down"
   },
   {
-   "keyword": "晶片與算力",
-   "icon": "🔩",
-   "count": 25,
-   "momentum": "flat"
-  },
-  {
    "keyword": "成本與投資",
    "icon": "💰",
-   "count": 21,
+   "count": 19,
    "momentum": "down"
   },
   {
    "keyword": "安全與風險",
    "icon": "🛡️",
-   "count": 16,
-   "momentum": "flat"
+   "count": 14,
+   "momentum": "down"
   }
  ],
  "heartbeat": {
   "todayScanned": true,
-  "streakDays": 61,
-  "lastScanDate": "2026-12-23"
+  "streakDays": 62,
+  "lastScanDate": "2026-12-24"
  },
  "recentTools": [
   {
