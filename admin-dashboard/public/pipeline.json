@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-23 08:30",
- "today": "2026-12-23",
+ "generated_at": "2026-12-24 08:30",
+ "today": "2026-12-24",
  "horizon": {
-  "start": "2026-12-23",
-  "end": "2027-01-19",
+  "start": "2026-12-24",
+  "end": "2027-01-20",
   "days": 28
  },
  "channels": [
@@ -47,11 +47,11 @@
    "color": "#1877F2",
    "weekly_target": 2,
    "policy": null,
-   "next14": 0,
+   "next14": 1,
    "weeks": [
     {
      "label": "12/21–12/27",
-     "count": 2,
+     "count": 3,
      "target": 2
     },
     {
@@ -70,7 +70,7 @@
      "target": 2
     }
    ],
-   "gap": true
+   "gap": false
   },
   {
    "id": "ig",
@@ -78,11 +78,11 @@
    "color": "#D6336C",
    "weekly_target": 2,
    "policy": null,
-   "next14": 0,
+   "next14": 1,
    "weeks": [
     {
      "label": "12/21–12/27",
-     "count": 0,
+     "count": 1,
      "target": 2
     },
     {
@@ -101,7 +101,7 @@
      "target": 2
     }
    ],
-   "gap": true
+   "gap": false
   },
   {
    "id": "article",
@@ -225,14 +225,30 @@
  ],
  "days": [
   {
-   "date": "2026-12-23",
-   "weekday": "三",
-   "items": []
-  },
-  {
    "date": "2026-12-24",
    "weekday": "四",
-   "items": []
+   "items": [
+    {
+     "date": "2026-12-24",
+     "channel": "fb",
+     "title": "同一道閱讀題，只是換一個語言問 AI，耗電差了一百七十九倍。",
+     "slug": "",
+     "status": "published",
+     "time": "07:35",
+     "source": "content_published.jsonl（meta_publish）",
+     "_order": 4
+    },
+    {
+     "date": "2026-12-24",
+     "channel": "ig",
+     "title": "同一道閱讀題，只是換一個語言問 AI，耗電差 179 倍",
+     "slug": "w52-external-cost",
+     "status": "published",
+     "time": "07:42",
+     "source": "content_published.jsonl（ig_publish_video）",
+     "_order": 4
+    }
+   ]
   },
   {
    "date": "2026-12-25",
@@ -373,19 +389,14 @@
    "date": "2027-01-19",
    "weekday": "二",
    "items": []
+  },
+  {
+   "date": "2027-01-20",
+   "weekday": "三",
+   "items": []
   }
  ],
  "alerts": [
-  {
-   "level": "amber",
-   "channel": "fb",
-   "msg": "Facebook 未來 14 天沒有任何排程（週目標 2 篇）"
-  },
-  {
-   "level": "amber",
-   "channel": "ig",
-   "msg": "Instagram 未來 14 天沒有任何排程（週目標 2 篇）"
-  },
   {
    "level": "amber",
    "channel": "article",
@@ -438,6 +449,26 @@
  ],
  "recurring_publishers": [],
  "upcoming": [
+  {
+   "date": "2026-12-24",
+   "channel": "fb",
+   "title": "同一道閱讀題，只是換一個語言問 AI，耗電差了一百七十九倍。",
+   "slug": "",
+   "status": "published",
+   "time": "07:35",
+   "source": "content_published.jsonl（meta_publish）",
+   "_order": 4
+  },
+  {
+   "date": "2026-12-24",
+   "channel": "ig",
+   "title": "同一道閱讀題，只是換一個語言問 AI，耗電差 179 倍",
+   "slug": "w52-external-cost",
+   "status": "published",
+   "time": "07:42",
+   "source": "content_published.jsonl（ig_publish_video）",
+   "_order": 4
+  },
   {
    "date": "2026-12-27",
    "channel": "linkedin",

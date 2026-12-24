@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-23T00:30:47Z",
+  "generatedAt": "2026-12-24T00:30:47Z",
   "periods": {
-    "content": "累計至 2026-12-23；近 30 天＝2026-11-23 起",
+    "content": "累計至 2026-12-24；近 30 天＝2026-11-24 起",
     "health": "無",
     "schedule": "事故統計近 30 天；執行紀錄為資料庫保留區間",
-    "management": "2026-10-03 ~ 2026-12-21（80 天）"
+    "management": "2026-10-03 ~ 2026-12-22（81 天）"
   },
   "headline": [
     {
       "key": "content",
       "label": "內容產出",
-      "value": 119,
+      "value": 120,
       "unit": "篇文章",
       "note": "近 30 天新增 11 篇"
     },
@@ -26,26 +26,26 @@
       "label": "未結事故",
       "value": 0,
       "unit": "件",
-      "note": "近 30 天 10 筆告警，涉及 10 支排程"
+      "note": "近 30 天 8 筆告警，涉及 8 支排程"
     },
     {
       "key": "attention",
       "label": "每天在場",
-      "value": 38.6,
+      "value": 39.2,
       "unit": "分鐘（中位數）",
-      "note": "實驗期 37.1 分；26/80 天達標"
+      "note": "實驗期 37.1 分；26/81 天達標"
     }
   ],
   "content": {
-    "articles": 119,
+    "articles": 120,
     "articles30d": 11,
     "newsletters": 44,
     "videos": 46,
     "videos30d": 3,
     "igCards": 67,
-    "socialPosts": 115,
-    "scanDays": 185,
-    "competitorReports": 184,
+    "socialPosts": 116,
+    "scanDays": 186,
+    "competitorReports": 185,
     "insights": 26,
     "monthly": [
       {
@@ -365,6 +365,11 @@
     ],
     "videoList": [
       {
+        "title": "密西根大學實測：同一道題換一種語言，AI 耗電差 179 倍",
+        "date": "2026-12-23",
+        "url": "https://www.youtube.com/watch?v=LCuzsMBWOz8"
+      },
+      {
         "title": "MIT 調查 268 位青年數學家：八成重新考慮要不要留下來",
         "date": "2026-12-21",
         "url": "https://www.youtube.com/watch?v=75YKsiHjjkg"
@@ -373,18 +378,13 @@
         "title": "叫 AI 再檢查一次，為什麼等於沒檢查",
         "date": "2026-12-16",
         "url": "https://www.youtube.com/watch?v=tVI0U13Mlfo"
-      },
-      {
-        "title": "加州立法：AI 客服十五分鐘內要轉真人，否則罰款",
-        "date": "2026-12-09",
-        "url": "https://www.youtube.com/watch?v=Q836f2Cd0Ls"
       }
     ],
     "latest": {
       "article": {
-        "title": "95% 的人不想學 AI，那正是你的窗口",
-        "date": "2026-12-17",
-        "url": "/knowledge/ai-arbitrage-window"
+        "title": "很多企業接受 AI 代理，但你能接受它自己長出組織層級嗎？",
+        "date": "2026-12-22",
+        "url": "/knowledge/org-chart-empty-box"
       },
       "newsletter": "🦞 榕賀觀點 第 44 期 — 2026-12-22",
       "video": {
@@ -407,7 +407,7 @@
         "url": "https://rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.03
+        "seconds": 0.04
       },
       {
         "name": "第二大腦",
@@ -428,14 +428,14 @@
         "url": "https://assess.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.03
+        "seconds": 0.04
       },
       {
         "name": "n8n 自動化",
         "url": "https://n8n.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.03
+        "seconds": 0.06
       },
       {
         "name": "管理後台",
@@ -445,17 +445,17 @@
         "seconds": 0.03
       }
     ],
-    "liveAt": "2026-12-23 00:30 UTC"
+    "liveAt": "2026-12-24 00:30 UTC"
   },
   "schedule": {
-    "incidents30d": 10,
-    "incidentJobs": 10,
-    "incidentDays": 6,
+    "incidents30d": 8,
+    "incidentJobs": 8,
+    "incidentDays": 5,
     "open": 0,
     "types": [
       {
         "type": "script",
-        "count": 5
+        "count": 3
       },
       {
         "type": "unknown",
@@ -472,7 +472,7 @@
     ],
     "executions": 1001,
     "executionsOk": 1000,
-    "executionsFrom": "2026-12-22T12:48:46",
+    "executionsFrom": "2026-12-23T12:20:46",
     "incidents": [
       {
         "job": "e24542af2e15",
@@ -799,12 +799,12 @@
     "jobsEnabled": 84
   },
   "management": {
-    "days": 80,
-    "medianOnline": 38.6,
+    "days": 81,
+    "medianOnline": 39.2,
     "experimentMedian": 37.1,
-    "avgOnline": 44.8,
-    "totalHours": 59.8,
-    "medianVisits": 15.0,
+    "avgOnline": 44.9,
+    "totalHours": 60.6,
+    "medianVisits": 15,
     "perVisit": 2.5,
     "daysUnder30": 26,
     "daily": [
@@ -1207,6 +1207,11 @@
         "date": "2026-12-21",
         "min": 57.6,
         "visits": 19
+      },
+      {
+        "date": "2026-12-22",
+        "min": 47.9,
+        "visits": 17
       }
     ]
   },
@@ -1214,7 +1219,7 @@
     "subscribers": 23,
     "confirmed": 15,
     "pending": 6,
-    "views": 2731,
+    "views": 2747,
     "channelSubscribers": 23
   },
   "rework": {
