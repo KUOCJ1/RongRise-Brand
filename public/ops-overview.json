@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-24T00:30:47Z",
+  "generatedAt": "2026-12-25T00:30:46Z",
   "periods": {
-    "content": "累計至 2026-12-24；近 30 天＝2026-11-24 起",
+    "content": "累計至 2026-12-25；近 30 天＝2026-11-25 起",
     "health": "無",
     "schedule": "事故統計近 30 天；執行紀錄為資料庫保留區間",
-    "management": "2026-10-03 ~ 2026-12-22（81 天）"
+    "management": "2026-10-03 ~ 2026-12-23（82 天）"
   },
   "headline": [
     {
@@ -31,21 +31,21 @@
     {
       "key": "attention",
       "label": "每天在場",
-      "value": 39.2,
+      "value": 38.6,
       "unit": "分鐘（中位數）",
-      "note": "實驗期 37.1 分；26/81 天達標"
+      "note": "實驗期 37.1 分；27/82 天達標"
     }
   ],
   "content": {
     "articles": 120,
     "articles30d": 11,
     "newsletters": 44,
-    "videos": 46,
+    "videos": 47,
     "videos30d": 3,
     "igCards": 67,
-    "socialPosts": 116,
-    "scanDays": 186,
-    "competitorReports": 185,
+    "socialPosts": 117,
+    "scanDays": 187,
+    "competitorReports": 186,
     "insights": 26,
     "monthly": [
       {
@@ -78,10 +78,17 @@
       },
       {
         "month": "2026-12",
-        "count": 10
+        "count": 11
       }
     ],
     "articleList": [
+      {
+        "date": "2026-12-24",
+        "title": "策略層 60% 說省時間，基層 14%：你的 AI 導入只發生在半間公司",
+        "slug": "ai-adoption-half-the-company",
+        "url": "/knowledge/ai-adoption-half-the-company",
+        "cat": "人才策略"
+      },
       {
         "date": "2026-12-22",
         "title": "很多企業接受 AI 代理，但你能接受它自己長出組織層級嗎？",
@@ -354,13 +361,6 @@
         "slug": "ai-permitting-bottleneck",
         "url": "/knowledge/ai-permitting-bottleneck",
         "cat": "社會觀察"
-      },
-      {
-        "date": "2026-09-22",
-        "title": "驗證經濟：當產量變成 19.2 倍，值錢的是「誰說這個可以出貨」",
-        "slug": "verification-economy",
-        "url": "/knowledge/verification-economy",
-        "cat": "AI 轉型"
       }
     ],
     "videoList": [
@@ -388,9 +388,9 @@
       },
       "newsletter": "🦞 榕賀觀點 第 44 期 — 2026-12-22",
       "video": {
-        "title": "MIT 調查 268 位青年數學家：八成重新考慮要不要留下來",
-        "date": "2026-12-21",
-        "url": "https://www.youtube.com/watch?v=75YKsiHjjkg"
+        "title": "密西根大學實測：同一道題換一種語言，AI 耗電差 179 倍",
+        "date": "2026-12-23",
+        "url": "https://www.youtube.com/watch?v=LCuzsMBWOz8"
       },
       "insight": "2026-W52.md"
     }
@@ -414,38 +414,38 @@
         "url": "https://brain.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.12
+        "seconds": 0.11
       },
       {
         "name": "AI 落地頁",
         "url": "https://ai.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.05
+        "seconds": 0.03
       },
       {
         "name": "職能評測",
         "url": "https://assess.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.04
+        "seconds": 0.03
       },
       {
         "name": "n8n 自動化",
         "url": "https://n8n.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.06
+        "seconds": 0.04
       },
       {
         "name": "管理後台",
         "url": "https://admin.rong-rise.com/",
         "code": "401",
         "ok": true,
-        "seconds": 0.03
+        "seconds": 0.02
       }
     ],
-    "liveAt": "2026-12-24 00:30 UTC"
+    "liveAt": "2026-12-25 00:30 UTC"
   },
   "schedule": {
     "incidents30d": 8,
@@ -472,7 +472,7 @@
     ],
     "executions": 1001,
     "executionsOk": 1000,
-    "executionsFrom": "2026-12-23T12:20:46",
+    "executionsFrom": "2026-12-24T12:49:46",
     "incidents": [
       {
         "job": "e24542af2e15",
@@ -799,14 +799,14 @@
     "jobsEnabled": 84
   },
   "management": {
-    "days": 81,
-    "medianOnline": 39.2,
+    "days": 82,
+    "medianOnline": 38.6,
     "experimentMedian": 37.1,
-    "avgOnline": 44.9,
-    "totalHours": 60.6,
-    "medianVisits": 15,
+    "avgOnline": 44.5,
+    "totalHours": 60.8,
+    "medianVisits": 15.0,
     "perVisit": 2.5,
-    "daysUnder30": 26,
+    "daysUnder30": 27,
     "daily": [
       {
         "date": "2026-10-03",
@@ -1212,6 +1212,11 @@
         "date": "2026-12-22",
         "min": 47.9,
         "visits": 17
+      },
+      {
+        "date": "2026-12-23",
+        "min": 14.5,
+        "visits": 9
       }
     ]
   },
@@ -1219,7 +1224,7 @@
     "subscribers": 23,
     "confirmed": 15,
     "pending": 6,
-    "views": 2747,
+    "views": 2752,
     "channelSubscribers": 23
   },
   "rework": {
