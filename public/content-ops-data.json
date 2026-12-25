@@ -1,32 +1,27 @@
 {
- "generatedAt": "2026-12-24T05:20:53Z",
+ "generatedAt": "2026-12-25T05:20:58Z",
  "engine": {
   "name": "小哈內容引擎",
   "startDate": "2026-05-31",
-  "daysRunning": 208
+  "daysRunning": 209
  },
  "stats": {
-  "scanDays": 187,
+  "scanDays": 188,
   "weekArticles": 84,
-  "articles": 120,
-  "newsItems": 83,
-  "newsletterIssues": 44,
+  "articles": 121,
+  "newsItems": 84,
+  "newsletterIssues": 45,
   "subscribers": 23,
   "confirmedSubscribers": 15,
   "videos": 47,
-  "views": 2752,
+  "views": 2766,
   "channelSubscribers": 23,
   "insights": 26,
   "socialPosts": 117,
   "igCards": 67,
-  "competitorReports": 186
+  "competitorReports": 187
  },
  "activity": [
-  {
-   "date": "2026-12-18",
-   "count": 12,
-   "topics": []
-  },
   {
    "date": "2026-12-19",
    "count": 12,
@@ -56,15 +51,20 @@
    "date": "2026-12-24",
    "count": 12,
    "topics": []
+  },
+  {
+   "date": "2026-12-25",
+   "count": 12,
+   "topics": []
   }
  ],
  "latest": {
   "article": {
-   "title": "很多企業接受 AI 代理，但你能接受它自己長出組織層級嗎？",
-   "date": "2026-12-22",
-   "url": "/knowledge/org-chart-empty-box"
+   "title": "策略層 60% 說省時間，基層 14%：你的 AI 導入只發生在半間公司",
+   "date": "2026-12-24",
+   "url": "/knowledge/ai-adoption-half-the-company"
   },
-  "newsletter": "🦞 榕賀觀點 第 44 期 — 2026-12-22",
+  "newsletter": "🦞 榕賀觀點 第 45 期 — 2026-12-25",
   "video": {
    "title": "密西根大學實測：同一道題換一種語言，AI 耗電差 179 倍",
    "date": "2026-12-23",
@@ -76,38 +76,38 @@
   {
    "keyword": "人力資源",
    "icon": "📋",
-   "count": 29,
-   "momentum": "down"
-  },
-  {
-   "keyword": "晶片與算力",
-   "icon": "🔩",
-   "count": 27,
+   "count": 32,
    "momentum": "flat"
   },
   {
    "keyword": "組織與管理",
    "icon": "🏢",
-   "count": 26,
-   "momentum": "down"
+   "count": 27,
+   "momentum": "flat"
+  },
+  {
+   "keyword": "晶片與算力",
+   "icon": "🔩",
+   "count": 24,
+   "momentum": "flat"
   },
   {
    "keyword": "成本與投資",
    "icon": "💰",
-   "count": 19,
-   "momentum": "down"
+   "count": 23,
+   "momentum": "flat"
   },
   {
-   "keyword": "安全與風險",
-   "icon": "🛡️",
-   "count": 14,
-   "momentum": "down"
+   "keyword": "AI Agent",
+   "icon": "🤖",
+   "count": 15,
+   "momentum": "flat"
   }
  ],
  "heartbeat": {
   "todayScanned": true,
-  "streakDays": 62,
-  "lastScanDate": "2026-12-24"
+  "streakDays": 63,
+  "lastScanDate": "2026-12-25"
  },
  "recentTools": [
   {
