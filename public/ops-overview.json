@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-25T00:30:46Z",
+  "generatedAt": "2026-12-26T00:30:21Z",
   "periods": {
-    "content": "累計至 2026-12-25；近 30 天＝2026-11-25 起",
+    "content": "累計至 2026-12-26；近 30 天＝2026-11-26 起",
     "health": "無",
     "schedule": "事故統計近 30 天；執行紀錄為資料庫保留區間",
-    "management": "2026-10-03 ~ 2026-12-23（82 天）"
+    "management": "2026-10-03 ~ 2026-12-24（83 天）"
   },
   "headline": [
     {
       "key": "content",
       "label": "內容產出",
-      "value": 120,
+      "value": 121,
       "unit": "篇文章",
       "note": "近 30 天新增 11 篇"
     },
@@ -24,28 +24,28 @@
     {
       "key": "incidents",
       "label": "未結事故",
-      "value": 0,
+      "value": 1,
       "unit": "件",
-      "note": "近 30 天 8 筆告警，涉及 8 支排程"
+      "note": "近 30 天 9 筆告警，涉及 9 支排程"
     },
     {
       "key": "attention",
       "label": "每天在場",
-      "value": 38.6,
+      "value": 38.0,
       "unit": "分鐘（中位數）",
-      "note": "實驗期 37.1 分；27/82 天達標"
+      "note": "實驗期 37.1 分；28/83 天達標"
     }
   ],
   "content": {
-    "articles": 120,
+    "articles": 121,
     "articles30d": 11,
-    "newsletters": 44,
+    "newsletters": 45,
     "videos": 47,
     "videos30d": 3,
     "igCards": 67,
     "socialPosts": 117,
-    "scanDays": 187,
-    "competitorReports": 186,
+    "scanDays": 188,
+    "competitorReports": 187,
     "insights": 26,
     "monthly": [
       {
@@ -382,11 +382,11 @@
     ],
     "latest": {
       "article": {
-        "title": "很多企業接受 AI 代理，但你能接受它自己長出組織層級嗎？",
-        "date": "2026-12-22",
-        "url": "/knowledge/org-chart-empty-box"
+        "title": "策略層 60% 說省時間，基層 14%：你的 AI 導入只發生在半間公司",
+        "date": "2026-12-24",
+        "url": "/knowledge/ai-adoption-half-the-company"
       },
-      "newsletter": "🦞 榕賀觀點 第 44 期 — 2026-12-22",
+      "newsletter": "🦞 榕賀觀點 第 45 期 — 2026-12-25",
       "video": {
         "title": "密西根大學實測：同一道題換一種語言，AI 耗電差 179 倍",
         "date": "2026-12-23",
@@ -407,51 +407,51 @@
         "url": "https://rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.04
+        "seconds": 0.16
       },
       {
         "name": "第二大腦",
         "url": "https://brain.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.11
+        "seconds": 0.23
       },
       {
         "name": "AI 落地頁",
         "url": "https://ai.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.03
+        "seconds": 0.22
       },
       {
         "name": "職能評測",
         "url": "https://assess.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.03
+        "seconds": 0.11
       },
       {
         "name": "n8n 自動化",
         "url": "https://n8n.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.04
+        "seconds": 0.12
       },
       {
         "name": "管理後台",
         "url": "https://admin.rong-rise.com/",
         "code": "401",
         "ok": true,
-        "seconds": 0.02
+        "seconds": 0.1
       }
     ],
-    "liveAt": "2026-12-25 00:30 UTC"
+    "liveAt": "2026-12-26 00:30 UTC"
   },
   "schedule": {
-    "incidents30d": 8,
-    "incidentJobs": 8,
-    "incidentDays": 5,
-    "open": 0,
+    "incidents30d": 9,
+    "incidentJobs": 9,
+    "incidentDays": 6,
+    "open": 1,
     "types": [
       {
         "type": "script",
@@ -462,18 +462,26 @@
         "count": 2
       },
       {
-        "type": "agent",
+        "type": "config",
         "count": 2
       },
       {
-        "type": "config",
-        "count": 1
+        "type": "agent",
+        "count": 2
       }
     ],
     "executions": 1001,
-    "executionsOk": 1000,
-    "executionsFrom": "2026-12-24T12:49:46",
+    "executionsOk": 997,
+    "executionsFrom": "2026-12-25T12:44:46",
     "incidents": [
+      {
+        "job": "9f40fe2a86f3",
+        "type": "config",
+        "state": "alerted",
+        "first": "2026-12-25 15:20",
+        "closed": "",
+        "error": "RuntimeError: Cron job '9f40fe2a86f3' blocked for safety: base_url 'https://openrouter.ai/api/v1' is not allow"
+      },
       {
         "job": "e24542af2e15",
         "type": "script",
@@ -785,28 +793,20 @@
         "first": "2026-10-17 18:00",
         "closed": "2026-10-20 09:46",
         "error": "RuntimeError: HTTP 401: This API key has expired. Create a new API key in OpenCode Console and replace it in y"
-      },
-      {
-        "job": "04f1195a06a1",
-        "type": "unknown",
-        "state": "resolved",
-        "first": "2026-10-16 10:00",
-        "closed": "2026-10-24 02:57",
-        "error": "RuntimeError: HTTP 402: Insufficient Balance (request_id: 72eff067-bd78-4c90-9226-8c16b9e331b2)"
       }
     ],
-    "jobs": 97,
+    "jobs": 98,
     "jobsEnabled": 84
   },
   "management": {
-    "days": 82,
-    "medianOnline": 38.6,
+    "days": 83,
+    "medianOnline": 38.0,
     "experimentMedian": 37.1,
-    "avgOnline": 44.5,
-    "totalHours": 60.8,
-    "medianVisits": 15.0,
+    "avgOnline": 44.1,
+    "totalHours": 61.1,
+    "medianVisits": 15,
     "perVisit": 2.5,
-    "daysUnder30": 27,
+    "daysUnder30": 28,
     "daily": [
       {
         "date": "2026-10-03",
@@ -1217,6 +1217,11 @@
         "date": "2026-12-23",
         "min": 14.5,
         "visits": 9
+      },
+      {
+        "date": "2026-12-24",
+        "min": 15.3,
+        "visits": 10
       }
     ]
   },
@@ -1224,22 +1229,14 @@
     "subscribers": 23,
     "confirmed": 15,
     "pending": 6,
-    "views": 2752,
+    "views": 2766,
     "channelSubscribers": 23
   },
   "rework": {
     "period": "近 30 天（重工帳本 state/rework_log.jsonl）",
-    "count": 9,
-    "minutes": 150,
+    "count": 6,
+    "minutes": 100,
     "byKind": [
-      {
-        "kind": "deploy",
-        "count": 3
-      },
-      {
-        "kind": "post",
-        "count": 2
-      },
       {
         "kind": "article",
         "count": 2
@@ -1247,30 +1244,17 @@
       {
         "kind": "video",
         "count": 2
+      },
+      {
+        "kind": "post",
+        "count": 1
+      },
+      {
+        "kind": "deploy",
+        "count": 1
       }
     ],
     "items": [
-      {
-        "ts": "2026-11-25 18:21",
-        "kind": "deploy",
-        "what": "6 個 worker profile 的 model.provider 改 custom:opencode-go 後全部還原",
-        "cause": "profile config 沒有 providers 條目，custom: 前綴解析不到，會默默掉到 openrouter fallback",
-        "minutes": 12
-      },
-      {
-        "ts": "2026-11-25 19:45",
-        "kind": "post",
-        "what": "change-your-measuring-stick Drive 批次上傳重跑一次",
-        "cause": "上傳腳本被連跑兩次，同一批 6 檔各建了兩份",
-        "minutes": 3
-      },
-      {
-        "ts": "2026-11-25 21:26",
-        "kind": "deploy",
-        "what": "state.db 精簡化（optimize-storage）排程建立後撤除",
-        "cause": "提案前沒先在副本實測；optimize-storage 回報索引已是最精簡 v23 layout，無可回收",
-        "minutes": 35
-      },
       {
         "ts": "2026-12-04 19:43",
         "kind": "post",
