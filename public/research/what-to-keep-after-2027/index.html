@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2027 之後，我們要為自己留下什麼｜榕耀管顧研究專刊</title>
+<meta name="description" content="2026 年 AI 證了黎曼猜想、找出密碼學弱點。2027 年會決定人類與 AI 的關係走向對立、互補或並存。榕耀管顧研究專刊系列第 5 本。">
+<meta property="og:title" content="2027 之後，我們要為自己留下什麼｜榕耀管顧研究專刊">
+<meta property="og:description" content="2026 年 AI 證了黎曼猜想、找出密碼學弱點。2027 年會決定人類與 AI 的關係走向對立、互補或並存。榕耀管顧研究專刊系列第 5 本。">
+<meta property="og:image" content="https://rong-rise.com/research/what-to-keep-after-2027/og-image.jpg">
+<meta property="og:type" content="article">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;700;900&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --paper: #F7F4EE;
+  --white: #FFFFFF;
+  --navy: #0D2B4E;
+  --gold: #E8912A;
+  --teal: #2EC4B6;
+  --text: #1a1a2e;
+  --text-secondary: #555;
+  --border: #ddd;
+  --card-shadow: 0 1px 4px rgba(0,0,0,0.06);
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  background: var(--paper);
+  color: var(--text);
+  font-family: 'Noto Sans TC', sans-serif;
+  line-height: 1.85;
+  font-size: 16px;
+}
+.container { max-width: 780px; margin: 0 auto; padding: 0 24px; }
+
+/* ===== COVER ===== */
+.cover {
+  background: var(--navy);
+  color: white;
+  padding: 80px 24px 60px;
+  text-align: center;
+}
+.cover .kicker {
+  display: inline-block;
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: 700;
+  color: var(--gold);
+  border: 1px solid rgba(232,145,42,0.4);
+  border-radius: 20px;
+  padding: 6px 18px;
+  margin-bottom: 32px;
+  text-transform: uppercase;
+}
+.cover h1 {
+  font-family: 'Noto Serif TC', serif;
+  font-size: clamp(28px, 5vw, 42px);
+  font-weight: 900;
+  line-height: 1.3;
+  margin-bottom: 16px;
+}
+.cover .subtitle {
+  font-size: 16px;
+  color: rgba(255,255,255,0.7);
+  max-width: 560px;
+  margin: 0 auto 40px;
+  line-height: 1.6;
+}
+.cover .meta {
+  font-size: 12px;
+  color: rgba(255,255,255,0.4);
+}
+.cover .meta span { margin: 0 8px; }
+.cover .series-badge {
+  display: inline-block;
+  background: rgba(46,196,182,0.15);
+  color: var(--teal);
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 12px;
+  margin-bottom: 24px;
+}
+
+/* ===== CONTENT ===== */
+.content { padding: 48px 0 64px; }
+.content .section-title {
+  font-family: 'Noto Serif TC', serif;
+  font-size: clamp(22px, 3.5vw, 28px);
+  font-weight: 700;
+  color: var(--navy);
+  margin: 48px 0 16px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--gold);
+}
+.content .section-title:first-child { margin-top: 0; }
+.content .section-subtitle {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin-bottom: 32px;
+}
+.content h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--navy);
+  margin: 36px 0 12px;
+}
+.content p { margin: 16px 0; color: var(--text); }
+.content p.strong-lead { font-weight: 700; font-size: 17px; }
+.content .gold-line {
+  width: 40px;
+  height: 2px;
+  background: var(--gold);
+  margin: 8px 0 24px;
+}
+
+/* ===== EXHIBIT ===== */
+.exhibit {
+  background: var(--white);
+  border-radius: 12px;
+  border-top: 3px solid var(--gold);
+  padding: 24px;
+  margin: 32px 0;
+  box-shadow: var(--card-shadow);
+}
+.exhibit .exhibit-tag {
+  display: inline-block;
+  background: var(--gold);
+  color: white;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 10px;
+  border-radius: 4px;
+  margin-bottom: 12px;
+  letter-spacing: 1px;
+}
+.exhibit .exhibit-title {
+  font-family: 'Noto Serif TC', serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 16px;
+}
+
+/* ===== QUOTE / CALLOUT ===== */
+.callout {
+  border-left: 3px solid var(--gold);
+  background: linear-gradient(90deg, rgba(232,145,42,0.05), transparent 70%);
+  padding: 16px 20px;
+  margin: 24px 0;
+  border-radius: 0 8px 8px 0;
+}
+.callout p { margin: 4px 0; color: var(--text-secondary); font-size: 15px; }
+
+/* ===== TABLE ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 24px 0;
+  font-size: 14px;
+}
+th {
+  background: var(--navy);
+  color: white;
+  padding: 10px 12px;
+  text-align: left;
+  font-weight: 600;
+}
+td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border);
+}
+tr:hover td { background: rgba(232,145,42,0.04); }
+
+/* ===== CHAPTER QUESTIONS ===== */
+.questions-box {
+  background: rgba(13,43,78,0.03);
+  border: 1px solid rgba(13,43,78,0.08);
+  border-radius: 12px;
+  padding: 24px;
+  margin: 32px 0;
+}
+.questions-box h4 { color: var(--navy); font-size: 15px; margin-bottom: 16px; }
+.questions-box .q-item { margin: 16px 0; }
+.questions-box .q-item strong { color: var(--gold); }
+
+/* ===== FOOTER CTA ===== */
+.cta-section {
+  background: var(--navy);
+  border-radius: 16px;
+  padding: 40px 32px;
+  text-align: center;
+  margin: 48px 0;
+  color: white;
+}
+.cta-section h3 { color: white !important; font-family: 'Noto Serif TC', serif; font-size: 22px; }
+.cta-section p { color: rgba(255,255,255,0.7) !important; margin: 12px 0 24px; font-size: 15px; }
+.cta-section .btn {
+  display: inline-block;
+  background: var(--gold);
+  color: white;
+  font-weight: 700;
+  padding: 12px 32px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 15px;
+  transition: background 0.2s;
+}
+.cta-section .btn:hover { background: #d47d1e; }
+
+/* ===== PRINT ===== */
+@media print {
+  .cover { padding: 40px 24px; }
+  .no-print { display: none !important; }
+  .exhibit { break-inside: avoid; }
+  body { font-size: 14px; }
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 600px) {
+  .cover { padding: 48px 20px 36px; }
+  .content { padding: 32px 0; }
+  .exhibit { padding: 16px; }
+}
+</style>
+</head>
+<body>
+
+<!-- ===== COVER ===== -->
+<section class="cover">
+  <div class="series-badge">榕耀管顧 · 研究專刊系列第 5 本</div>
+  <div class="kicker">WHAT WILL WE KEEP AFTER 2027</div>
+  <h1>2027 之後，<br>我們要為自己留下什麼</h1>
+  <p class="subtitle" style="font-size:18px;color:rgba(255,255,255,0.85);font-weight:500;margin-bottom:12px;">就算 AI 做得比我們好，<br>我們還是要留存這樣的東西</p>
+  <p class="subtitle">2026 年，AI 證了黎曼猜想、找出密碼學弱點。2027 年會決定人類與 AI 的關係走向對立、互補，還是並存。而這件事，不會由技術自己決定。</p>
+  <div class="meta">
+    <span>2026 年 12 月</span><span>·</span><span>榕耀管顧 RongRise Consulting</span>
+  </div>
+</section>
+
+<section class="content">
+<div class="container">
+<p>2026 年 11 月 22 日，馬斯克在 X 上回了一位科學作家一篇關於黎曼猜想的貼文，只寫了兩句：「無可置疑的超級智慧已經降臨。歡迎來到奇點。」</p>
+<p>一個多月後的 12 月 25 日，他又補了一句：「在 2027 年，數位超級智慧會在每一件事上，超過幾乎所有（也許所有）人類。」</p>
+<p>我看著這兩句話，有一種很奇怪的不安。不安的不是「AI 很強」，這件事我們早就知道。不安的是：說這句話的人，今年一月押的是「2026 年底、最晚 2027」，再往前他寫的是 2025、2026。他一直在把日期往前搬。連下判斷的人，自己都在追著自己的判斷跑。12 月初他接受訪問又說了一次「我們正處於奇點之中」，還補了一句：「我們已經在遞迴自我改進裡好一陣子了，只是那個遞迴的時間常數變短了。」他形容超級智慧是「音速海嘯」：一道走得比聲音還快的水牆，「很難對它做出反應」。</p>
+<p>歲末年終，我想把今年看到的事情整理一下，也想把盤旋了一整年的問題寫下來：如果 2027 真的是那一年，我們除了問 AI 還能做什麼，是不是也該問，我們想為自己留下什麼。</p>
+<p>「奇點」這個詞其實不舊。1965 年英國數學家 I.J. Good 先寫下「智慧爆炸」一詞；1993 年 Vernor Vinge 在一場 NASA 研討會上發表〈即將到來的技術奇點〉，把它變成今天的用法；2005 年 Ray Kurzweil 的《The Singularity Is Near》讓它進主流。它在科幻小說裡躺了三十年，今年第一次變成政府新聞稿、模型公司公告和富豪貼文裡的日常詞彙。</p>
+<h2 class="section-title">今年，四座牆被敲出了聲音</h2>
+<p>先說事實。</p>
+<p><strong>黎曼猜想。</strong> 1859 年提出，懸了 167 年，克雷數學研究所七道千禧年大題之一。2026 年 11 月 20 日，Anthropic 的數學家 Levent Alpöge 宣布，他和 Claude 找到了證明。他沒有發論文，而是丟出 1,740 萬行 Lean 形式化程式碼，據說翻成人類可讀的文本會超過 25 萬頁。隔天，Lean 與 Mathlib 社群確認命題與證明都通過核驗。菲爾茲獎得主 James Maynard 說他有 98% 到 99% 的把握。丘成桐說：「數學進入了一個新紀元。」</p>
+<p>同一天，史丹佛的 Ravi Vakil 貼出另一份「全由人類、沒有 AI」的證明，940 頁，作者 Alessandro Masullo 寫了 12 年。貼出大約 8 小時後，數學家已經藉著不同的 AI 模型揪出裡面的疑點。一個是人和 AI 合作、機器逐條核對的程式；一個是人類鑽研 12 年、又被讀者的 AI 抓到問題的手稿。AI 在這場戲裡，同時是證明的人，也是挑錯的人。11 月 25 日，Anthropic 的 Luke Sernau 又用 Claude 把那份證明從 1,740 萬行壓到約 11 萬行，砍掉 98%。</p>
+<p><strong>密碼學。</strong> 12 月 5 日，Anthropic 與 OpenAI 聯合聲明：兩家在測試未發布模型時，各自找到幾套保護網路的密碼學弱點。這些弱點一直都在，只是沒人發現。兩家說，他們把自家系統的後量子密碼遷移，從「還要好幾年」提前到「2027 年上半年」。7 月時，Anthropic 的模型才剛找出一個 NIST 後量子簽章候選演算法的弱點，該演算法幾天後就被團隊撤回。</p>
+<p><strong>AI 對網路的胃口。</strong> 10 月，Anthropic 發了一篇研究：300 億參數以下的小模型，已能完成「自我複製」所需的多數步驟，照這個速度，年底可能達到自主複製。執行長 Dario Amodei 在 9 月的文章寫得更重：六到十二個月內，這樣的蜂群可能用一個洗不掉的 botnet 接管整個網路。</p>
+<p><strong>流體力學。</strong> 9 月 8 日，OpenAI 宣布內部系統解掉 Navier–Stokes 方程，還附上 Lean 證明。三週後，數學界的共識變成：它解掉的可能是克雷題目裡比較寬鬆的版本，跟大多數專家真正在意的那道題還隔著一段。</p>
+<p>這四件事放在一起，我想到的不是「人類輸了」。我想到的是：這些都不是普通的機構。數學界三百年的傳統、現代密碼學的基礎、一個懸了近一世紀的方程。它們以前看起來固若金湯。</p>
+<p>今年，這幾座牆，一座一座被敲出了聲音。</p>
+<p>更值得記一筆的是規則追不上。克雷數學研究所的千禧年大獎有四個條件：論文要登在認可期刊、發表後再等兩年、要被數學界普遍接受、要完整回答問題。黎曼那一組，第一關就過不了，因為它根本不是論文。Imperial College 的 Kevin Buzzard 對 IEEE Spectrum 說：「那些指引，是為另一個時代寫的。」</p>
+<h2 class="section-title">三份時間表，都指著 2027</h2>
+<p>把幾個主流預測排在一起，看日期怎麼移動，比看任何一份都清楚。</p>
+<p>OpenAI 的 Sam Altman 在 2026 年 8 月說，年底前公司會有「一個他自己會叫它 AGI 的內部系統」。Anthropic 的 Dario Amodei 年初說「一到兩年內，也可能更久」，年中改成「2027 到 2028」。Google DeepMind 的 Demis Hassabis 則從 2025 年的「五年到十年」，收到 2026 年 10 月的「兩到三年」。</p>
+<p>第二份不是預測，是一個情境：前 OpenAI 研究者寫的《AI 2027》，把「超人類程式設計師」放在 2027 年 3 月、「人工超級智慧」年底。他們自己說，這只是其中一條路，而且中位數其實往後退了。連最敢寫的人，都承認自己在猜。</p>
+<p>如果不想只看實驗室老闆，預測市場 Metaculus 對「通用 AI」的中位數落在 2030 年 6 月，最大規模的 AI 研究者調查則把「機器在所有任務上贏過人類」的 50% 機率放在 2047 年。</p>
+<p>第三份是時間本身：黎曼被核對、密碼學弱點被找到之後，美國政府 12 月 2 日宣布加速後量子遷移；兩家模型公司說，自家系統的遷移提前到 2027 上半年。連政府和公司的制度調整，都被壓進這一年。</p>
+<p>三份時間表指的是同一件事：這一年的變化，不會等人。</p>
+<h2 class="section-title">但也有人沒有跟著歡呼</h2>
+<p>圖靈獎得主楊立昆（Yann LeCun）在馬斯克貼文幾天後反問：「我今天才知道我們有了超級智慧，可是我們連五級自駕都還沒有。」連一個十七歲孩子練二十小時就會的事，機器還做不到。</p>
+<p>丘成桐說，AI 解題很強，但「提出重大科學問題」是它明顯的短板。Maynard 打了個比方：就算證明成立，AI 也只是跑完最後那一小段，前面漫長而艱難的探索，仍然是人類完成的。Hassabis 說他看今天的模型是「一次預演」，也補了一句，同行們講話「太過確定了」。</p>
+<p>數字也站在謹慎那一邊。史丹佛數位經濟實驗室 8 月用 ADP 的薪資資料做的〈煤礦裡的金絲雀〉，看了幾百萬名美國勞工，結論是：<strong>沒有</strong>發生大規模、全面性的工作消失。但同一份報告裡有一條更大的裂縫：22 到 25 歲、在 AI 高暴露職業的年輕人，就業水位比原本該有的低了 19%，而且從 2025 年第一次記錄到現在，還在一路擴大。資深的人沒有明顯差距。</p>
+<p>全面取代還沒有來，但門已經在收窄了。這不是「AI 搶工作」的老問題，是入口變窄的問題。</p>
+<h2 class="section-title">我們這代的運氣，和年輕人的樓梯</h2>
+<p>我不免想到，我生在這個時代，算是比較幸運的一群。</p>
+<p>我的顧問與人資生涯二十五年，剛好橫跨兩個交界。Y2K 那幾年，商業環境從工業時代走進數位時代；現在我們又從數位時代走進 AI 的時代。研究技術革命的 Carlota Perez 把兩百多年的技術變遷分成五次浪潮，每一次都像這樣：新技術進來，舊的做事方法被拆掉，過一段時間，制度、教育、企業組織才會跟上。</p>
+<p>好處是，我們有橫跨不同世代的經驗。我們用紙本跑過簽呈，看過 Excel 第一次進公司，也經歷過網路泡沫；知道實體世界怎麼運作，知道一個決定從簽核到落地會經過幾個人的手。</p>
+<p>但這份好運的另一面，是我真的會擔心現在的年輕人。</p>
+<p>「AI 會創造更多工作」是對的。世界經濟論壇《2025 未來就業報告》估計，到 2030 年全球消失 9,200 萬個工作、新增 1.7 億個，淨增 7,800 萬。帳面是成長。但帳面看不出新人的位置：史丹佛那份報告的細節是，年輕人的落差主要來自「聘僱變少了」，不是「開除了更多人」。</p>
+<p>過去企業讓新人從打雜、查資料、寫紀錄開始，一邊做一邊學判斷，三年後才能獨立。現在那幾件事剛好是 AI 最擅長的。公司省下第一階的樓梯，年輕人也失去那個可以跌倒的地方。</p>
+<p>我們這一代有樓梯可以走。他們沒有。</p>
+<h2 class="section-title">2027 要決定的，不是技術</h2>
+<p>所以我不覺得 2027 只是「AI 變多強」的一年。它更像一個分岔：接下來人類與 AI 的關係會走向對立、互補，還是並存。</p>
+<p>我的看法是：這三種關係不會由技術自己決定，要由人決定。我們今年自己在內部講過一句話：<strong>AI-native 是一個範圍問題，不是狀態問題。</strong> 判斷方法很土：打開上個月的簽核紀錄，列出那些「沒有某個人就不會發生」的決定。那張清單，就是這家公司還沒交給 AI 的範圍。</p>
+<p>把這張清單放到 2027 的尺度，會變成兩個很難的問題。第一個：我們要不要用 AI 的能力來決定，要交辦什麼給它。第二個：我們要留存什麼樣的人性價值，來設計我們的工作和生活場域。</p>
+<p>兩個問題看起來是反的，其實是同一件事的兩面：你願意交出去多少，就等於你決定要留多少。</p>
+<p>在企業現場，這三個詞很具體。對立的版本，是把 AI 當成砍人的理由，會議室裡講的是「這個位置 AI 可以做」，心裡算的是成本。互補的版本，是 AI 做第一版、人做最後判斷，報價單、企劃、會議紀錄都是，關鍵是最後一步不能省。並存的版本最少見：有些事我們就是不交給 AI，例如新人被師傅罵兩次才學會的那件事，例如一個客戶找你，並不是因為你需要立刻有答案。</p>
+<p>三種姿態可以同時在一家公司裡。2027 年要選的重點在比例。</p>
+<p>把鏡頭拉回台灣。我們在這一波 AI 硬體供應鏈上站的位置很好，熟悉的是品質、效率、交期這一整套工業時代的量尺。但這一輪的競爭，越來越像在比另一種東西：誰先看懂什麼該自己做、什麼該交給機器。這件事沒有產線，也沒有交期。</p>
+<h2 class="section-title">效率之外，我們一直在保留一些東西</h2>
+<p>在談「留下什麼」之前，我想先講三個例子。</p>
+<p><strong>繪畫沒有因為攝影消失。</strong> 攝影從底片到手機，已經幾千萬畫素，但繪畫還在。攝影剛出現時，很多人說繪畫要死了；結果畫家開始畫攝影拍不出來的東西。Walter Benjamin 用的詞是「靈光」：一件事物在它所在之處、只發生一次的那種東西。機械可以大量複製影像，複製不來的，是人站在那幅畫前面。</p>
+<p><strong>人類仍然熱愛跑步。</strong> 汽車、高鐵、飛機都比腿快。但今年 12 月 20 日的台北馬拉松，有 7 萬 9,115 人報名抽籤，2.8 萬個名額，全馬中籤率 18.7%；東京馬拉松今年替日本帶來約 790 億日圓的經濟效益。汽車沒有取代跑步，因為跑步從來不是為了有效率抵達；我們跑，是因為想跑。</p>
+<p><strong>我們仍然保存金字塔和萬里長城。</strong> 人類可以蓋 101、哈里發塔，可以蓋得更高、更堅固。但聯合國教科文組織的世界遺產名錄，到今年 7 月已有 1,273 處；金字塔和長城都還在。</p>
+<p>這三件事有一個共通點：它們都不是因為效率被留下來的。它們是被「選擇」留下來的。因為我們生而為人，在這個世界上有更多的選擇和更多的體驗。</p>
+<p>二十世紀的思想家早就問過這題。漢娜·鄂蘭把人的活動分成三種：為了活下去的「勞動」、做出能留下來的東西的「工作」、在人之間開啟新事物的「行動」。她說，只有最後一種，才真正對應人「生而為人」的部分。伊凡·伊里奇問的更直白：工具超過某個尺度，就會反過來決定人；他問的從來不是「這個工具能做什麼」，而是「它讓人變成什麼」。尼爾·波斯特曼在《科技壟斷》裡說得更直接：當工具壟斷了時代，人不再問「該不該用」，只剩「怎麼用」。弗洛姆用兩個詞說同一件事：你是「擁有」，還是「存在」。</p>
+<p>這些問題在 AI 之前就有人問；只是今年，我們被迫要回答。</p>
+<h2 class="section-title">對管理者來說，這題躲不掉</h2>
+<p>如果這些問題對個人成立，對企業就更成立。</p>
+<p>企業會被迫做兩種決定。一種是範圍的決定：哪些事交給 AI 做到 80 分就好，哪些事非人不可。這不是「信任」的問題，是「驗證成本」的問題：驗證成本低，可以多授權；高，就要收緊。</p>
+<p>另一種是設計的決定：要不要刻意保留一些慢的東西。新人學技術的那三年、客戶出問題時一個真人出來道歉、最後簽字那一筆。這些都不效率。但正因為不效率，它們才在 AI 時代變成一家公司真正剩下的差異。</p>
+<p>我們自己也在這條路上走。公司現在有六位 AI 員工、八十幾支排程，內容、研究、監控、檢查都交給它們。我們學到最有用的兩個字是「範圍」：每當想多讓它做一件事，都必須先講清楚，哪一件事我們決定留著自己做。</p>
+<p>我沒有答案，但有幾題可以拿回公司問自己：</p>
+<p style="margin:6px 0;">一、列出「沒有某個人就不會發生」的決定。這張清單有多長？</p>
+<p style="margin:6px 0;">二、如果這張清單全部交給 AI，哪些你今天還睡得著，哪些睡不著？</p>
+<p style="margin:6px 0;">三、你的公司還有沒有給新人走的樓梯？</p>
+<h2 class="section-title">最後</h2>
+<p>就算 AI 做得比我們好，我們還是要留存這樣的東西。</p>
+<p>就像我們可以蓋出 101、哈里發塔，仍然會保存埃及金字塔或萬里長城。不是因為它們比較高，是因為那裡面有人在。</p>
+<p>2027 之後，要思考的方向有兩個：除了更了解 AI，要更了解我們要留存什麼給人類。</p>
+<p>那件事，我們得先自己選。畢竟我們可以蓋出 101，也可以留下金字塔；可以讓 AI 做事，也可以決定哪一件事不讓它做。</p>
+<h2 class="section-title">資料來源</h2>
+<p style="font-size:14px;color:var(--text-secondary);">本刊數字與日期均查證至原始報導或官方新聞稿。以下為主要來源。</p>
+<div class="source-list">
+<p style="font-size:13px;line-height:1.7;margin:8px 0;color:var(--text-secondary);">Nature，〈Mathematicians astounded by AI and human-written proofs of iconic Riemann hypothesis〉，2026-11-20。https://www.nature.com/articles/d41586-026-03812-7</p>
+<p style="font-size:13px;line-height:1.7;margin:8px 0;color:var(--text-secondary);">Scientific American，〈The AI Riemann hypothesis proof is true, independent mathematicians confirm〉，2026-11-20。https://www.scientificamerican.com/article/the-ai-riemann-hypothesis-proof-is-almost-certainly-true-independent-mathematicians-attest/</p>
+<p style="font-size:13px;line-height:1.7;margin:8px 0;color:var(--text-secondary);">Science，〈Inside the global effort to make sense of AI's massive Riemann proof〉，2026-11-30。https://www.science.org/content/article/inside-global-effort-make-sense-ai-s-massive-riemann-proof</p>
+<p style="font-size:13px;line-height:1.7;margin:8px 0;color:var(--text-secondary);">IEEE Spectrum，〈Inside the Riemann AI Proof Shaking Prime Number Theory〉，2026-12-02。https://spectrum.ieee.org/riemann-ai-proof</p>
+<p style="font-size:13px;line-height:1.7;margin:8px 0;color:var(--text-secondary);">科技日報，〈「数学进入了一个新纪元」，丘成桐等三位数学家回应 AI 辅助证明黎曼猜想〉，2026-11-23。https://www.ncsti.gov.cn/kjdt/kjrd/rgzn_kjrd/202611/t20261123_264913.html</p>
+<p style="font-size:13px;line-height:1.7;margin:8px 0;color:var(--text-secondary);">Anthropic 與 OpenAI 聯合聲明，〈Joint statement from Anthropic and OpenAI on recent advances in cryptography〉，2026-12-05。https://www.anthropic.com/news/joint-statement-cryptography</p>
+<p style="font-size:13px;line-height:1.7;margin:8px 0;color:var(--text-secondary);">OpenAI，〈On the Navier–Stokes Millennium Prize Problem〉，2026-09-08。https://openai.com/index/navier-stokes-solution/</p>
+<p style="font-size:13px;line-height:1.7;margin:8px 0;color:var(--text-secondary);">Scientific American，〈Did OpenAI solve the wrong Navier-Stokes problem?〉，2026-09-21。https://www.scientificamerican.com/article/did-openai-solve-the-wrong-navier-stokes-problem/</p>
+<p style="font-size:13px;line-height:1.7;margin:8px 0;color:var(--text-secondary);">Reuters／Telegraph India，〈Anthropic warns AI models could spawn self-replicating botnets〉，2026-10-13。https://www.telegraphindia.com/business/anthropic-warns-ai-models-could-spawn-self-replicating-botnets-to-hijack-internet-connected-devices/cid/2184583</p>
+<p style="font-size:13px;line-height:1.7;margin:8px 0;color:var(--text-secondary);">El Cronista（引述 Yann LeCun 回應馬斯克），2026-11-25。https://www.cronista.com/en/today/elon-musk-tesla-and-spacex-chief-on-ai-unequivocal-super-intelligence-has-arrived-welcome-to-the-singularity/</p>
+<p style="font-size:13px;line-height:1.7;margin:8px 0;color:var(--text-secondary);">CellCog 整理馬斯克 2026-11-22 與 2026-12-25 X 貼文。https://cellcog.ai/blog/elon-musk-superintelligence-singularity/</p>
+<p style="font-size:13px;line-height:1.7;margin:8px 0;color:var(--text-secondary);">Stanford Digital Economy Lab，〈Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence〉，2026-08。https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/</p>
+<p style="font-size:13px;line-height:1.7;margin:8px 0;color:var(--text-secondary);">World Economic Forum，《The Future of Jobs Report 2025》，2025-01-07。https://www.weforum.org/publications/the-future-of-jobs-report-2025</p>
+<p style="font-size:13px;line-height:1.7;margin:8px 0;color:var(--text-secondary);">AI 2027（Daniel Kokotajlo 等），2025-04。https://ai-2027.com/</p>
+<p style="font-size:13px;line-height:1.7;margin:8px 0;color:var(--text-secondary);">Wall Street Journal 報導 Hassabis「兩到三年」，2026-10-21（轉引自 FourWeekMBA 追蹤表）。https://fourweekmba.com/agi-timelines-tracker/</p>
+<p style="font-size:13px;line-height:1.7;margin:8px 0;color:var(--text-secondary);">Nature 社論，〈'Mathocalypse' 2026: frontier AI labs must follow the norms of science〉，2026。https://www.nature.com/articles/d41586-026-03980-6</p>
+<p style="font-size:13px;line-height:1.7;margin:8px 0;color:var(--text-secondary);">臺北市政府，2026 台北馬拉松報名新聞稿，2026-12-20。https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&s=944C7E4DC735748B</p>
+<p style="font-size:13px;line-height:1.7;margin:8px 0;color:var(--text-secondary);">工商時報，〈8 萬人搶跑台北馬！〉，2026-12-23。https://www.ctee.com.tw/news/20261223701536-430503</p>
+<p style="font-size:13px;line-height:1.7;margin:8px 0;color:var(--text-secondary);">UNESCO 世界遺產名錄（2026 年 7 月後 1,273 處）。https://whc.unesco.org/en/list/</p>
+<p style="font-size:13px;line-height:1.7;margin:8px 0;color:var(--text-secondary);">書目：Walter Benjamin〈機械複製時代的藝術作品〉1936；Hannah Arendt《人的條件》1958；Ivan Illich《Tools for Conviviality》1973；Erich Fromm《To Have or To Be?》1976；Carlota Perez《Technological Revolutions and Financial Capital》2002。</p>
+</div>
+<div class="questions-box">
+<h4>留給讀者的一個問題</h4>
+<div class="q-item"><strong>你的公司裡，哪一件事是你決定不交給 AI 的？</strong>那張「沒有某個人就不會發生」的清單有多長，決定這家公司會變成什麼樣子。</div>
+</div>
+
+<div class="cta-section">
+  <h3>想聊聊 2027 的人機分工嗎？</h3>
+  <p>這篇的判斷來自榕耀管顧在 AI 轉型與人機協作上的第一線觀察。如果你正在思考哪些事該交給 AI、哪些要留給人，我們可以陪你一起找出最值得先做的那一步。</p>
+  <a href="https://rong-rise.com/about/#contact" class="btn" target="_blank">預約免費諮詢</a>
+</div>
+
+<p style="text-align:center;margin:24px 0 0;"><a href="/research/" style="color:#0D2B4E;font-size:14px;">← 回研究專刊</a></p>
+
+</div>
+</section>
+
+</body>
+</html>

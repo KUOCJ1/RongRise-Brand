@@ -23,6 +23,15 @@ const categories = ["全部", "AI 轉型", "管理心理學", "課程設計", "�
 
 const articles: Article[] = [
   {
+    slug: "what-to-keep-after-2027",
+    cat: "AI 趨勢",
+    title: "2027 之後，我們要為自己留下什麼",
+    date: "2026-12-27",
+    readTime: "4 分鐘",
+    excerpt: "今年 AI 證了黎曼猜想、找出密碼學弱點、把「超智慧」變成日常詞彙。2027 年會決定人類與 AI 的關係走向對立、互補或並存。這題不是技術決定的：我們要留下哪些不效率、卻值得的東西。",
+    tags: ["AI", "2027", "奇點", "人性", "管理"],
+  },
+  {
     slug: "ai-adoption-half-the-company",
     cat: "人才策略",
     title: "策略層 60% 說省時間，基層 14%：你的 AI 導入只發生在半間公司",

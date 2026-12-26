@@ -29,6 +29,17 @@ interface ResearchPaper {
 
 const papers: ResearchPaper[] = [
   {
+    title: "2027 之後，我們要為自己留下什麼",
+    sub: "就算 AI 做得比我們好，我們還是要留存這樣的東西",
+    series: "研究專刊系列第 5 本",
+    desc: "2026 年 AI 證了黎曼猜想、找出密碼學弱點。2027 年會決定人類與 AI 的關係走向對立、互補或並存。本書從今年四座被敲出裂縫的牆談起，回到管理現場：哪些事交給 AI 做到八十分就好，哪些事非人不可。",
+    wordCount: "4,000 字",
+    date: "2026.12",
+    href: "/research/what-to-keep-after-2027/",
+    isNew: true,
+    tags: ["AI 趨勢", "2027", "奇點", "人性", "管理"],
+  },
+  {
     title: "人類與 AI 的授權悖論",
     sub: "你交給 AI 的工作越長，你越驗不動它",
     series: "研究專刊系列第 4 本",
@@ -37,7 +48,7 @@ const papers: ResearchPaper[] = [
     date: "2026.10",
     href: "/research/authorization-paradox/",
     hrefAlt: { label: "⚡ 精華版（7 分鐘）", url: "/research/authorization-paradox/highlights/" },
-    isNew: true,
+    isNew: false,
     tags: ["授權悖論", "AI 治理", "審核機制", "代理 AI"],
   },
   {

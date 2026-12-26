@@ -311,6 +311,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // highlights 只在該專刊真的有精華版時才列入（否則 sitemap 會出現 404）
   const researchPages: MetadataRoute.Sitemap = (
     [
+      { slug: "what-to-keep-after-2027", date: "2026-12-27", highlights: false },
       { slug: "authorization-paradox", date: "2026-10-20", highlights: true },
       { slug: "mental-bandwidth-curse", date: "2026-09-07", highlights: true },
       { slug: "ai-agent-performance-management", date: "2026-08-15", highlights: false },
