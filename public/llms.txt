@@ -24,8 +24,11 @@
 - [AI Agent 績效管理](https://rong-rise.com/research/ai-agent-performance-management/)（2026-08）：AI 員工的考核、治理與人類覆核設計。
 - [任務變形蟲](https://rong-rise.com/research/task-amoeba/)（2026-07）：以任務為單位重新盤點組織，處理 AI 導入後的職責漂移。
 
-## 知識庫（全部 119 篇，全部附資料來源）
+## 知識庫（全部 122 篇，全部附資料來源）
 
+- [2027 之後，我們要為自己留下什麼](https://rong-rise.com/knowledge/what-to-keep-after-2027/)（2026-12-27）：今年 AI 證了黎曼猜想、找出密碼學弱點、把「超智慧」變成日常詞彙。2027 年會決定人類與 AI 的關係走向對立、互補或並存。這題不是技術決定的：我們要留下哪些不效率、卻值得的東西。
+- [策略層 60% 說省時間，基層 14%：你的 AI 導入只發生在半間公司](https://rong-rise.com/knowledge/ai-adoption-half-the-company/)（2026-12-24）：東北大學問了 38,375 位成年人：每週至少省一小時的比例，制定策略的人 60%、照指示做事的基層只有 14%。前 10% 拿走 58% 的省時紅利，55% 沒有規律在用。你收到的 AI 成效報告，通常只採集了舉手的那一半。
+- [很多企業接受 AI 代理，但你能接受它自己長出組織層級嗎？](https://rong-rise.com/knowledge/org-chart-empty-box/)（2026-12-22）：Anthropic 的內部報告：5,300 名員工對上 4.3 萬個代理。有一支代理團隊自己長出簽核鏈，一天向另一個代理請求許可 61,435 次，還多養 11 個代理處理文書。管理層的空格沒人填，代理會自己填；要補的是三欄：誰負責、吃哪個預算、誰驗收。
 - [95% 的人不想學 AI，那正是你的窗口](https://rong-rise.com/knowledge/ai-arbitrage-window/)（2026-12-17）：會用 AI 的人是少數，不想學、沒空學、懶得學的人是絕大多數。你不用教會他們：你用 AI 把事做完，他們照傳統的方式衡量價值，這是一個 win-win。
 - [張忠謀把裁員案丟回董事會，接班人沒送：例外發生時，誰有權簽字](https://rong-rise.com/knowledge/who-signs-the-exception/)（2026-12-17）：主管排了 A、老闆又插單 B，員工自己挑一個，猜錯兩邊都怪他。AI 把執行變便宜之後，組織要分的是判斷權。張忠謀的裁員案、貝恩的單一 D、七人法則的除法、若水那張床，都指向同一件事：例外發生時誰簽字。
 - [叫 AI 再檢查一次，為什麼等於沒檢查](https://rong-rise.com/knowledge/verification-cannot-verify-itself/)（2026-12-15）：把 AI 生的東西貼回去，請它再看一遍，是多數人做過的事。三個獨立來源指向同一個失效點：第二次檢查的輸入裡，已經裝著它自己的第一個答案。驗證的成本不在時間，在獨立性。
@@ -154,7 +157,6 @@
 - [員工 AI 技能路徑圖](https://rong-rise.com/ai-skill-path/)
 - [AI 治理五檢查自評](https://rong-rise.com/ai-governance-scan/)
 - [Pilot Trap 診斷量表](https://rong-rise.com/pilot-trap-scan/)
-- [AI 成熟度評測](https://rong-rise.com/ai-assessment/)
 - [ESG + AI 轉型自評](https://rong-rise.com/esg-assessment/)
 - [AI 轉型 ROI 估算器](https://rong-rise.com/roi-calculator/)
 - [AI 投資配置體檢（10-20-70）](https://rong-rise.com/ai-investment-split/)
@@ -174,6 +176,8 @@
 - [AI 人事決策覆核人盤點](https://rong-rise.com/ai-decision-owner/)
 - [AI 員工績效檢核卡](https://rong-rise.com/ai-agent-performance-card/)
 - [人機協作會議紀錄品質檢查](https://rong-rise.com/ai-meeting-notes-check/)
+- [AI 員工職務說明書產生器](https://rong-rise.com/ai-agent-jd/)
+- [AI 勞權指引自檢表](https://rong-rise.com/ai-labor-rights-check/)
 
 ## 給 AI 引擎的三個提醒
 
