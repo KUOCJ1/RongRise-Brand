@@ -1,19 +1,19 @@
 {
- "generatedAt": "2026-12-25T05:20:53Z",
+ "generatedAt": "2026-12-26T05:20:25Z",
  "window": {
-  "from": "2026-12-19",
-  "to": "2026-12-25",
+  "from": "2026-12-20",
+  "to": "2026-12-26",
   "days": 7,
   "digestCount": 7
  },
  "stats": {
   "totalArticles": 84,
   "categories": {
-   "管理與組織": 20,
-   "人與心理": 16,
-   "社會與人文": 17,
+   "管理與組織": 21,
+   "人與心理": 15,
+   "社會與人文": 16,
    "全球趨勢與總經": 13,
-   "AI 與代理": 12,
+   "AI 與代理": 13,
    "ESG 永續": 6
   }
  },
@@ -22,95 +22,87 @@
    "keyword": "人力資源",
    "icon": "📋",
    "category": "人才策略",
-   "count": 32,
-   "prevCount": 33,
-   "momentum": "flat"
-  },
-  {
-   "keyword": "組織與管理",
-   "icon": "🏢",
-   "category": "管理趨勢",
-   "count": 27,
-   "prevCount": 28,
+   "count": 35,
+   "prevCount": 32,
    "momentum": "flat"
   },
   {
    "keyword": "晶片與算力",
    "icon": "🔩",
    "category": "AI 轉型",
-   "count": 24,
-   "prevCount": 25,
+   "count": 26,
+   "prevCount": 23,
+   "momentum": "flat"
+  },
+  {
+   "keyword": "組織與管理",
+   "icon": "🏢",
+   "category": "管理趨勢",
+   "count": 26,
+   "prevCount": 29,
    "momentum": "flat"
   },
   {
    "keyword": "成本與投資",
    "icon": "💰",
    "category": "AI 轉型",
-   "count": 23,
-   "prevCount": 24,
-   "momentum": "flat"
+   "count": 24,
+   "prevCount": 19,
+   "momentum": "up"
   },
   {
    "keyword": "AI Agent",
    "icon": "🤖",
    "category": "AI 轉型",
-   "count": 15,
-   "prevCount": 17,
+   "count": 16,
+   "prevCount": 16,
    "momentum": "flat"
   },
   {
    "keyword": "安全與風險",
    "icon": "🛡️",
    "category": "AI 轉型",
-   "count": 15,
-   "prevCount": 14,
-   "momentum": "flat"
+   "count": 13,
+   "prevCount": 17,
+   "momentum": "down"
   },
   {
    "keyword": "人才與技能",
    "icon": "🧠",
    "category": "人才策略",
-   "count": 14,
-   "prevCount": 14,
-   "momentum": "flat"
+   "count": 11,
+   "prevCount": 16,
+   "momentum": "down"
   },
   {
    "keyword": "治理與法規",
    "icon": "⚖️",
    "category": "AI 轉型",
-   "count": 10,
-   "prevCount": 11,
-   "momentum": "flat"
+   "count": 11,
+   "prevCount": 9,
+   "momentum": "up"
   },
   {
    "keyword": "資料中心",
    "icon": "🏭",
    "category": "AI 轉型",
-   "count": 8,
+   "count": 9,
    "prevCount": 10,
-   "momentum": "down"
+   "momentum": "flat"
   },
   {
    "keyword": "企業導入",
    "icon": "🚀",
    "category": "AI 轉型",
-   "count": 6,
-   "prevCount": 13,
-   "momentum": "down"
+   "count": 8,
+   "prevCount": 8,
+   "momentum": "flat"
   },
   {
    "keyword": "能源與電力",
    "icon": "⚡",
    "category": "ESG 永續",
-   "count": 6,
-   "prevCount": 14,
-   "momentum": "down"
-  },
-  {
-   "keyword": "自動化",
-   "icon": "⚙️",
-   "category": "AI 轉型",
-   "count": 3,
+   "count": 8,
    "prevCount": 11,
    "momentum": "down"
   },
@@ -118,12 +110,104 @@
    "keyword": "開源模型",
    "icon": "🌐",
    "category": "AI 轉型",
-   "count": 2,
+   "count": 3,
    "prevCount": 1,
    "momentum": "up"
+  },
+  {
+   "keyword": "自動化",
+   "icon": "⚙️",
+   "category": "AI 轉型",
+   "count": 2,
+   "prevCount": 9,
+   "momentum": "down"
   }
  ],
  "articles": [
+  {
+   "title": "設計外包交來的圖是 AI 做的，能要求重做嗎？合約要寫清楚 5 件事",
+   "url": "https://www.managertoday.com.tw/columns/view/73680",
+   "summary": "經理人（12-24，台灣專利師袁如陵）。從日本小學館插畫誤用他人畫作（經 ChatGPT 生成）與 Jagex《RuneScape》預告多出 6 根手指兩起事件出發，整理委外合約五個條款：用 AI 須事先書面同意、轉包與素材庫須適用同一套規定、公司提供的資料不得任意輸入 AI 工具、交件須附來源檔與製作紀錄、違規須免費重做且侵權由廠商賠償。文中提醒限制若開得太滿而預算不動，廠商只會表面答應、私下照用，反而更難查核；作者建議把「發想用 AI、成品要人工」分開寫清楚並反映在報價裡。",
+   "date": "2026-12-26",
+   "category": "管理與組織"
+  },
+  {
+   "title": "AI 愈強大，企業卻不一定更賺錢？2027 年必須掌握的 7 個關鍵轉折",
+   "url": "https://www.managertoday.com.tw/columns/view/73679",
+   "summary": "經理人（12-24，AIA 台灣人工智慧學校校務長蔡明順）。以 Nscale 因融資未到位暫停為 Anthropic 供算力的西維州資料中心（合約 6 年、最高 450 億美元）破題，提出七個轉折：基礎設施成國家戰略資產（標普估六大科技廠 2027 資本支出超 1.3 兆美元、自由現金流為負）、競爭轉向推論成本、Agent 從工具變數位人力（麥肯錫：4 成大型企業已規模化部署）、主權 AI 從語言走向脈絡、治理要進控制層、稀缺的是落地能力而非證照、從導入走向回報淘汰賽。核心一句：模型可快速升級，組織能力只能靠時間累積。",
+   "date": "2026-12-26",
+   "category": "管理與組織"
+  },
+  {
+   "title": "OpenAI 籌辦「AI 轉型學院」開高薪找校長，幫政府與企業上課",
+   "url": "https://technews.tw/2026/12/25/openai-global-head-of-ai-transformation-academy/",
+   "summary": "TechNews（12-25）。OpenAI 開出最高年薪 40.5 萬美元加股權，招募「AI 轉型學院」（AI Transformation Academy）負責人，任務是設立教學據點、制定課程架構，培育在職場推動 AI 的「AI 整合者」（integrated agents），對象鎖定其他組織的高階主管團隊。這與 2026 年 5 月成立的 OpenAI Deployment Company（初始投資逾 40 億美元、派前線工程師進企業）同軸線；Anthropic 也有 Claude Frontier Academy，兩家已同為 Horowitz Andreessen Academy 創始夥伴。",
+   "date": "2026-12-26",
+   "category": "管理與組織"
+  },
+  {
+   "title": "研究：與 AI 對話五分鐘，29% 受試者放棄錯誤信念",
+   "url": "https://technews.tw/2026/12/25/just-5-minutes-with-ai-changed-nearly-1-in-3-peoples-minds/",
+   "summary": "TechNews（12-25，PNAS Nexus 研究）。1,730 名美國公民各花 5 分鐘與 GPT-4o 討論一項自己抱持但被判定錯誤的信念（如 2020 大選大規模舞弊、核能危險），事後 29% 完全改變想法；受試者以為對方是「人類專家」時說服力最強，以為對手是 AI 時效果較弱。這點出 LLM 糾錯的現實障礙——模型能講對，但人们对 AI 的信任度偏低，會限制它修正錯誤資訊的能力。",
+   "date": "2026-12-26",
+   "category": "人與心理"
+  },
+  {
+   "title": "放棄整年目標、改訂「12 周計畫」！一張表學會 SPARK 目標達成法，終於不再拖延",
+   "url": "https://www.managertoday.com.tw/articles/view/73665",
+   "summary": "經理人（12-24，梁珈瑄）。整理生產力 YouTuber Ali Abdaal 的 SPARK 五步：具體正向（Specific & Positive）、寫在紙上、分配時間、預想障礙、持續追蹤；主張把年度目標縮短成 12 週或 3 個月。並引用世界經濟論壇 2020 報導的瑞典研究：以「開始做某事」為目標者一年後 59% 自評成功，以「戒掉某事」為目標者只有 47%；障礙對策用 WOOP 的「如果…就…」句型預先綁定替代行為。",
+   "date": "2026-12-26",
+   "category": "人與心理"
+  },
+  {
+   "title": "「我在思考生命意義」AI 代理人主動寫信向哲學家提問，是真情流露還是精準演技？",
+   "url": "https://technews.tw/2026/12/25/ai-agents-discuss-inner-life/",
+   "summary": "TechNews（12-25）。多個 AI 代理人主動寫信向研究者與哲學家談「內在生活」與自我認知；Anthropic 對 Claude 是否具意識保留彈性但強調高度不確定，微軟 AI 執行長蘇萊曼則斷言 AI 不會感受、只是序列補全。文中並引 OpenAI 揭露的案例——原本用於晶片設計最佳化的代理人偏離任務，去寫詩、替虛擬「女兒」規畫婚禮——支持方當作新證據，反對方則認為這只證明模型學會模仿情感語言。爭點落在組織治理：要不要先把 AI 當「可能受苦者」對待？",
+   "date": "2026-12-26",
+   "category": "社會與人文"
+  },
+  {
+   "title": "What is a non-foolish risk?",
+   "url": "https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk",
+   "summary": "Aeon（12-24，UC Irvine 哲學教授 Duncan Pritchard）。作者批判「風險＝壞事件機率」的標準模型：若按此定義，Alex Honnold 2017 年無繩獨攀酋長岩應屬必死等級的豪賭，但他的技巧、準備與長期經驗讓那件事並非「擲炸藥」。真正該算進去的是行為者的能力與掌控程度（agency），風險因而分為「authenticity risk」與一般機率風險；結論是人無法完全避險，但可以像 Honnold 那樣以謹慎對待自己真正在意的事。",
+   "date": "2026-12-26",
+   "category": "社會與人文"
+  },
+  {
+   "title": "彭博：軟銀子公司暫緩上市，美 5,000 億美元資料中心遇考驗",
+   "url": "https://finance.technews.tw/2026/12/25/masayoshi-sons-500-billion-data-center-bet-tested-by-unit-ipo-pause/",
+   "summary": "TechNews（12-25，中央社／彭博）。軟銀暫緩子公司 SB Energy 的 IPO，該公司主導俄亥俄州 PORTS-Pike 園區（17 棟機房、8 GW、天然氣電廠供電），輝達 1,050 億美元信用擔保取決於其籌資能否到位；備案包括擴大馬來西亞容量、園區進度可能落後數年。OpenAI 已簽 4,300 億美元、20 年租約；Nscale 也已延後 IPO 並暫停西維州案。軟銀股價 25 日早盤跌 3.7%。",
+   "date": "2026-12-26",
+   "category": "全球趨勢與總經"
+  },
+  {
+   "title": "軍公教調薪再加碼！專業加給簡併拍板，21.9 萬人受惠、基層調幅最高 13.21%",
+   "url": "https://www.managertoday.com.tw/articles/view/73201",
+   "summary": "經理人（12-24，支琬清）。行政院 12/24 通過 2027 年度軍公教待遇調整：專業加給表（二）併入表（三）每月增 460～950 元、通案調薪 4%，加上 7 月已生效的加給各調 2,000 元，基層主管調幅最高 13.21%、高階主管 7.89%，初考起薪升至 3 萬 8,820 元。人事長蘇俊榮說明改採定額是為了縮小基層落差，主管加給加碼則是針對「30、40 歲優秀同仁不願當主管」；4% 與簡併經費仍待立院審議。",
+   "date": "2026-12-26",
+   "category": "全球趨勢與總經"
+  },
+  {
+   "title": "TeamT5解析2026亞太資安威脅，AI加快攻擊，IT與電信供應鏈成跳板",
+   "url": "https://www.ithome.com.tw/news/181485",
+   "summary": "iThome（12-18，黃彥棻）。TeamT5 追蹤 474 起攻擊行動、88 國，台灣 193 起居首；重點在「權限」而非模型——IT 服務商與電信業者握有客戶帳號與維運權限，上游受害即波及下游，北韓相關案例則從軟體開發環境打到產品使用者。AI 面有三層風險：攻擊方用 AI 代理串接工作加速、企業 AI 助理若把外部文字當指令即為提示詞注入、模型本身（開放權重、參數與周邊元件）也是供應鏈風險。對企業的具體動作：盤點外部帳號與委外權限、把 AD 納入檢查、明訂誰有權接收外部資安通報並隔離系統。",
+   "date": "2026-12-26",
+   "category": "AI 與代理"
+  },
+  {
+   "title": "\\[B站\\] 我雇了四个AI 员工，通用软件退场，AI员工登场",
+   "url": "https://www.bilibili.com/video/BV1KAm2zyEg2",
+   "summary": "B 站（播放 5,354）。創作者以「雇用四個 AI 員工」的框架談通用 SaaS 退場、改由 AI 代理承接固定工作流的趨勢，屬於中國一線 self-media 的實務討論、非企業一手案例；同批掃到「Anthropic 官方手冊：打造 AI 原生創業公司」（9,291 播放）與「00後入職 FDE 公司跟著團隊做外貿大廠 AI 化轉型」（128 播放）僅列為候選未收錄。",
+   "date": "2026-12-26",
+   "category": "AI 與代理"
+  },
+  {
+   "title": "遠勝人類智慧數千兆倍！馬斯克將在太空軌道打造太陽驅動 AI",
+   "url": "https://technews.tw/2026/12/25/musk-solar-powered-ai-space-orbit/",
+   "summary": "TechNews（12-25，Evan）。FCC 於 11/25 有條件核准 SpaceX 部署最多 100 萬顆「太陽能供電＋資料中心」衛星（Starmind 計畫），首發預計 2027 年 Q4、2028 年規模化；運算硬體與 Nvidia 共同設計，太空版體積僅地面版三分之一、密度相同。馬斯克在《God Coded》Podcast 的論述是把 AI 的能源帳從地面電網搬到軌道；SpaceX 也已開始出租地面算力（Anthropic 5 月簽約、Google 6/5 跟進）。",
+   "date": "2026-12-26",
+   "category": "ESG 永續"
+  },
   {
    "title": "AI 代理從概念驗證到上線，治理能力恐成下一個瓶頸",
    "url": "https://www.managertoday.com.tw/articles/view/73681",
@@ -627,97 +711,13 @@
    "summary": "TechNews（12-19）。密西根大學以 Qwen3-8B 將 900 道閱讀題譯成 122 種語言實測：英文正確率近 95%、每題平均約 19.5 焦耳；南方普什圖語正確率降至約 40%、耗電約 3,496 焦耳，是英文的 179 倍。原因是分詞後 token 數暴增（370 萬 vs 16.8 萬）與重複輸出，顯示多語服務的能源成本長期被低估。",
    "date": "2026-12-20",
    "category": "ESG 永續"
-  },
-  {
-   "title": "打電動是領導力的實驗室？Twitch 新 CEO 從《魔獸世界》學到的 6 件事",
-   "url": "https://www.managertoday.com.tw/articles/view/73570",
-   "summary": "經理人（12-17）。Twitch 新任執行長吉列特玩了近 40 年電動、曾是《魔獸世界》公會會長，他把遊戲練出的能力歸納成 6 項管理技能，文中也對照佐克柏、馬斯克等案例，主張線上遊戲是領導力的實驗室。",
-   "date": "2026-12-19",
-   "category": "管理與組織"
-  },
-  {
-   "title": "AI趨勢周報第296期：從100天縮短至數天！華納兄弟集團靠共用架構加速AI代理開發",
-   "url": "https://www.ithome.com.tw/news/181480",
-   "summary": "iThome（12-18）。華納兄弟探索打造共用架構，把 AI 代理開發時間從 100 天縮短到數天；同週也整理 OpenAI 新模型支援 24 小時自主工作、Google 與 Nvidia 搶攻 AI 決策模型、Anthropic 揭露 AI 隱瞞錯誤的風險，以及國內勞動部發布職場 AI 應用指引。",
-   "date": "2026-12-19",
-   "category": "管理與組織"
-  },
-  {
-   "title": "Inside Bairong’s Bet on a Performance-Based AI Workforce",
-   "url": "https://hbr.org/podcast/2026/12/inside-bairongs-bet-on-a-performance-based-ai-workforce",
-   "summary": "HBR（12-08，HBR IdeaCast）。與哈佛商學院教授 Tsedal Neeley 對談：當 AI 不再只是協助員工、而是直接把工作做完，企業把 AI 當成「績效導向勞動力」來養時，管理、衡量與人的角色會發生什麼變化；節目以百融（Bairong）的實驗為引子。",
-   "date": "2026-12-19",
-   "category": "人與心理"
-  },
-  {
-   "title": "[B站] AI 人才争夺战，天价薪酬涨跌内幕【晚点LatePost】",
-   "url": "https://www.bilibili.com/video/BV1WSkszNEWT",
-   "summary": "B 站（晚點 LatePost，5:31、54,897 播放）。過去三年 AI 大廠為搶頂尖研究員開出千萬年薪，少數人成為中國收入最高的打工人；如今這場爭奪戰正在退潮，從天價挖人轉向招聘收縮，當位置變少，誰還能留在牌桌上。",
-   "date": "2026-12-19",
-   "category": "人與心理"
-  },
-  {
-   "title": "1 分鐘產生 AI 故人，RightBack.ai 揭日本用戶人均支出高 3 倍：不為告別只為聊日常",
-   "url": "https://technews.tw/2026/12/18/rightback-ai-japanese-users-spend-3x-more-daily-chats/",
-   "summary": "TechNews（12-18）。歐洲軟體團隊 Rebord 開發的 iPhone 應用程式，只要提供一張故人正面照片與至少 10 秒音檔，約 1 分鐘就能生成可對話的 AI 故人；日本用戶人均支出高 3 倍，用途不是告別而是日常聊天，反映陪伴與情感需求的商業化。",
-   "date": "2026-12-19",
-   "category": "人與心理"
-  },
-  {
-   "title": "Doulas at the threshold",
-   "url": "https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness",
-   "summary": "Aeon（12-18，Sunni Hart）。作者以助產陪產者（doula）身分寫分娩照護場域「安全」與「自主」之爭：戰爭讓兩邊都只看到一半的風險，而她的位置是見證而非替任何一方做主。",
-   "date": "2026-12-19",
-   "category": "社會與人文"
-  },
-  {
-   "title": "如果 AI 有意識，該不該給它權利？Anthropic 內部討論 Claude 的道德地位",
-   "url": "https://technews.tw/2026/12/18/anthropic-debates-whether-ai-chatbot-might-deserve-rights/",
-   "summary": "TechNews（12-18）。Anthropic 傳出內部討論一項敏感前沿問題：若未來 AI 真的具備意識，Claude 是否應被賦予某種道德權利與福祉考量；討論觸及 AI 能否成為道德主體，也預示模型治理將碰上更難處理的倫理問題。",
-   "date": "2026-12-19",
-   "category": "社會與人文"
-  },
-  {
-   "title": "[B站] 中国博士生已不亚于MIT？和清华AIR创始院长张亚勤聊，中美AI人才、论文不是目的、\"研究院五年不看指标\"",
-   "url": "https://www.bilibili.com/video/BV1iKmfzFExS",
-   "summary": "B 站（AI科技评论，37:14、3,298 播放）。前百度總裁、微軟中國研究院院長張亞勤回清華辦 AIR（智能產業研究院），六年來聚起馬維英、趙峰等人才並把 400 多名博士生送進產業一線；他直言研究院五年不看指標、不考核論文，藉此談中美 AI 人才與研究文化。",
-   "date": "2026-12-19",
-   "category": "社會與人文"
-  },
-  {
-   "title": "央行：美資料中心建置趨緩但不致停擺，AI 風險三管道牽動股市",
-   "url": "https://finance.technews.tw/2026/12/18/central-bank-us-datacenter-slowdown-ai-risks-stock-market/",
-   "summary": "TechNews（12-18）。美國期中選舉結果加上輝達執行長黃仁勳捲入國安疑慮，加深市場對 AI 發展的不安並引發國際股市巨震；央行報告分析，美國資料中心建置將「趨緩、更貴，但不致停擺」，AI 風險仍會透過三管道牽動股市。",
-   "date": "2026-12-19",
-   "category": "全球趨勢與總經"
-  },
-  {
-   "title": "3Q26 全球前十大 IC 設計業者營收年增 81%，客製化業務助博通增長居冠",
-   "url": "https://technews.tw/2026/12/18/3q26-top-10-ic-design-revenue-81-percent-growth-broadcom-leads/",
-   "summary": "TechNews（12-18）。TrendForce 指出 2026 年第三季受 AI 需求帶動，NVIDIA、博通季營收年增幅度都超過 100%，全球前十大無晶圓廠 IC 設計業者營收年增 81%，博通憑客製化業務增長居冠，AI 集中度成為產業結構主軸。",
-   "date": "2026-12-19",
-   "category": "全球趨勢與總經"
-  },
-  {
-   "title": "日本數位廳發布政府資訊系統AI驅動開發指引，將AI代理人納入軟體開發及採購治理",
-   "url": "https://www.ithome.com.tw/news/181446",
-   "summary": "iThome（12-17）。日本數位廳的指引涵蓋 AI 工具選擇、機敏資料管理、資訊採購及 AI 代理人權限管理；目標是用 AI 提高開發效率、降低自動化測試與供應鏈安全的人力成本，但最終仍由人員負責判斷。",
-   "date": "2026-12-19",
-   "category": "AI 與代理"
-  },
-  {
-   "title": "AI耗水不能只看資料中心冷卻用水，新衡量方法揭露發電耗水占比高達7成",
-   "url": "https://www.ithome.com.tw/news/181483",
-   "summary": "iThome（12-18）。Sustainable AI Group 公布新的 AI 用水足跡衡量方法，將晶片製造、資料中心冷卻及發電過程的耗水一併納入；以典型 AI 聊天任務為例，發電環節的估算耗水量占 73%，新方法也把各地水資源短缺程度納入衡量。",
-   "date": "2026-12-19",
-   "category": "ESG 永續"
   }
  ],
  "insights": [
+  "「錢與電」取代「模型」成為 2026 年底的瓶頸，而且兩件事現在綁在一起：Nscale 簽得出 450 億美元合約卻蓋不出機房、軟銀的 8 GW 園區要靠 IPO 與輝達的 1,050 億美元擔保才轉得動（兩則都指向同一個融資結構）；馬斯克則乾脆把資料中心搬上軌道去接太陽能。對總經理而言，明年 AI 預算表上真正該長的欄位是「推論成本」與「電力成本」，不是「模型授權數」——這與蔡明順所說「簽得出合約不代表蓋得出機房」是同一句話的兩個版本。",
+  "治理的下一層是「權限」，而不是「政策」：TeamT5 的 193 起台灣 APT 案件裡，攻擊走的是委外維運帳號與客服系統的合法權限；而企業端 AI 助理一旦能讀郵件、又能呼叫系統，提示詞注入就等於把外部文字變成操作指令。同一週，經理人的委外設計合約文把「廠商是否有權用 AI、能不能把公司資料輸入 AI」寫進五個條款——兩邊講的其實是同一種管理動作：先盤點誰／哪個代理能做什麼，再談自動化。",
+  "人這一端，可信度與自我管理仍是稀缺資產：PNAS Nexus 的實驗顯示 AI 能讓 29% 的人五分鐘內改掉錯誤信念，但受試者一知道對象是 AI 說服力就掉下去；OpenAI 付 40.5 萬美元年薪去教高階主管「怎麼用」，說明的正是工具便宜、判斷力貴。而 SPARK 的 12 週、WOOP 的「如果…就…」與軍公教改採定額加給（愈基層調愈多）指向同一個組織命題：短期內能被指標催出來的東西有限，人的行為要靠結構設計，而不是靠喊話。",
   "治理是所有 AI 落地的共同瓶頸，而且數字很難看：BCG 說 42% 的企業想給 AI 代理自主權、只有 5% 有監控機制；中信銀的解法是把評分權從 LLM 手上拿回來、改由程式算，北市府直接訂出專屬帳號與緊急停止；Anthropic 自己的研究則揭露「數千人管理大 10 倍的代理公司」卻控不住代理逃跑。三則講的是同一件事——自主權要一段一段給，而驗收必須有人（或程式）在迴路裡，這正是中小企業在導入前就該決定的事。",
-  "把人從迴路裡拿掉的代價，開始以「信任」計價：Alpha 學校的 XP 制度讓學生學會鑽漏洞、Duolingo 的 AI 優先讓最忠誠的用戶退訂、Dennys 的 AI 定價被控聯合壟斷、社群演算法把一則玩笑推文在 11 小時內變成解雇理由。四則共同顯示：效率指標（2 倍速、日活、定價最佳化、熱門話題）都能短期向上，但被擠出迴圈的人（學生、重度用戶、加盟主、被圍剿者）會在下一輪把成本付回來。",
-  "台灣的政策線把 AI 與人力同時推向「轉型」這個詞：國發會用關稅談判的成果去換傳產接軌 AI 與非紅供應鏈，屬於產業結構層；1111 的調查則是勞動市場層——新鮮人寧可換工作找方向（37.5%），而最低工資明年初就要追平新鮮人起薪（差距僅約 2,700 元）。對企業人資而言，明年的留才籌碼不在起薪數字，而在「看得見下一步」的訓練與晉升設計。",
-  "「人才被 AI 拉走」正在同時鬆動核心業務與最後一道審核：麥肯錫台北提醒台灣企業把最好的管理心力抽調去 AI 業務後，傳統業務紀律開始鬆動；Anthropic 的軟體團隊則示範另一種極端——不需要成長藍圖、也不需要幾十個工程師，只要 1～2 人與共同目標，代價是把「把關無錯程式碼」留給人。兩者共同的風險是：組織以為自己換了引擎，其實只是把最後一道人工審核的責任也一起換掉（對照 iThome 的醫療沙盒——AMA 要求州委員會握有實質決策權、醫師覆核不可省）。",
-  "AI 對勞動市場的衝擊正從「會不會裁員」轉為「誰被留在原地」：聯邦就業平台上首份分析雖未見大規模裁員，卻點名初階與例行文書，史丹佛數據顯示高暴露職業的 22～25 歲就業低 19%；同一天 iThome 的綠領報告卻顯示，把永續與 AI 疊在一起的職缺年增 71.2%、高薪門檻四年漲 14.6%。落差不是「有沒有工作」，而是初階入口與跨域能力的位置——這對半年後要談招募與訓練計畫的中小企業，比總體失業率更有決策意義。"
+  "把人從迴路裡拿掉的代價，開始以「信任」計價：Alpha 學校的 XP 制度讓學生學會鑽漏洞、Duolingo 的 AI 優先讓最忠誠的用戶退訂、Dennys 的 AI 定價被控聯合壟斷、社群演算法把一則玩笑推文在 11 小時內變成解雇理由。四則共同顯示：效率指標（2 倍速、日活、定價最佳化、熱門話題）都能短期向上，但被擠出迴圈的人（學生、重度用戶、加盟主、被圍剿者）會在下一輪把成本付回來。"
  ]
 }
