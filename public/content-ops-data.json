@@ -1,32 +1,27 @@
 {
- "generatedAt": "2026-12-26T05:20:30Z",
+ "generatedAt": "2026-12-27T05:21:08Z",
  "engine": {
   "name": "小哈內容引擎",
   "startDate": "2026-05-31",
-  "daysRunning": 210
+  "daysRunning": 211
  },
  "stats": {
-  "scanDays": 189,
+  "scanDays": 190,
   "weekArticles": 84,
-  "articles": 121,
-  "newsItems": 84,
+  "articles": 122,
+  "newsItems": 86,
   "newsletterIssues": 45,
   "subscribers": 23,
   "confirmedSubscribers": 15,
   "videos": 47,
-  "views": 2772,
+  "views": 2787,
   "channelSubscribers": 23,
   "insights": 26,
-  "socialPosts": 118,
-  "igCards": 67,
-  "competitorReports": 188
+  "socialPosts": 119,
+  "igCards": 79,
+  "competitorReports": 189
  },
  "activity": [
-  {
-   "date": "2026-12-20",
-   "count": 12,
-   "topics": []
-  },
   {
    "date": "2026-12-21",
    "count": 12,
@@ -56,13 +51,18 @@
    "date": "2026-12-26",
    "count": 12,
    "topics": []
+  },
+  {
+   "date": "2026-12-27",
+   "count": 12,
+   "topics": []
   }
  ],
  "latest": {
   "article": {
-   "title": "策略層 60% 說省時間，基層 14%：你的 AI 導入只發生在半間公司",
-   "date": "2026-12-24",
-   "url": "/knowledge/ai-adoption-half-the-company"
+   "title": "2027 之後，我們要為自己留下什麼",
+   "date": "2026-12-27",
+   "url": "/knowledge/what-to-keep-after-2027"
   },
   "newsletter": "🦞 榕賀觀點 第 45 期 — 2026-12-25",
   "video": {
@@ -76,38 +76,38 @@
   {
    "keyword": "人力資源",
    "icon": "📋",
-   "count": 35,
+   "count": 32,
    "momentum": "flat"
   },
   {
    "keyword": "晶片與算力",
    "icon": "🔩",
-   "count": 26,
-   "momentum": "flat"
+   "count": 32,
+   "momentum": "up"
   },
   {
    "keyword": "組織與管理",
    "icon": "🏢",
-   "count": 26,
-   "momentum": "flat"
+   "count": 27,
+   "momentum": "up"
   },
   {
    "keyword": "成本與投資",
    "icon": "💰",
-   "count": 24,
+   "count": 23,
    "momentum": "up"
   },
   {
    "keyword": "AI Agent",
    "icon": "🤖",
-   "count": 16,
+   "count": 17,
    "momentum": "flat"
   }
  ],
  "heartbeat": {
   "todayScanned": true,
-  "streakDays": 64,
-  "lastScanDate": "2026-12-26"
+  "streakDays": 65,
+  "lastScanDate": "2026-12-27"
  },
  "recentTools": [
   {
