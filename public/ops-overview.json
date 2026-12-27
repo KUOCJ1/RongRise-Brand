@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-26T00:30:21Z",
+  "generatedAt": "2026-12-27T00:30:59Z",
   "periods": {
-    "content": "累計至 2026-12-26；近 30 天＝2026-11-26 起",
+    "content": "累計至 2026-12-27；近 30 天＝2026-11-27 起",
     "health": "無",
     "schedule": "事故統計近 30 天；執行紀錄為資料庫保留區間",
-    "management": "2026-10-03 ~ 2026-12-24（83 天）"
+    "management": "2026-10-03 ~ 2026-12-25（84 天）"
   },
   "headline": [
     {
@@ -12,7 +12,7 @@
       "label": "內容產出",
       "value": 121,
       "unit": "篇文章",
-      "note": "近 30 天新增 11 篇"
+      "note": "近 30 天新增 12 篇"
     },
     {
       "key": "uptime",
@@ -31,21 +31,21 @@
     {
       "key": "attention",
       "label": "每天在場",
-      "value": 38.0,
+      "value": 37.5,
       "unit": "分鐘（中位數）",
-      "note": "實驗期 37.1 分；28/83 天達標"
+      "note": "實驗期 37.1 分；29/84 天達標"
     }
   ],
   "content": {
     "articles": 121,
-    "articles30d": 11,
+    "articles30d": 12,
     "newsletters": 45,
     "videos": 47,
     "videos30d": 3,
     "igCards": 67,
-    "socialPosts": 117,
-    "scanDays": 188,
-    "competitorReports": 187,
+    "socialPosts": 118,
+    "scanDays": 189,
+    "competitorReports": 188,
     "insights": 26,
     "monthly": [
       {
@@ -78,10 +78,17 @@
       },
       {
         "month": "2026-12",
-        "count": 11
+        "count": 12
       }
     ],
     "articleList": [
+      {
+        "date": "2026-12-27",
+        "title": "2027 之後，我們要為自己留下什麼",
+        "slug": "what-to-keep-after-2027",
+        "url": "/knowledge/what-to-keep-after-2027",
+        "cat": "AI 趨勢"
+      },
       {
         "date": "2026-12-24",
         "title": "策略層 60% 說省時間，基層 14%：你的 AI 導入只發生在半間公司",
@@ -354,13 +361,6 @@
         "slug": "perfectionism-worse-grades",
         "url": "/knowledge/perfectionism-worse-grades",
         "cat": "管理心理學"
-      },
-      {
-        "date": "2026-09-24",
-        "title": "全美九州喊停、紐約暫停核准一年：AI 的瓶頸已經不是晶片，是鄰居",
-        "slug": "ai-permitting-bottleneck",
-        "url": "/knowledge/ai-permitting-bottleneck",
-        "cat": "社會觀察"
       }
     ],
     "videoList": [
@@ -407,45 +407,45 @@
         "url": "https://rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.16
+        "seconds": 0.13
       },
       {
         "name": "第二大腦",
         "url": "https://brain.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.23
+        "seconds": 0.17
       },
       {
         "name": "AI 落地頁",
         "url": "https://ai.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.22
+        "seconds": 0.12
       },
       {
         "name": "職能評測",
         "url": "https://assess.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.11
+        "seconds": 0.1
       },
       {
         "name": "n8n 自動化",
         "url": "https://n8n.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.12
+        "seconds": 0.32
       },
       {
         "name": "管理後台",
         "url": "https://admin.rong-rise.com/",
         "code": "401",
         "ok": true,
-        "seconds": 0.1
+        "seconds": 0.09
       }
     ],
-    "liveAt": "2026-12-26 00:30 UTC"
+    "liveAt": "2026-12-27 00:30 UTC"
   },
   "schedule": {
     "incidents30d": 9,
@@ -471,8 +471,8 @@
       }
     ],
     "executions": 1001,
-    "executionsOk": 997,
-    "executionsFrom": "2026-12-25T12:44:46",
+    "executionsOk": 984,
+    "executionsFrom": "2026-12-26T12:57:21",
     "incidents": [
       {
         "job": "9f40fe2a86f3",
@@ -799,14 +799,14 @@
     "jobsEnabled": 84
   },
   "management": {
-    "days": 83,
-    "medianOnline": 38.0,
+    "days": 84,
+    "medianOnline": 37.5,
     "experimentMedian": 37.1,
-    "avgOnline": 44.1,
-    "totalHours": 61.1,
-    "medianVisits": 15,
+    "avgOnline": 43.8,
+    "totalHours": 61.4,
+    "medianVisits": 15.0,
     "perVisit": 2.5,
-    "daysUnder30": 28,
+    "daysUnder30": 29,
     "daily": [
       {
         "date": "2026-10-03",
@@ -1222,6 +1222,11 @@
         "date": "2026-12-24",
         "min": 15.3,
         "visits": 10
+      },
+      {
+        "date": "2026-12-25",
+        "min": 17.8,
+        "visits": 9
       }
     ]
   },
@@ -1229,14 +1234,18 @@
     "subscribers": 23,
     "confirmed": 15,
     "pending": 6,
-    "views": 2766,
+    "views": 2772,
     "channelSubscribers": 23
   },
   "rework": {
     "period": "近 30 天（重工帳本 state/rework_log.jsonl）",
-    "count": 6,
-    "minutes": 100,
+    "count": 7,
+    "minutes": 125,
     "byKind": [
+      {
+        "kind": "post",
+        "count": 2
+      },
       {
         "kind": "article",
         "count": 2
@@ -1244,10 +1253,6 @@
       {
         "kind": "video",
         "count": 2
-      },
-      {
-        "kind": "post",
-        "count": 1
       },
       {
         "kind": "deploy",
@@ -1296,6 +1301,13 @@
         "what": "w51-formation-certainty: stat/year 字卡副標壓到大數字（shared video_cards.py bug）",
         "cause": "副標 y 用 textbbox 高度（b[3]-b[1]）而非字底 b[3]，大字級頂部偏移大",
         "minutes": 10
+      },
+      {
+        "ts": "2026-12-26 18:43",
+        "kind": "post",
+        "what": "IG 圖卡 2 組（ai-adoption-half-the-company / org-chart-empty-box）重截與重傳",
+        "cause": "首次用 7 個論點→10 張卡，classic 封面「滑動看 10 個關鍵洞察」尾字落進金色色塊；改 6 論點 9 張卡；另 VPS 舊 card-10 殘留、p3 卡面文案語病修正",
+        "minutes": 25
       }
     ]
   }

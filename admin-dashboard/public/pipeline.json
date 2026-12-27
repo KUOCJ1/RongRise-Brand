@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-26 08:30",
- "today": "2026-12-26",
+ "generated_at": "2026-12-27 08:31",
+ "today": "2026-12-27",
  "horizon": {
-  "start": "2026-12-26",
-  "end": "2027-01-22",
+  "start": "2026-12-27",
+  "end": "2027-01-23",
   "days": 28
  },
  "channels": [
@@ -20,7 +20,7 @@
    "weeks": [
     {
      "label": "12/21–12/27",
-     "count": 1,
+     "count": 2,
      "target": 4
     },
     {
@@ -47,11 +47,11 @@
    "color": "#1877F2",
    "weekly_target": 2,
    "policy": null,
-   "next14": 0,
+   "next14": 1,
    "weeks": [
     {
      "label": "12/21–12/27",
-     "count": 3,
+     "count": 4,
      "target": 2
     },
     {
@@ -70,7 +70,7 @@
      "target": 2
     }
    ],
-   "gap": true
+   "gap": false
   },
   {
    "id": "ig",
@@ -109,11 +109,11 @@
    "color": "#E8912A",
    "weekly_target": 2,
    "policy": null,
-   "next14": 0,
+   "next14": 1,
    "weeks": [
     {
      "label": "12/21–12/27",
-     "count": 2,
+     "count": 3,
      "target": 2
     },
     {
@@ -132,7 +132,7 @@
      "target": 2
     }
    ],
-   "gap": true
+   "gap": false
   },
   {
    "id": "newsletter",
@@ -225,14 +225,28 @@
  ],
  "days": [
   {
-   "date": "2026-12-26",
-   "weekday": "六",
-   "items": []
-  },
-  {
    "date": "2026-12-27",
    "weekday": "日",
    "items": [
+    {
+     "date": "2026-12-27",
+     "channel": "fb",
+     "title": "今年有幾件事，讓我反覆想了一整年。",
+     "slug": "",
+     "status": "published",
+     "time": "01:03",
+     "source": "content_published.jsonl（meta_publish）",
+     "_order": 4
+    },
+    {
+     "date": "2026-12-27",
+     "channel": "article",
+     "title": "2027 之後，我們要為自己留下什麼",
+     "slug": "what-to-keep-after-2027",
+     "status": "published",
+     "source": "articles.json",
+     "_order": 4
+    },
     {
      "date": "2026-12-27",
      "channel": "linkedin",
@@ -373,23 +387,18 @@
    "date": "2027-01-22",
    "weekday": "五",
    "items": []
+  },
+  {
+   "date": "2027-01-23",
+   "weekday": "六",
+   "items": []
   }
  ],
  "alerts": [
   {
    "level": "amber",
-   "channel": "fb",
-   "msg": "Facebook 未來 14 天沒有任何排程（週目標 2 篇）"
-  },
-  {
-   "level": "amber",
    "channel": "ig",
    "msg": "Instagram 未來 14 天沒有任何排程（週目標 2 篇）"
-  },
-  {
-   "level": "amber",
-   "channel": "article",
-   "msg": "官網文章 未來 14 天沒有任何排程（週目標 2 篇）"
   },
   {
    "level": "amber",
@@ -438,6 +447,25 @@
  ],
  "recurring_publishers": [],
  "upcoming": [
+  {
+   "date": "2026-12-27",
+   "channel": "fb",
+   "title": "今年有幾件事，讓我反覆想了一整年。",
+   "slug": "",
+   "status": "published",
+   "time": "01:03",
+   "source": "content_published.jsonl（meta_publish）",
+   "_order": 4
+  },
+  {
+   "date": "2026-12-27",
+   "channel": "article",
+   "title": "2027 之後，我們要為自己留下什麼",
+   "slug": "what-to-keep-after-2027",
+   "status": "published",
+   "source": "articles.json",
+   "_order": 4
+  },
   {
    "date": "2026-12-27",
    "channel": "linkedin",
