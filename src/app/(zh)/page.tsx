@@ -98,12 +98,12 @@ export default function HomePage() {
           <div className="max-w-2xl">
             <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm rounded-full px-5 py-2 mb-8 border border-white/10 animate-fade-in-up">
               <span className="w-2.5 h-2.5 rounded-full bg-tertiary animate-pulse-glow" />
-              <span className="text-sm font-medium tracking-wide">管理為本 · AI 為用</span>
+              <span className="text-sm font-medium tracking-wide">奇點到了－AI 破解黎曼猜想的那一年</span>
             </div>
             <h1 className="heading-hero mb-6 animate-fade-in-up animation-delay-100">
-              把管理做深，
+              明天過後
               <br />
-              <span className="hero-highlight">讓 AI 落地</span>
+              <span className="hero-highlight">我們要留下什麼</span>
             </h1>
             <p className="text-body-lg text-white/80 mb-10 animate-fade-in-up animation-delay-200 leading-relaxed">
               以 25 年企業與顧問經驗為底，從組織設計、人才發展到變革領導，
