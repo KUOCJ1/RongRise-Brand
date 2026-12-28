@@ -1,6 +1,15 @@
 {
   "videos": [
     {
+      "id": "j4XjZQETen4",
+      "title": "奇點到了－AI 破解黎曼猜想的那一年：明天過後我們要留下什麼",
+      "date": "2026-12-28",
+      "description": "2026 年 11 月 22 日，馬斯克在 X 上寫了兩行字：「無可置疑的超級智慧已經降臨。歡迎來到奇點。」一個多月後他又補一句：2027 年，數位超級智慧會超過幾乎所有人。",
+      "thumbnail": "https://img.youtube.com/vi/j4XjZQETen4/maxresdefault.jpg",
+      "thumbnailFallback": "https://img.youtube.com/vi/j4XjZQETen4/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=j4XjZQETen4"
+    },
+    {
       "id": "LCuzsMBWOz8",
       "title": "密西根大學實測：同一道題換一種語言，AI 耗電差 179 倍",
       "date": "2026-12-23",
@@ -17,16 +26,7 @@
       "thumbnail": "https://img.youtube.com/vi/75YKsiHjjkg/maxresdefault.jpg",
       "thumbnailFallback": "https://img.youtube.com/vi/75YKsiHjjkg/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=75YKsiHjjkg"
-    },
-    {
-      "id": "tVI0U13Mlfo",
-      "title": "叫 AI 再檢查一次，為什麼等於沒檢查",
-      "date": "2026-12-16",
-      "description": "我盯著螢幕，把同一段話再丟給 AI 檢查一次——它的輸入裡，早就裝著自己剛剛的答案。",
-      "thumbnail": "https://img.youtube.com/vi/tVI0U13Mlfo/maxresdefault.jpg",
-      "thumbnailFallback": "https://img.youtube.com/vi/tVI0U13Mlfo/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=tVI0U13Mlfo"
     }
   ],
-  "fetchedAt": "2026-12-23T23:34:28Z"
+  "fetchedAt": "2026-12-28T02:41:27Z"
 }
