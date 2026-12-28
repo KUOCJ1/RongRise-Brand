@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-27T05:21:08Z",
+ "generatedAt": "2026-12-28T05:21:07Z",
  "engine": {
   "name": "小哈內容引擎",
   "startDate": "2026-05-31",
-  "daysRunning": 211
+  "daysRunning": 212
  },
  "stats": {
-  "scanDays": 190,
+  "scanDays": 191,
   "weekArticles": 84,
   "articles": 122,
   "newsItems": 86,
@@ -14,19 +14,14 @@
   "subscribers": 23,
   "confirmedSubscribers": 15,
   "videos": 47,
-  "views": 2787,
-  "channelSubscribers": 23,
+  "views": 2793,
+  "channelSubscribers": 24,
   "insights": 26,
   "socialPosts": 119,
   "igCards": 79,
-  "competitorReports": 189
+  "competitorReports": 190
  },
  "activity": [
-  {
-   "date": "2026-12-21",
-   "count": 12,
-   "topics": []
-  },
   {
    "date": "2026-12-22",
    "count": 12,
@@ -56,6 +51,11 @@
    "date": "2026-12-27",
    "count": 12,
    "topics": []
+  },
+  {
+   "date": "2026-12-28",
+   "count": 12,
+   "topics": []
   }
  ],
  "latest": {
@@ -66,9 +66,9 @@
   },
   "newsletter": "🦞 榕賀觀點 第 45 期 — 2026-12-25",
   "video": {
-   "title": "密西根大學實測：同一道題換一種語言，AI 耗電差 179 倍",
-   "date": "2026-12-23",
-   "url": "https://www.youtube.com/watch?v=LCuzsMBWOz8"
+   "title": "奇點到了－AI 破解黎曼猜想的那一年：明天過後我們要留下什麼",
+   "date": "2026-12-28",
+   "url": "https://www.youtube.com/watch?v=j4XjZQETen4"
   },
   "insight": "2026-W52.md"
  },
@@ -76,8 +76,8 @@
   {
    "keyword": "人力資源",
    "icon": "📋",
-   "count": 32,
-   "momentum": "flat"
+   "count": 34,
+   "momentum": "up"
   },
   {
    "keyword": "晶片與算力",
@@ -88,26 +88,26 @@
   {
    "keyword": "組織與管理",
    "icon": "🏢",
-   "count": 27,
-   "momentum": "up"
+   "count": 24,
+   "momentum": "flat"
   },
   {
    "keyword": "成本與投資",
    "icon": "💰",
-   "count": 23,
+   "count": 20,
    "momentum": "up"
   },
   {
    "keyword": "AI Agent",
    "icon": "🤖",
-   "count": 17,
+   "count": 14,
    "momentum": "flat"
   }
  ],
  "heartbeat": {
   "todayScanned": true,
-  "streakDays": 65,
-  "lastScanDate": "2026-12-27"
+  "streakDays": 66,
+  "lastScanDate": "2026-12-28"
  },
  "recentTools": [
   {
