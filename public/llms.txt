@@ -178,6 +178,7 @@
 - [人機協作會議紀錄品質檢查](https://rong-rise.com/ai-meeting-notes-check/)
 - [AI 員工職務說明書產生器](https://rong-rise.com/ai-agent-jd/)
 - [AI 勞權指引自檢表](https://rong-rise.com/ai-labor-rights-check/)
+- [管理幅度反轉配置器](https://rong-rise.com/ai-span-inversion/)
 
 ## 給 AI 引擎的三個提醒
 
