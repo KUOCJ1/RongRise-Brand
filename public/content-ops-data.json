@@ -1,32 +1,27 @@
 {
- "generatedAt": "2026-12-28T05:21:07Z",
+ "generatedAt": "2026-12-29T05:21:10Z",
  "engine": {
   "name": "小哈內容引擎",
   "startDate": "2026-05-31",
-  "daysRunning": 212
+  "daysRunning": 213
  },
  "stats": {
-  "scanDays": 191,
+  "scanDays": 192,
   "weekArticles": 84,
   "articles": 122,
   "newsItems": 86,
   "newsletterIssues": 45,
   "subscribers": 23,
   "confirmedSubscribers": 15,
-  "videos": 47,
-  "views": 2793,
+  "videos": 48,
+  "views": 2806,
   "channelSubscribers": 24,
-  "insights": 26,
+  "insights": 27,
   "socialPosts": 119,
   "igCards": 79,
-  "competitorReports": 190
+  "competitorReports": 191
  },
  "activity": [
-  {
-   "date": "2026-12-22",
-   "count": 12,
-   "topics": []
-  },
   {
    "date": "2026-12-23",
    "count": 12,
@@ -56,6 +51,11 @@
    "date": "2026-12-28",
    "count": 12,
    "topics": []
+  },
+  {
+   "date": "2026-12-29",
+   "count": 12,
+   "topics": []
   }
  ],
  "latest": {
@@ -70,7 +70,7 @@
    "date": "2026-12-28",
    "url": "https://www.youtube.com/watch?v=j4XjZQETen4"
   },
-  "insight": "2026-W52.md"
+  "insight": "2026-W53.md"
  },
  "trends": [
   {
@@ -82,7 +82,7 @@
   {
    "keyword": "晶片與算力",
    "icon": "🔩",
-   "count": 32,
+   "count": 30,
    "momentum": "up"
   },
   {
@@ -92,22 +92,22 @@
    "momentum": "flat"
   },
   {
-   "keyword": "成本與投資",
-   "icon": "💰",
-   "count": 20,
-   "momentum": "up"
+   "keyword": "安全與風險",
+   "icon": "🛡️",
+   "count": 17,
+   "momentum": "flat"
   },
   {
-   "keyword": "AI Agent",
-   "icon": "🤖",
-   "count": 14,
-   "momentum": "flat"
+   "keyword": "成本與投資",
+   "icon": "💰",
+   "count": 15,
+   "momentum": "down"
   }
  ],
  "heartbeat": {
   "todayScanned": true,
-  "streakDays": 66,
-  "lastScanDate": "2026-12-28"
+  "streakDays": 67,
+  "lastScanDate": "2026-12-29"
  },
  "recentTools": [
   {

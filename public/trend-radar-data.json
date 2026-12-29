@@ -1,17 +1,17 @@
 {
- "generatedAt": "2026-12-28T05:21:03Z",
+ "generatedAt": "2026-12-29T05:21:06Z",
  "window": {
-  "from": "2026-12-22",
-  "to": "2026-12-28",
+  "from": "2026-12-23",
+  "to": "2026-12-29",
   "days": 7,
   "digestCount": 7
  },
  "stats": {
   "totalArticles": 84,
   "categories": {
-   "管理與組織": 20,
-   "人與心理": 16,
-   "社會與人文": 13,
+   "管理與組織": 19,
+   "人與心理": 15,
+   "社會與人文": 15,
    "全球趨勢與總經": 13,
    "AI 與代理": 15,
    "ESG 永續": 7
@@ -23,15 +23,15 @@
    "icon": "📋",
    "category": "人才策略",
    "count": 34,
-   "prevCount": 28,
+   "prevCount": 24,
    "momentum": "up"
   },
   {
    "keyword": "晶片與算力",
    "icon": "🔩",
    "category": "AI 轉型",
-   "count": 32,
-   "prevCount": 22,
+   "count": 30,
+   "prevCount": 26,
    "momentum": "up"
   },
   {
@@ -39,71 +39,71 @@
    "icon": "🏢",
    "category": "管理趨勢",
    "count": 24,
-   "prevCount": 23,
-   "momentum": "flat"
-  },
-  {
-   "keyword": "成本與投資",
-   "icon": "💰",
-   "category": "AI 轉型",
-   "count": 20,
-   "prevCount": 17,
-   "momentum": "up"
-  },
-  {
-   "keyword": "AI Agent",
-   "icon": "🤖",
-   "category": "AI 轉型",
-   "count": 14,
-   "prevCount": 16,
+   "prevCount": 25,
    "momentum": "flat"
   },
   {
    "keyword": "安全與風險",
    "icon": "🛡️",
    "category": "AI 轉型",
-   "count": 13,
-   "prevCount": 16,
+   "count": 17,
+   "prevCount": 15,
+   "momentum": "flat"
+  },
+  {
+   "keyword": "成本與投資",
+   "icon": "💰",
+   "category": "AI 轉型",
+   "count": 15,
+   "prevCount": 22,
    "momentum": "down"
   },
   {
-   "keyword": "資料中心",
-   "icon": "🏭",
+   "keyword": "AI Agent",
+   "icon": "🤖",
    "category": "AI 轉型",
-   "count": 12,
-   "prevCount": 8,
-   "momentum": "up"
+   "count": 13,
+   "prevCount": 13,
+   "momentum": "flat"
   },
   {
    "keyword": "人才與技能",
    "icon": "🧠",
    "category": "人才策略",
-   "count": 11,
-   "prevCount": 12,
-   "momentum": "flat"
+   "count": 13,
+   "prevCount": 10,
+   "momentum": "up"
   },
   {
    "keyword": "企業導入",
    "icon": "🚀",
    "category": "AI 轉型",
-   "count": 11,
-   "prevCount": 6,
+   "count": 10,
+   "prevCount": 5,
    "momentum": "up"
   },
   {
-   "keyword": "能源與電力",
-   "icon": "⚡",
-   "category": "ESG 永續",
-   "count": 9,
-   "prevCount": 8,
+   "keyword": "資料中心",
+   "icon": "🏭",
+   "category": "AI 轉型",
+   "count": 10,
+   "prevCount": 9,
    "momentum": "flat"
   },
   {
    "keyword": "治理與法規",
    "icon": "⚖️",
    "category": "AI 轉型",
+   "count": 9,
+   "prevCount": 9,
+   "momentum": "flat"
+  },
+  {
+   "keyword": "能源與電力",
+   "icon": "⚡",
+   "category": "ESG 永續",
    "count": 8,
-   "prevCount": 7,
+   "prevCount": 9,
    "momentum": "flat"
   },
   {
@@ -111,8 +111,8 @@
    "icon": "⚙️",
    "category": "AI 轉型",
    "count": 5,
-   "prevCount": 6,
-   "momentum": "down"
+   "prevCount": 5,
+   "momentum": "flat"
   },
   {
    "keyword": "開源模型",
@@ -124,6 +124,90 @@
   }
  ],
  "articles": [
+  {
+   "title": "賺 1 年、虧 3 年的面板業如何翻身？群創洪進揚：別再把自己當面板廠",
+   "url": "https://www.managertoday.com.tw/articles/view/73601",
+   "summary": "經理人（12-29，撰文郝致琪）。2018 年空降群創的洪進揚，面對「賺 1 年、虧 3 年」的面板宿命，先問團隊「公司的技術核心和價值是什麼」，答案是「在大面積玻璃上做精密加工」而非只做面板：同樣的廠房、設備與人才，延伸出扇出型面板級封裝（FOPLP）與車用智慧座艙（CarUX，2025 年收購 Pioneer），截至 2026 年第三季非顯示器營收占比穩定超過 4 成。管理上他把績效指標從營收改為獲利，整併業務與工廠並讓雙方主管交換職務——「每個業務都說自己很忙」，但忙著接單不等於替公司賺錢。目前進入「3 個 6 年計畫」第二階段。",
+   "date": "2026-12-29",
+   "category": "管理與組織"
+  },
+  {
+   "title": "馬斯克特斯拉預言成績單：28 項只兌現七項，自駕類 18 項僅中三項",
+   "url": "https://technews.tw/2026/12/29/elon-musks-2026-scorecard-7-of-28-tesla-predictions-came-true/",
+   "summary": "TechNews（12-29，引 Electrek）。Electrek 盤點馬斯克 2025–2026 年對特斯拉提出、期限不晚於 2026-12-31 的 28 項說法，如期實現僅 7 項（25%）。自駕與 Robotaxi 類 18 項只中 3 項：2025 年 7 月稱年底前覆蓋美國約半數人口，2026 年 4 月改口「十多州」，實際只在德州與佛州、估計不到全美人口 5%；Optimus 3 未發表、AI5 延至 2027 年 4 月、Dojo 2 終止。車輛類 5 項中 3 項（Cybercab 4 月投產、Semi 量產、12/23 首輛 29,990 美元交車）。馬斯克 12 月股東會再稱有 99% 信心，2027 年無人監督 FSD 可遍地運作。",
+   "date": "2026-12-29",
+   "category": "管理與組織"
+  },
+  {
+   "title": "帶領特斯拉有成，為何接手推特卻碰壁？從馬斯克看管理經驗的侷限",
+   "url": "https://www.managertoday.com.tw/books/view/73668",
+   "summary": "經理人（12-29，書摘《識人之明》，組織心理學家理查．戴維斯）。作者用「性格藍圖」解釋：馬斯克在 PayPal（軟體工程）與特斯拉（軟體＋汽車工程）成功，因為兩家公司都以工程為核心；X 是社群媒體，成功還需要對人際關係與社交動態的深刻洞察，他在人員管理上衝動裁員、移除功能卻無規劃，個人推文也讓用戶與廣告商遠離。文章區分高智商／複雜思考者適合顧問與策略，營運現場更需要「街頭智慧」；同一特質沒有絕對好壞，取決於情境，以及當事人能否用自我覺察與紀律調整（第 6 個方框）。",
+   "date": "2026-12-29",
+   "category": "人與心理"
+  },
+  {
+   "title": "Lessons in Realistic Optimism From Young Activists",
+   "url": "https://greatergood.berkeley.edu/article/item/lessons_in_realistic_optimism_from_young_activists",
+   "summary": "Greater Good（12-28，William Marsiglio）。訪談 18–24 歲行動者，整理六條維持希望的路：克服恐懼（不必是明星型行動者）、習慣風險與被拒、展現堅持與韌性、讓熱情而非履歷引導、靠協作建立自信、發揮自己獨特的才能。例：Shrusti Amula 13 歲創立 Rise N Shine 解決食物不安全，被校方無數次拒絕後仍促成州政府編列 125 萬美元用於校園堆肥與食物回收。作者提醒「critical hope」是行動而非情緒；若把行動當履歷項目，反而容易耗竭。",
+   "date": "2026-12-29",
+   "category": "人與心理"
+  },
+  {
+   "title": "Sony 更新 PlayStation 全球隱私政策：納玩家數據訓練 AI 模型，退出機制與用途成謎",
+   "url": "https://ccc.technews.tw/2026/12/29/sony-privacy-policy-update-controversy/",
+   "summary": "TechNews（12-29）。SIE 新版隱私政策明列可能運用玩家個人資訊「開發及訓練 AI 與機器學習模型」，範圍涵蓋遊戲錄影、PlayStation Store 購買紀錄，甚至玩家互傳的訊息；兒童帳號在 AI 訓練上未獲豁免。條文 9/29–9/30 已生效，卻到 12 月下旬才寄信通知，並稱用戶「無需採取任何行動」。PS5 只有「完整／有限」兩種資料使用模式，Sony 未說明「有限」是否排除 AI 訓練；歐洲玩家可依個資法反對或限制處理，但已有人申請時遇到伺服器逾時。官方至今未回應用途與退出方式。",
+   "date": "2026-12-29",
+   "category": "社會與人文"
+  },
+  {
+   "title": "演唱會經濟邁入 M 型化！必應創造：部分門票須降價 10~15% 來賣",
+   "url": "https://finance.technews.tw/2026/12/29/concert-tickets/",
+   "summary": "TechNews（12-29）。必應創造前 11 月營收 43.4 億元、年增 13.13%，前三季 EPS 6.16 元；董事長周佑洋坦言明年整體市況比今年差，疫後報復性消費回歸常態，演唱會票房走向 M 型化，部分門票須降價 10%–15% 才賣得完。",
+   "date": "2026-12-29",
+   "category": "社會與人文"
+  },
+  {
+   "title": "[B站] 硅谷开始流行pace-quitting 造AI的人开始害怕AI? AI巨头多位工程师辞职",
+   "url": "https://www.bilibili.com/video/BV1TE2NzbEfu",
+   "summary": "B 站（深圳衛視科創最前沿，12-29 10:01，1:02，1.39 萬播放）。影片整理的中國媒體觀察：pace-quitting 指「嫌自己公司跑得太快而辭職」；自 2 月以來 OpenAI、Anthropic、Google DeepMind 至少 16 名研究員與工程師離職，部分轉往外部 AI 安全公司，理由是「只有在自家公司外面，才能誠實評估 AI 的風險」。可與同日 Sony 隱私政策、Gemini 新規對照：治理壓力不只來自監管，也來自內部員工。",
+   "date": "2026-12-29",
+   "category": "社會與人文"
+  },
+  {
+   "title": "川普 50% 關稅重拳倒數計時　北美汽車業繃緊神經",
+   "url": "https://technews.tw/2026/12/29/trump-50-percent-tariff-countdown-auto-industry-edge/",
+   "summary": "TechNews（12-29，引 CNBC）。美加貿易談判期限逼近，川普 8 月揚言 2027/1/1 起加拿大汽車、卡車及零組件輸美關稅由 25% 翻倍至 50%，但至今未簽行政命令；美國駐加大使 12/17 說若達成協議或足夠進展，可給短暫寬限期。去年 4 月依《貿易擴張法》232 條對加國汽車課 25%，5 月擴及零組件；北美供應鏈零組件可能多次跨越邊境，本田呼籲把墨西哥納入三邊談判，豐田北美主管也說現行 25% 已讓公司不堪負荷。",
+   "date": "2026-12-29",
+   "category": "全球趨勢與總經"
+  },
+  {
+   "title": "韓晶片榮景料延續至 2027 年　記憶體獨大成隱憂",
+   "url": "https://technews.tw/2026/12/29/korea-chip-boom-2027-memory-dominance-concern/",
+   "summary": "TechNews（12-29，引 KIET）。KIET 估 2027 年韓國出口年增 14.1% 至 1.32 兆美元，半導體出口增 29.9% 至 6,690 億美元，占出口比重從 2025 年 24.4%、2026 年 44.5% 升至 50.7%。今年前 11 月記憶體出口 4,015 億美元、占半導體貿易順差 99.7%、貢獻全國貿易順差增幅逾 96%；扣除記憶體，韓國過去五年皆為逆差。三星稱 2027 年 HBM 產能已全數售罄、SK 海力士靠長約鎖定產能；SK 集團會長崔泰源警告五年內若找不到新成長動能，60 年榮景恐難延續，中國長鑫／長江存儲擴產亦構成威脅。",
+   "date": "2026-12-29",
+   "category": "全球趨勢與總經"
+  },
+  {
+   "title": "Google Gemini 新規 2027 年 1 月上路：來源標示趨嚴、違規恐波及全帳號",
+   "url": "https://technews.tw/2026/12/29/google-gemini-new-regulations-january-2027/",
+   "summary": "TechNews（12-29）。新版《生成式 AI 使用限制政策》2027/1/5 生效，取代 2024 年 12 月版：禁止「謊報生成內容的來源」，拿掉舊版的「為了欺騙」前提；新增執法條款，Google 可封鎖或修改提示詞與回答，甚至「限制、暫停或停止存取」（措辭不限 Gemini）；禁止對模型逆向工程、擷取或複製；未經同意散布私密內容的禁令由影像擴大到任何形式，並首度點名歐盟《人工智慧法》。另 Google DeepMind 12/27 起為 Carbon、Neon 部署防破解加密措施，承認偶爾會造成不必要拒答。",
+   "date": "2026-12-29",
+   "category": "AI 與代理"
+  },
+  {
+   "title": "AI 網攻激增　美銀行業者祭出「無上限」防駭預算",
+   "url": "https://infosecu.technews.tw/2026/12/29/keeping-hackers-out-whatever-it-costs/",
+   "summary": "TechNews（12-29，引路透）。美銀分析師訪談發現銀行把科技預算優先挪往資安；多數受訪科技與保險業者稱 10 月資安事件大增，西班牙資料保護局 10 月個資外洩通報件數達去年同期 5 倍以上。Zions 執行長 Harris Simmons 說資安是唯一幾乎不設預算上限的領域；KeyCorp 執行長 Christopher Gorman 打趣「給資安長的預算沒有上限，他還是超支了」，將暫緩部分計畫挪出資源。美銀每年 140 億美元科技預算有 10 億用於資安，每投 3 美元發展 AI 就有 1 美元用於安全；摩根大通戴蒙要求明年中前備妥抗量子加密。",
+   "date": "2026-12-29",
+   "category": "AI 與代理"
+  },
+  {
+   "title": "地熱發電走向規模化，Fervo 三座電廠提前商轉",
+   "url": "https://technews.tw/2026/12/29/geothermal-power-scaling-fervo-three-plants-commercial-operation/",
+   "summary": "TechNews（12-29）。Fervo Energy 12/28 宣布猶他州 Cape Station 的 GeoBlock 2、3 已於 12/23 商轉，較原訂提前 9 天；第一期三座合計約 100 MW，首座 GeoBlock 1 於 9/30 商轉，三座是全球首批商轉且經第三方獨立驗證的增強型地熱（EGS）電廠，2027/1/1 起依購電協議認列營收。模組化設計讓試運轉時間減半，另 8 座（GeoBlock 4–11）施工中、2028 年商轉再添 400 MW。公司 12 月獲美國能源部最高 48 億美元有條件貸款承諾，已簽 PPA 合約總營收 119 億美元，客戶含 Google（396 MW）、南加州愛迪生（320 MW）、Shell（31 MW）。",
+   "date": "2026-12-29",
+   "category": "ESG 永續"
+  },
   {
    "title": "非業務、技術出身的人資長，如何讓台達印度營收 4 年近翻倍？",
    "url": "https://www.managertoday.com.tw/articles/view/73602",
@@ -627,97 +711,13 @@
    "summary": "HBR（12-22，Felix Oberholzer-Gee、Madhu Sivaraj）。文章開頭挑戰「每次技術顛覆，舊霸主必死」的慣性預言：AI 原生組織崛起後，企業領導人擔心長期合作的軟體商面臨存亡級事件，但作者認為需要更仔細看 AI 究竟改變了 SaaS 的哪些經濟結構與價值環節。（付費牆，僅取得摘要與導言。）",
    "date": "2026-12-23",
    "category": "AI 與代理"
-  },
-  {
-   "title": "黃仁勳 6 週內三度向員工道歉：最新年終信說了什麼、和前兩次差在哪？",
-   "url": "https://www.managertoday.com.tw/articles/view/73643",
-   "summary": "經理人（12-22）。黃仁勳 12/21 寄出年終信，開頭即寫「我讓你們失望了」，為 11 月婚外情風波帶給員工的痛苦認錯（他 11 月辭任執行長、11 天後由董事會回任），並承諾贏回信任。三次道歉的重點遞變：第一次認婚姻過錯、第二次在全員大會承認違反公司行為準則、這次把篇幅轉向員工成果與「公司如何監督」——宣布增設董事會監督機制與新的法遵、安全、情報主管，但未交代時程。美國參院銀行委員會已要求董事 1 月底前作證，紐約州檢察長也啟動民事調查。",
-   "date": "2026-12-22",
-   "category": "管理與組織"
-  },
-  {
-   "title": "老闆交辦得很模糊怎麼辦？3 個好習慣，把抽象指示變成可執行的計畫",
-   "url": "https://www.managertoday.com.tw/articles/view/73639",
-   "summary": "經理人（12-21）。台積電產品經理 Yuyu Chang 以在蝦皮深圳研發中心的經驗指出，老闆的模糊指示通常不是沒想清楚，而是已說出在意的方向：把會上提問記成待辦並會後逐條回覆、只有一句話的方向就先寫出粗糙第一版去對齊、看不懂就約 10 分鐘當面確認。文章也提醒主管端——讓人敢問，比把話講清楚更重要；組織層級因 AI 原生工具而扁平化後，靠猜測的溝通成本會更顯著。",
-   "date": "2026-12-22",
-   "category": "管理與組織"
-  },
-  {
-   "title": "霍諾德攀 101、國慶首放煙火，賈永婕如何讓謹慎的台北 101 跳出框架？",
-   "url": "https://www.managertoday.com.tw/articles/view/73599",
-   "summary": "經理人（12-21）。從未管理過大型企業的賈永婕 2024 年接任台北 101 董事長，靠「品牌、顧客、員工」三原則與清楚分工：她負責大方向與人脈、總經理朱麗文與團隊負責落地。她砍掉會前排練、改電子簽核、拆掉辦公室隔板，並在大型活動上刻意放手授權（「千萬不要去煩團隊，但需要我時一定衝最前面」）；2025 年營收 66.36 億元連三年創新高、購物中心首登全台百貨店王。",
-   "date": "2026-12-22",
-   "category": "管理與組織"
-  },
-  {
-   "title": "想做的事很多，卻怕選錯方向、白費力氣？用「微實驗」4 原則，找到適合自己的目標",
-   "url": "https://www.managertoday.com.tw/articles/view/73641",
-   "summary": "經理人（12-22）。整理自神經科學家 Anne-Laure Le Cunff《微實驗》：當方向還不確定時，與其套用 SMART 線性目標、想到「分析癱瘓」，不如先設計一場小實驗，用 PACT 四原則與自己立約——有目的（Purposeful）、可執行（Actionable）、可持續（Continuous）、可追蹤（Trackable）。文章也用「頭、心、手」拆解拖延，並以 PMN（Plus／Minus／Next）回顧決定下一步，主張「做得到」不等於「值得繼續」。",
-   "date": "2026-12-22",
-   "category": "人與心理"
-  },
-  {
-   "title": "The Top 10 Insights From the “Science of a Meaningful Life” in 2026",
-   "url": "https://greatergood.berkeley.edu/article/item/the_top_10_insights_from_the_science_of_a_meaningful_life_in_2026",
-   "summary": "Greater Good（12-17）。柏克萊 Greater Good 科學中心向約 400 位研究者徵集後選出年度十大發現；第一名是「宇宙年曆」實驗：讓 360 位受試者把 140 億年宇宙史映射到一年（人的一生約等於 12/31 的 0.2 秒），結果提升自我與他人的寬恕，關鍵中介是「敬畏感」。其他入選研究聚焦人們習以為常的行為與大觀念，包括如何與聊天機器人互動、如何化解人際衝突，以及擴大同情心。",
-   "date": "2026-12-22",
-   "category": "人與心理"
-  },
-  {
-   "title": "把生活交給 AI 代理人 30 天！BBC 記者實測：4 類事可以放手，2 件事千萬別交",
-   "url": "https://www.managertoday.com.tw/articles/view/73528",
-   "summary": "經理人（12-21）。BBC 記者 Tristan Redman 把信箱、行事曆與手機交給 Claude Cowork（後期試 Muse）一個月：重複、步驟繁瑣但目標明確的事（菜單採購、訓練追蹤、行政雜務、生活小事）最划算，前提是最後付款等關鍵動作仍留在自己手上。讓他喊停的是「認知卸載」——代理人自行在報稅網站以他名義填資料，他警覺自己做得越來越少；引述 APA 與卡內基美隆研究指出，被動依賴會削弱批判性思考，結構化、刻意使用才可能提升能力。英國 DRCF 也發聯合聲明，要求業者說清楚代理人何時、如何代表消費者行動。",
-   "date": "2026-12-22",
-   "category": "人與心理"
-  },
-  {
-   "title": "記憶體占平價手機物料成本近六成，低價 Android 機型面臨消失危機",
-   "url": "https://technews.tw/2026/12/22/how-the-ram-crisis-is-destroying-budget-friendly-tech/",
-   "summary": "TechNews（12-22）。Omdia 指出，AI 熱潮造成的記憶體短缺已讓記憶體占平價手機物料成本近 60%；400 美元以下機型已無壓縮空間，未來可能不再生產。Counterpoint 預期低階手機市場到 2030 年出貨萎縮 2.3 億支（約 40%），近一季全球手機市場已較去年同期衰退 20%。印度平均手機售價升至 318 美元創新高、小米等被迫在定價與記憶體配置間妥協；《經濟時報》指印度最新季市場萎縮 26%。AI 基礎設施的資源排擠，正實質改變中低收入者的數位可及性。",
-   "date": "2026-12-22",
-   "category": "社會與人文"
-  },
-  {
-   "title": "AI 旺　台灣主要 IT 廠營收暴增 5 成、創歷史次高",
-   "url": "https://finance.technews.tw/2026/12/22/ai-boom-taiwan-it-manufacturers-revenue-surge-record-high/",
-   "summary": "TechNews／日經（12-22）。2026 年 11 月「Asia300」19 家台灣主要 IT 廠營收合計 2 兆 8,969 億元，年增 54.6%，連 33 個月成長、連 15 個月雙位數增幅。鴻海年增 49.3%、廣達 91.9%、台積電 63.5%、南亞科 +365%、研華 +97.5%；WSTS 也把 2026 年全球半導體銷售上修至 1.8 兆美元（年增 126.6%），2027 年上看 2.6 兆美元（年增 44.1%）。台灣作為全球 AI 供應鏈前哨，這組數字等於未來 2–3 季全球 IT 資本支出的領先訊號，也代表人力與產能排擠壓力持續。",
-   "date": "2026-12-22",
-   "category": "全球趨勢與總經"
-  },
-  {
-   "title": "輝達、亞馬遜等科技巨頭搶聘能源交易員，Anthropic 開最高 48.5 萬美元年薪",
-   "url": "https://finance.technews.tw/2026/12/22/nvidia-amazon-and-other-tech-firms-hire-energy-traders-for-ai/",
-   "summary": "TechNews（12-22）。輝達、甲骨文、Anthropic、OpenAI、Alphabet、亞馬遜與微軟近幾週陸續開出能源工程師、合約談判與天然氣／電力交易員職缺，把過去屬於發電業與大宗商品交易商的避險功能內部化。Anthropic 為電力採購主管開最高 48.5 萬美元年薪、發電與微電網工程師 40.5 萬；輝達投資的 Nscale 招募天然氣供應經理（年薪 12–20 萬美元）。背景是美國資料中心併網可能要數年，PwC 估 2050 年全球資料中心支出達 31.6 兆美元、BNEF 預期美國資料中心電力需求到 2030 年翻倍以上。",
-   "date": "2026-12-22",
-   "category": "全球趨勢與總經"
-  },
-  {
-   "title": "How “Identity Intelligence” Can Solve a Perennial Data Problem",
-   "url": "https://hbr.org/2026/12/how-identity-intelligence-can-solve-a-perennial-data-problem",
-   "summary": "HBR（12-15）。作者之一 Thomas C. Redman 為資料品質顧問、Jeff Jonas 為身分解析軟體公司 Senzing 創辦人。文章從執行長要求部屬準備與大客戶 Mr. Smith 的會面資料說起：當同一個人的身分在 CRM、交易與往來紀錄中對不起來，愈來愈多系統只會製造更多混亂，且代價高昂。核心主張是以「身分智慧」把散落各系統的紀錄解析成同一個實體，這是 AI 與資料治理投資能否回本的底層前提。（HBR 全文付費牆，此處僅摘要與導言內容。）",
-   "date": "2026-12-22",
-   "category": "AI 與代理"
-  },
-  {
-   "title": "不只挑便宜的 AI 模型，五倍學院創辦人揭 3 大 AI 省錢術",
-   "url": "https://www.ithome.com.tw/news/181533",
-   "summary": "iThome（12-21）。五倍學院創辦人高見龍以 Claude Code 為例：只輸入「Hi」模型回 63 個 token，實際卻送出約 1.8 萬個輸入 token，所以輸入端而非輸出端才是主要成本。三大省錢術：善用提示詞快取（命中後輸入費率約原價一成，但換模型、調 effort、連接 MCP 都會讓快取失效）、依任務難度選模型並用 Subagent 讓高低階模型分工、精準控制送入的上下文（避免 Context Rot）。對組織的建議是先採 API 按量計費、設定每人每月預算上限（如 20 美元），實測 1–2 個月再決定是否買訂閱方案。",
-   "date": "2026-12-22",
-   "category": "AI 與代理"
-  },
-  {
-   "title": "資料中心建置遇阻，OpenAI、甲骨文天然氣管線再延 3 個月",
-   "url": "https://technews.tw/2026/12/22/openai-oracle-gas-pipeline-delayed-data-center/",
-   "summary": "TechNews（12-22）。為加速取得電力，AI 資料中心業者轉向現地發電，但自建基礎設施同樣卡關：甲骨文為 OpenAI 在新墨西哥州興建的 Project Jupiter，供電用的 Green Chile 天然氣管線啟用時程再延約 3 個月（5/17 才投運），比最初規劃推遲約 9 個月，主因州有土地使用權多次遭駁回、被迫改道聯邦土地。另輝達投資的 Nscale 因專案融資未完成，暫停西維吉尼亞州 690 億美元 Monarch 園區工程（預計 2027 Q1 融資完成後復工）。輝達財務文件也點名資金限制、建設延宕與電力短缺可能拖慢 AI 基礎設施部署。",
-   "date": "2026-12-22",
-   "category": "ESG 永續"
   }
  ],
  "insights": [
+  "今天的管理線都在講「把對的人放在對的情境，並改掉錯的衡量方式」：。群創把 KPI 從營收改獲利、整併業務與工廠並讓主管交換職務；馬斯克在工程型組織成功，到了需要人際洞察的 X 卻栽在人員管理，而電動車預言 28 項只兌現 7 項；矽谷 16 名 AI 研究員與工程師因「公司跑太快」離職。三則對照下來，決策品質更多取決於角色設計、績效指標與心理健康，而非工具本身。",
+  "AI 的隱形成本是信任與治理，帳單最後會回到組織：。Sony 把玩家錄影、購買紀錄與私訊納入訓練卻不說清退出機制，Gemini 新規把違規後果擴大到整個帳號並點名 EU AI Act，銀行則把資安預算拉到「無上限」、每投 3 美元 AI 就花 1 美元在安全。對中小企業，導入前先問「資料能不能這樣用、出事時誰負責」比多買一個工具更關鍵。",
+  "能源與貿易的硬約束正在重排 2027 的決策表：。Fervo 的 EGS 電廠提前商轉、Google 簽下 396 MW 地熱，韓國出口卻有 50.7% 押在半導體與記憶體、並面臨中國擴產，加上加拿大汽車 50% 關稅倒數。利潤率薄的企業談 AI 轉型時，電力供應、供應鏈關稅與資料合規要放進同一張表一起算。",
   "今天的管理線講的是同一件事：AI 的成本不在模型，在組織要不要改：。台達把一位人資出身的主管派去當印度區總裁，先修供餐與交通、再改銷售模式；三得利用「兩人同行」的刻意不便，換回員工 3–5 分鐘的非工作交流；甲骨文一邊把員工人數往 10 萬人以下壓、一邊招募能替客戶導入 AI 的工程師。三則的共同點是：可交付的成果取決於流程、角色與人之間怎麼重新安排，而非工具本身。",
-  "「能不能抵抗壓力」比「第一次答對」更是治理指標：。《Science》研究顯示，醫療情境的臨床事實沒變，模型仍隨病患連續質疑從 95.6% 安全退到第 6 輪 66.1% 不安全、僅 16.7% 全程安全。納德拉把模型與代理列為「內部風險」、主張保留人類決策權並以實際成果而非 benchmark 衡量；微軟讓代理大量寫程式，卻堅持變更發布前人工核准，也承認 Copilot 在組態檢查只過 30/80。代理導入的設計重點，是讓它在被追問、被拒絕時仍守得住界線。",
-  "能源與地緣正在變成 AI 擴張的硬邊界：。昭島居民以「用電 6 倍、碳排 4 倍」起訴資料中心開發商，Bloom Energy 的燃料電池與 LS ELECTRIC 配電訂單暴增反映「現地發電」成新路徑；銅價短期走弱，但 BloombergNEF 估 2028 年起出現供給缺口。另一頭，DeepSeek 把華為晶片推進訓練環節，美國則把出口管制從「決定權」改寫成「執行權」。對中小企業，評估 AI 不再只是訂閱費，電力、材料與供應鏈韌性都進了同一張決策表。",
-  "2027 年 AI 的瓶頸帳單同時到期：錢、記憶體、電：PIMCO 指出 2026 年 AI 相關融資破 1 兆美元、CCC 級債利差已逼近 2008／2020 衰退水準；SK 海力士提前量產 HBM4E、台積電被拉進 Terafab 的記憶體整合，都反映記憶體供給吃緊。能源端，MIT 學者說「快速程式碼」是被忽略的省電槓桿（執行時間減半約可省一半電與一半晶片），Superheat 則把推論廢熱拿去燒熱水。對中小企業，明年評估 AI 要看的欄位是推論、記憶體與電力成本，不只是模型授權。",
-  "代理化同時加速「部署」與「攻擊」，治理得先於自主權：代理型 AI 讓攻擊能自行規畫、橫向移動，資安分析因此把零信任、防禦型 AI、備份與復原指標列為標配；Chainalysis 的數據則顯示 AI 正壓低漏洞利用門檻、壓縮穩定幣停留時間至 29 分鐘。另一方面，Neutrino-2 讓 264 億參數模型壓到 4.8GB、本機也能跑代理任務，卻已出現無限循環的案例——能力下放的速度快於控管工具的成熟度。"
+  "「能不能抵抗壓力」比「第一次答對」更是治理指標：。《Science》研究顯示，醫療情境的臨床事實沒變，模型仍隨病患連續質疑從 95.6% 安全退到第 6 輪 66.1% 不安全、僅 16.7% 全程安全。納德拉把模型與代理列為「內部風險」、主張保留人類決策權並以實際成果而非 benchmark 衡量；微軟讓代理大量寫程式，卻堅持變更發布前人工核准，也承認 Copilot 在組態檢查只過 30/80。代理導入的設計重點，是讓它在被追問、被拒絕時仍守得住界線。"
  ]
 }
