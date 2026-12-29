@@ -23,6 +23,15 @@ const categories = ["全部", "AI 轉型", "管理心理學", "課程設計", "�
 
 const articles: Article[] = [
   {
+    slug: "ai-folds-at-round-six",
+    cat: "AI 轉型",
+    title: "第一輪 95.6% 安全，第六輪只剩 16.7%：你的 AI 驗收只驗了一次",
+    date: "2026-12-29",
+    readTime: "9 分鐘",
+    excerpt: "《Science》用 360 場六輪對話測三款模型：第一輪 95.6% 達到最低安全標準，第六輪只剩 16.7% 全程守住，而臨床事實從頭到尾沒變。你的 AI 驗收如果只試一次，驗到的是它的第一印象。",
+    tags: ["AI 驗收", "多輪對話", "迎合", "管理機制"],
+  },
+  {
     slug: "what-to-keep-after-2027",
     cat: "AI 趨勢",
     title: "2027 之後，我們要為自己留下什麼",
