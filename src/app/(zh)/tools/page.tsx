@@ -231,6 +231,14 @@ const tools: Tool[] = [
     tag: "自檢",
     tagClass: "bg-primary/10 text-primary",
   },
+  {
+    href: "/ai-span-inversion",
+    icon: "🧮",
+    name: "管理幅度反轉配置器",
+    desc: "導 AI 之後編制該怎麼擺？填團隊人數、主管數、每位同仁帶幾個 AI 員工與產出折算率，算出反轉後的組織形狀、有效管理幅度，以及不增員／同工作量／工作量變 2 倍三個情境的編制帳。",
+    tag: "配置",
+    tagClass: "bg-teal/10 text-teal",
+  },
 ];
 
 export default function ToolsPage() {
