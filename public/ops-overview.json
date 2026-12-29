@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-28T00:30:59Z",
+  "generatedAt": "2026-12-29T00:31:00Z",
   "periods": {
-    "content": "累計至 2026-12-28；近 30 天＝2026-11-28 起",
+    "content": "累計至 2026-12-29；近 30 天＝2026-11-29 起",
     "health": "無",
     "schedule": "事故統計近 30 天；執行紀錄為資料庫保留區間",
-    "management": "2026-10-03 ~ 2026-12-26（85 天）"
+    "management": "2026-10-03 ~ 2026-12-27（86 天）"
   },
   "headline": [
     {
@@ -31,9 +31,9 @@
     {
       "key": "attention",
       "label": "每天在場",
-      "value": 37.1,
+      "value": 36.7,
       "unit": "分鐘（中位數）",
-      "note": "實驗期 37.1 分；29/85 天達標"
+      "note": "實驗期 37.1 分；29/86 天達標"
     }
   ],
   "content": {
@@ -44,8 +44,8 @@
     "videos30d": 3,
     "igCards": 79,
     "socialPosts": 119,
-    "scanDays": 190,
-    "competitorReports": 189,
+    "scanDays": 191,
+    "competitorReports": 190,
     "insights": 26,
     "monthly": [
       {
@@ -365,6 +365,11 @@
     ],
     "videoList": [
       {
+        "title": "奇點到了－AI 破解黎曼猜想的那一年：明天過後我們要留下什麼",
+        "date": "2026-12-28",
+        "url": "https://www.youtube.com/watch?v=j4XjZQETen4"
+      },
+      {
         "title": "密西根大學實測：同一道題換一種語言，AI 耗電差 179 倍",
         "date": "2026-12-23",
         "url": "https://www.youtube.com/watch?v=LCuzsMBWOz8"
@@ -373,11 +378,6 @@
         "title": "MIT 調查 268 位青年數學家：八成重新考慮要不要留下來",
         "date": "2026-12-21",
         "url": "https://www.youtube.com/watch?v=75YKsiHjjkg"
-      },
-      {
-        "title": "叫 AI 再檢查一次，為什麼等於沒檢查",
-        "date": "2026-12-16",
-        "url": "https://www.youtube.com/watch?v=tVI0U13Mlfo"
       }
     ],
     "latest": {
@@ -388,9 +388,9 @@
       },
       "newsletter": "🦞 榕賀觀點 第 45 期 — 2026-12-25",
       "video": {
-        "title": "密西根大學實測：同一道題換一種語言，AI 耗電差 179 倍",
-        "date": "2026-12-23",
-        "url": "https://www.youtube.com/watch?v=LCuzsMBWOz8"
+        "title": "奇點到了－AI 破解黎曼猜想的那一年：明天過後我們要留下什麼",
+        "date": "2026-12-28",
+        "url": "https://www.youtube.com/watch?v=j4XjZQETen4"
       },
       "insight": "2026-W52.md"
     }
@@ -407,45 +407,45 @@
         "url": "https://rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.05
+        "seconds": 0.13
       },
       {
         "name": "第二大腦",
         "url": "https://brain.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.16
+        "seconds": 0.12
       },
       {
         "name": "AI 落地頁",
         "url": "https://ai.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.11
+        "seconds": 0.08
       },
       {
         "name": "職能評測",
         "url": "https://assess.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.04
+        "seconds": 0.1
       },
       {
         "name": "n8n 自動化",
         "url": "https://n8n.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.07
+        "seconds": 0.1
       },
       {
         "name": "管理後台",
         "url": "https://admin.rong-rise.com/",
         "code": "401",
         "ok": true,
-        "seconds": 0.02
+        "seconds": 0.14
       }
     ],
-    "liveAt": "2026-12-28 00:30 UTC"
+    "liveAt": "2026-12-29 00:31 UTC"
   },
   "schedule": {
     "incidents30d": 9,
@@ -472,7 +472,7 @@
     ],
     "executions": 1001,
     "executionsOk": 1000,
-    "executionsFrom": "2026-12-27T12:39:59",
+    "executionsFrom": "2026-12-28T12:42:59",
     "incidents": [
       {
         "job": "9f40fe2a86f3",
@@ -799,12 +799,12 @@
     "jobsEnabled": 84
   },
   "management": {
-    "days": 85,
-    "medianOnline": 37.1,
+    "days": 86,
+    "medianOnline": 36.7,
     "experimentMedian": 37.1,
-    "avgOnline": 43.7,
-    "totalHours": 61.9,
-    "medianVisits": 15,
+    "avgOnline": 43.5,
+    "totalHours": 62.4,
+    "medianVisits": 14.5,
     "perVisit": 2.5,
     "daysUnder30": 29,
     "daily": [
@@ -1232,6 +1232,11 @@
         "date": "2026-12-26",
         "min": 30.6,
         "visits": 9
+      },
+      {
+        "date": "2026-12-27",
+        "min": 31.5,
+        "visits": 13
       }
     ]
   },
@@ -1239,8 +1244,8 @@
     "subscribers": 23,
     "confirmed": 15,
     "pending": 6,
-    "views": 2787,
-    "channelSubscribers": 23
+    "views": 2793,
+    "channelSubscribers": 24
   },
   "rework": {
     "period": "近 30 天（重工帳本 state/rework_log.jsonl）",
