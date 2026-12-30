@@ -1,32 +1,27 @@
 {
- "generatedAt": "2026-12-29T05:21:10Z",
+ "generatedAt": "2026-12-30T05:20:56Z",
  "engine": {
   "name": "小哈內容引擎",
   "startDate": "2026-05-31",
-  "daysRunning": 213
+  "daysRunning": 214
  },
  "stats": {
-  "scanDays": 192,
-  "weekArticles": 84,
-  "articles": 122,
-  "newsItems": 86,
+  "scanDays": 193,
+  "weekArticles": 83,
+  "articles": 123,
+  "newsItems": 87,
   "newsletterIssues": 45,
   "subscribers": 23,
   "confirmedSubscribers": 15,
   "videos": 48,
-  "views": 2806,
+  "views": 2808,
   "channelSubscribers": 24,
   "insights": 27,
-  "socialPosts": 119,
+  "socialPosts": 120,
   "igCards": 79,
-  "competitorReports": 191
+  "competitorReports": 192
  },
  "activity": [
-  {
-   "date": "2026-12-23",
-   "count": 12,
-   "topics": []
-  },
   {
    "date": "2026-12-24",
    "count": 12,
@@ -56,13 +51,18 @@
    "date": "2026-12-29",
    "count": 12,
    "topics": []
+  },
+  {
+   "date": "2026-12-30",
+   "count": 11,
+   "topics": []
   }
  ],
  "latest": {
   "article": {
-   "title": "2027 之後，我們要為自己留下什麼",
-   "date": "2026-12-27",
-   "url": "/knowledge/what-to-keep-after-2027"
+   "title": "第一輪 95.6% 安全，第六輪只剩 16.7%：你的 AI 驗收只驗了一次",
+   "date": "2026-12-29",
+   "url": "/knowledge/ai-folds-at-round-six"
   },
   "newsletter": "🦞 榕賀觀點 第 45 期 — 2026-12-25",
   "video": {
@@ -82,13 +82,13 @@
   {
    "keyword": "晶片與算力",
    "icon": "🔩",
-   "count": 30,
+   "count": 32,
    "momentum": "up"
   },
   {
    "keyword": "組織與管理",
    "icon": "🏢",
-   "count": 24,
+   "count": 23,
    "momentum": "flat"
   },
   {
@@ -100,16 +100,20 @@
   {
    "keyword": "成本與投資",
    "icon": "💰",
-   "count": 15,
+   "count": 17,
    "momentum": "down"
   }
  ],
  "heartbeat": {
   "todayScanned": true,
-  "streakDays": 67,
-  "lastScanDate": "2026-12-29"
+  "streakDays": 68,
+  "lastScanDate": "2026-12-30"
  },
  "recentTools": [
+  {
+   "name": "管理幅度反轉配置器",
+   "date": "2026-12-29"
+  },
   {
    "name": "AI 勞權指引自檢表",
    "date": "2026-12-22"
@@ -125,11 +129,7 @@
   {
    "name": "人機協作會議紀錄品質檢查器",
    "date": "2026-12-15"
-  },
-  {
-   "name": "課程學習路徑推薦器",
-   "date": "2026-12-08"
   }
  ],
- "toolsTotal": 28
+ "toolsTotal": 29
 }
