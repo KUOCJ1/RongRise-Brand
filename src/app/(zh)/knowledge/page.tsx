@@ -23,6 +23,15 @@ const categories = ["全部", "AI 轉型", "管理心理學", "課程設計", "�
 
 const articles: Article[] = [
   {
+    slug: "ai-external-cost-recourse",
+    cat: "全球趨勢",
+    title: "8 座資料中心用掉全市 6 倍電：AI 的外部成本開始有人來收",
+    date: "2026-12-31",
+    readTime: "9 分鐘",
+    excerpt: "東京昭島市八位居民告資料中心開發商，紐約把每 MW 100 萬美元的社區基金寫進法律，記憶體吃掉平價手機近六成物料成本。外部成本的收法換了三種，法院、法規與價格，都寄到同一張表上。",
+    tags: ["外部成本", "資料中心", "社區", "供應鏈成本"],
+  },
+  {
     slug: "ai-folds-at-round-six",
     cat: "AI 轉型",
     title: "第一輪 95.6% 安全，第六輪只剩 16.7%：你的 AI 驗收只驗了一次",

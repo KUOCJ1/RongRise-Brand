@@ -4,6 +4,7 @@
  */
 
 export const COVER_MAP: Record<string, string> = {
+  "ai-external-cost-recourse": "article-ai-external-cost-recourse.jpg",
   "ai-folds-at-round-six": "article-ai-folds-at-round-six.jpg",
   "what-to-keep-after-2027": "article-what-to-keep-after-2027.jpg",
   "ai-adoption-half-the-company": "article-ai-adoption-half-the-company.jpg",
