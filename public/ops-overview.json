@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-30T00:31:00Z",
+  "generatedAt": "2026-12-31T00:30:48Z",
   "periods": {
-    "content": "累計至 2026-12-30；近 30 天＝2026-11-30 起",
+    "content": "累計至 2026-12-31；近 30 天＝2026-12-01 起",
     "health": "無",
     "schedule": "事故統計近 30 天；執行紀錄為資料庫保留區間",
-    "management": "2026-10-03 ~ 2026-12-28（87 天）"
+    "management": "2026-10-03 ~ 2026-12-29（88 天）"
   },
   "headline": [
     {
       "key": "content",
       "label": "內容產出",
-      "value": 122,
+      "value": 123,
       "unit": "篇文章",
       "note": "近 30 天新增 13 篇"
     },
@@ -31,21 +31,21 @@
     {
       "key": "attention",
       "label": "每天在場",
-      "value": 37.1,
+      "value": 36.7,
       "unit": "分鐘（中位數）",
-      "note": "實驗期 37.1 分；29/87 天達標"
+      "note": "實驗期 37.1 分；30/88 天達標"
     }
   ],
   "content": {
-    "articles": 122,
+    "articles": 123,
     "articles30d": 13,
     "newsletters": 45,
     "videos": 48,
     "videos30d": 3,
     "igCards": 79,
-    "socialPosts": 119,
-    "scanDays": 192,
-    "competitorReports": 191,
+    "socialPosts": 120,
+    "scanDays": 193,
+    "competitorReports": 192,
     "insights": 27,
     "monthly": [
       {
@@ -382,9 +382,9 @@
     ],
     "latest": {
       "article": {
-        "title": "2027 之後，我們要為自己留下什麼",
-        "date": "2026-12-27",
-        "url": "/knowledge/what-to-keep-after-2027"
+        "title": "第一輪 95.6% 安全，第六輪只剩 16.7%：你的 AI 驗收只驗了一次",
+        "date": "2026-12-29",
+        "url": "/knowledge/ai-folds-at-round-six"
       },
       "newsletter": "🦞 榕賀觀點 第 45 期 — 2026-12-25",
       "video": {
@@ -407,28 +407,28 @@
         "url": "https://rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.07
+        "seconds": 0.03
       },
       {
         "name": "第二大腦",
         "url": "https://brain.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.19
+        "seconds": 0.12
       },
       {
         "name": "AI 落地頁",
         "url": "https://ai.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.08
+        "seconds": 0.04
       },
       {
         "name": "職能評測",
         "url": "https://assess.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.08
+        "seconds": 0.03
       },
       {
         "name": "n8n 自動化",
@@ -442,10 +442,10 @@
         "url": "https://admin.rong-rise.com/",
         "code": "401",
         "ok": true,
-        "seconds": 0.03
+        "seconds": 0.02
       }
     ],
-    "liveAt": "2026-12-30 00:31 UTC"
+    "liveAt": "2026-12-31 00:30 UTC"
   },
   "schedule": {
     "incidents30d": 9,
@@ -472,7 +472,7 @@
     ],
     "executions": 1001,
     "executionsOk": 1000,
-    "executionsFrom": "2026-12-29T12:40:00",
+    "executionsFrom": "2026-12-30T12:20:48",
     "incidents": [
       {
         "job": "9f40fe2a86f3",
@@ -799,14 +799,14 @@
     "jobsEnabled": 84
   },
   "management": {
-    "days": 87,
-    "medianOnline": 37.1,
+    "days": 88,
+    "medianOnline": 36.7,
     "experimentMedian": 37.1,
-    "avgOnline": 43.5,
-    "totalHours": 63.0,
-    "medianVisits": 15,
+    "avgOnline": 43.1,
+    "totalHours": 63.3,
+    "medianVisits": 14.5,
     "perVisit": 2.5,
-    "daysUnder30": 29,
+    "daysUnder30": 30,
     "daily": [
       {
         "date": "2026-10-03",
@@ -1242,6 +1242,11 @@
         "date": "2026-12-28",
         "min": 38.2,
         "visits": 21
+      },
+      {
+        "date": "2026-12-29",
+        "min": 15.4,
+        "visits": 6
       }
     ]
   },
@@ -1249,7 +1254,7 @@
     "subscribers": 23,
     "confirmed": 15,
     "pending": 6,
-    "views": 2806,
+    "views": 2808,
     "channelSubscribers": 24
   },
   "rework": {
