@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-30T05:20:56Z",
+ "generatedAt": "2026-12-31T05:20:56Z",
  "engine": {
   "name": "小哈內容引擎",
   "startDate": "2026-05-31",
-  "daysRunning": 214
+  "daysRunning": 215
  },
  "stats": {
-  "scanDays": 193,
+  "scanDays": 194,
   "weekArticles": 83,
   "articles": 123,
   "newsItems": 87,
@@ -14,19 +14,14 @@
   "subscribers": 23,
   "confirmedSubscribers": 15,
   "videos": 48,
-  "views": 2808,
+  "views": 2811,
   "channelSubscribers": 24,
   "insights": 27,
   "socialPosts": 120,
   "igCards": 79,
-  "competitorReports": 192
+  "competitorReports": 193
  },
  "activity": [
-  {
-   "date": "2026-12-24",
-   "count": 12,
-   "topics": []
-  },
   {
    "date": "2026-12-25",
    "count": 12,
@@ -56,6 +51,11 @@
    "date": "2026-12-30",
    "count": 11,
    "topics": []
+  },
+  {
+   "date": "2026-12-31",
+   "count": 12,
+   "topics": []
   }
  ],
  "latest": {
@@ -76,38 +76,38 @@
   {
    "keyword": "人力資源",
    "icon": "📋",
-   "count": 34,
-   "momentum": "up"
+   "count": 33,
+   "momentum": "flat"
   },
   {
    "keyword": "晶片與算力",
    "icon": "🔩",
-   "count": 32,
-   "momentum": "up"
-  },
-  {
-   "keyword": "組織與管理",
-   "icon": "🏢",
-   "count": 23,
+   "count": 30,
    "momentum": "flat"
   },
   {
    "keyword": "安全與風險",
    "icon": "🛡️",
-   "count": 17,
-   "momentum": "flat"
+   "count": 20,
+   "momentum": "up"
   },
   {
    "keyword": "成本與投資",
    "icon": "💰",
-   "count": 17,
+   "count": 20,
+   "momentum": "flat"
+  },
+  {
+   "keyword": "組織與管理",
+   "icon": "🏢",
+   "count": 19,
    "momentum": "down"
   }
  ],
  "heartbeat": {
   "todayScanned": true,
-  "streakDays": 68,
-  "lastScanDate": "2026-12-30"
+  "streakDays": 69,
+  "lastScanDate": "2026-12-31"
  },
  "recentTools": [
   {
