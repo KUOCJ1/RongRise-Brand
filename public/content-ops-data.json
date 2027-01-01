@@ -1,32 +1,27 @@
 {
- "generatedAt": "2026-12-31T05:20:56Z",
+ "generatedAt": "2027-01-01T05:20:56Z",
  "engine": {
   "name": "小哈內容引擎",
   "startDate": "2026-05-31",
-  "daysRunning": 215
+  "daysRunning": 216
  },
  "stats": {
-  "scanDays": 194,
+  "scanDays": 195,
   "weekArticles": 83,
-  "articles": 123,
-  "newsItems": 87,
-  "newsletterIssues": 45,
+  "articles": 124,
+  "newsItems": 88,
+  "newsletterIssues": 47,
   "subscribers": 23,
   "confirmedSubscribers": 15,
   "videos": 48,
-  "views": 2811,
+  "views": 2818,
   "channelSubscribers": 24,
   "insights": 27,
-  "socialPosts": 120,
+  "socialPosts": 121,
   "igCards": 79,
-  "competitorReports": 193
+  "competitorReports": 194
  },
  "activity": [
-  {
-   "date": "2026-12-25",
-   "count": 12,
-   "topics": []
-  },
   {
    "date": "2026-12-26",
    "count": 12,
@@ -56,15 +51,20 @@
    "date": "2026-12-31",
    "count": 12,
    "topics": []
+  },
+  {
+   "date": "2027-01-01",
+   "count": 12,
+   "topics": []
   }
  ],
  "latest": {
   "article": {
-   "title": "第一輪 95.6% 安全，第六輪只剩 16.7%：你的 AI 驗收只驗了一次",
-   "date": "2026-12-29",
-   "url": "/knowledge/ai-folds-at-round-six"
+   "title": "8 座資料中心用掉全市 6 倍電：AI 的外部成本開始有人來收",
+   "date": "2026-12-31",
+   "url": "/knowledge/ai-external-cost-recourse"
   },
-  "newsletter": "🦞 榕賀觀點 第 45 期 — 2026-12-25",
+  "newsletter": "🦞 榕賀觀點 第 47 期 — 2026-12-31",
   "video": {
    "title": "奇點到了－AI 破解黎曼猜想的那一年：明天過後我們要留下什麼",
    "date": "2026-12-28",
@@ -74,16 +74,22 @@
  },
  "trends": [
   {
+   "keyword": "晶片與算力",
+   "icon": "🔩",
+   "count": 32,
+   "momentum": "up"
+  },
+  {
    "keyword": "人力資源",
    "icon": "📋",
-   "count": 33,
+   "count": 29,
    "momentum": "flat"
   },
   {
-   "keyword": "晶片與算力",
-   "icon": "🔩",
-   "count": 30,
-   "momentum": "flat"
+   "keyword": "組織與管理",
+   "icon": "🏢",
+   "count": 21,
+   "momentum": "down"
   },
   {
    "keyword": "安全與風險",
@@ -96,18 +102,12 @@
    "icon": "💰",
    "count": 20,
    "momentum": "flat"
-  },
-  {
-   "keyword": "組織與管理",
-   "icon": "🏢",
-   "count": 19,
-   "momentum": "down"
   }
  ],
  "heartbeat": {
   "todayScanned": true,
-  "streakDays": 69,
-  "lastScanDate": "2026-12-31"
+  "streakDays": 70,
+  "lastScanDate": "2027-01-01"
  },
  "recentTools": [
   {
