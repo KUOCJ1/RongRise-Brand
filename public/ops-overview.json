@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-31T00:30:48Z",
+  "generatedAt": "2027-01-01T00:30:48Z",
   "periods": {
-    "content": "累計至 2026-12-31；近 30 天＝2026-12-01 起",
+    "content": "累計至 2027-01-01；近 30 天＝2026-12-02 起",
     "health": "無",
     "schedule": "事故統計近 30 天；執行紀錄為資料庫保留區間",
-    "management": "2026-10-03 ~ 2026-12-29（88 天）"
+    "management": "2026-10-03 ~ 2026-12-30（89 天）"
   },
   "headline": [
     {
@@ -12,7 +12,7 @@
       "label": "內容產出",
       "value": 123,
       "unit": "篇文章",
-      "note": "近 30 天新增 13 篇"
+      "note": "近 30 天新增 12 篇"
     },
     {
       "key": "uptime",
@@ -26,26 +26,26 @@
       "label": "未結事故",
       "value": 1,
       "unit": "件",
-      "note": "近 30 天 9 筆告警，涉及 9 支排程"
+      "note": "近 30 天 7 筆告警，涉及 7 支排程"
     },
     {
       "key": "attention",
       "label": "每天在場",
-      "value": 36.7,
+      "value": 36.3,
       "unit": "分鐘（中位數）",
-      "note": "實驗期 37.1 分；30/88 天達標"
+      "note": "實驗期 37.1 分；31/89 天達標"
     }
   ],
   "content": {
     "articles": 123,
-    "articles30d": 13,
+    "articles30d": 12,
     "newsletters": 45,
     "videos": 48,
     "videos30d": 3,
     "igCards": 79,
     "socialPosts": 120,
-    "scanDays": 193,
-    "competitorReports": 192,
+    "scanDays": 194,
+    "competitorReports": 193,
     "insights": 27,
     "monthly": [
       {
@@ -78,10 +78,21 @@
       },
       {
         "month": "2026-12",
-        "count": 13
+        "count": 14
+      },
+      {
+        "month": "2027-01",
+        "count": 0
       }
     ],
     "articleList": [
+      {
+        "date": "2026-12-31",
+        "title": "8 座資料中心用掉全市 6 倍電：AI 的外部成本開始有人來收",
+        "slug": "ai-external-cost-recourse",
+        "url": "/knowledge/ai-external-cost-recourse",
+        "cat": "全球趨勢"
+      },
       {
         "date": "2026-12-29",
         "title": "第一輪 95.6% 安全，第六輪只剩 16.7%：你的 AI 驗收只驗了一次",
@@ -354,13 +365,6 @@
         "slug": "gov-ai-subsidy-three-routes",
         "url": "/knowledge/gov-ai-subsidy-three-routes",
         "cat": "政府資源"
-      },
-      {
-        "date": "2026-09-28",
-        "title": "政府 AI 補助資源總覽：中央到地方，現行管道一次看",
-        "slug": "gov-ai-subsidy-guide",
-        "url": "/knowledge/gov-ai-subsidy-guide",
-        "cat": "政府資源"
       }
     ],
     "videoList": [
@@ -407,7 +411,7 @@
         "url": "https://rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.03
+        "seconds": 0.05
       },
       {
         "name": "第二大腦",
@@ -435,22 +439,22 @@
         "url": "https://n8n.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.1
+        "seconds": 0.05
       },
       {
         "name": "管理後台",
         "url": "https://admin.rong-rise.com/",
         "code": "401",
         "ok": true,
-        "seconds": 0.02
+        "seconds": 0.04
       }
     ],
-    "liveAt": "2026-12-31 00:30 UTC"
+    "liveAt": "2027-01-01 00:30 UTC"
   },
   "schedule": {
-    "incidents30d": 9,
-    "incidentJobs": 9,
-    "incidentDays": 6,
+    "incidents30d": 7,
+    "incidentJobs": 7,
+    "incidentDays": 5,
     "open": 1,
     "types": [
       {
@@ -464,15 +468,11 @@
       {
         "type": "config",
         "count": 2
-      },
-      {
-        "type": "agent",
-        "count": 2
       }
     ],
     "executions": 1001,
     "executionsOk": 1000,
-    "executionsFrom": "2026-12-30T12:20:48",
+    "executionsFrom": "2026-12-31T12:51:48",
     "incidents": [
       {
         "job": "9f40fe2a86f3",
@@ -799,14 +799,14 @@
     "jobsEnabled": 84
   },
   "management": {
-    "days": 88,
-    "medianOnline": 36.7,
+    "days": 89,
+    "medianOnline": 36.3,
     "experimentMedian": 37.1,
-    "avgOnline": 43.1,
-    "totalHours": 63.3,
-    "medianVisits": 14.5,
+    "avgOnline": 42.8,
+    "totalHours": 63.5,
+    "medianVisits": 14,
     "perVisit": 2.5,
-    "daysUnder30": 30,
+    "daysUnder30": 31,
     "daily": [
       {
         "date": "2026-10-03",
@@ -1247,6 +1247,11 @@
         "date": "2026-12-29",
         "min": 15.4,
         "visits": 6
+      },
+      {
+        "date": "2026-12-30",
+        "min": 12.1,
+        "visits": 8
       }
     ]
   },
@@ -1254,7 +1259,7 @@
     "subscribers": 23,
     "confirmed": 15,
     "pending": 6,
-    "views": 2808,
+    "views": 2811,
     "channelSubscribers": 24
   },
   "rework": {
