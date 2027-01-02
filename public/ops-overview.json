@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2027-01-01T00:30:48Z",
+  "generatedAt": "2027-01-02T00:30:48Z",
   "periods": {
-    "content": "累計至 2027-01-01；近 30 天＝2026-12-02 起",
+    "content": "累計至 2027-01-02；近 30 天＝2026-12-03 起",
     "health": "無",
     "schedule": "事故統計近 30 天；執行紀錄為資料庫保留區間",
-    "management": "2026-10-03 ~ 2026-12-30（89 天）"
+    "management": "2026-10-03 ~ 2026-12-31（90 天）"
   },
   "headline": [
     {
       "key": "content",
       "label": "內容產出",
-      "value": 123,
+      "value": 124,
       "unit": "篇文章",
       "note": "近 30 天新增 12 篇"
     },
@@ -31,21 +31,21 @@
     {
       "key": "attention",
       "label": "每天在場",
-      "value": 36.3,
+      "value": 36.2,
       "unit": "分鐘（中位數）",
-      "note": "實驗期 37.1 分；31/89 天達標"
+      "note": "實驗期 37.1 分；32/90 天達標"
     }
   ],
   "content": {
-    "articles": 123,
+    "articles": 124,
     "articles30d": 12,
-    "newsletters": 45,
+    "newsletters": 47,
     "videos": 48,
     "videos30d": 3,
     "igCards": 79,
-    "socialPosts": 120,
-    "scanDays": 194,
-    "competitorReports": 193,
+    "socialPosts": 121,
+    "scanDays": 195,
+    "competitorReports": 194,
     "insights": 27,
     "monthly": [
       {
@@ -386,11 +386,11 @@
     ],
     "latest": {
       "article": {
-        "title": "第一輪 95.6% 安全，第六輪只剩 16.7%：你的 AI 驗收只驗了一次",
-        "date": "2026-12-29",
-        "url": "/knowledge/ai-folds-at-round-six"
+        "title": "8 座資料中心用掉全市 6 倍電：AI 的外部成本開始有人來收",
+        "date": "2026-12-31",
+        "url": "/knowledge/ai-external-cost-recourse"
       },
-      "newsletter": "🦞 榕賀觀點 第 45 期 — 2026-12-25",
+      "newsletter": "🦞 榕賀觀點 第 47 期 — 2026-12-31",
       "video": {
         "title": "奇點到了－AI 破解黎曼猜想的那一年：明天過後我們要留下什麼",
         "date": "2026-12-28",
@@ -411,21 +411,21 @@
         "url": "https://rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.05
+        "seconds": 0.03
       },
       {
         "name": "第二大腦",
         "url": "https://brain.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.12
+        "seconds": 0.11
       },
       {
         "name": "AI 落地頁",
         "url": "https://ai.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.04
+        "seconds": 0.07
       },
       {
         "name": "職能評測",
@@ -439,17 +439,17 @@
         "url": "https://n8n.rong-rise.com/",
         "code": "200",
         "ok": true,
-        "seconds": 0.05
+        "seconds": 0.04
       },
       {
         "name": "管理後台",
         "url": "https://admin.rong-rise.com/",
         "code": "401",
         "ok": true,
-        "seconds": 0.04
+        "seconds": 0.03
       }
     ],
-    "liveAt": "2027-01-01 00:30 UTC"
+    "liveAt": "2027-01-02 00:30 UTC"
   },
   "schedule": {
     "incidents30d": 7,
@@ -472,7 +472,7 @@
     ],
     "executions": 1001,
     "executionsOk": 1000,
-    "executionsFrom": "2026-12-31T12:51:48",
+    "executionsFrom": "2027-01-01T12:48:48",
     "incidents": [
       {
         "job": "9f40fe2a86f3",
@@ -795,18 +795,18 @@
         "error": "RuntimeError: HTTP 401: This API key has expired. Create a new API key in OpenCode Console and replace it in y"
       }
     ],
-    "jobs": 98,
+    "jobs": 97,
     "jobsEnabled": 84
   },
   "management": {
-    "days": 89,
-    "medianOnline": 36.3,
+    "days": 90,
+    "medianOnline": 36.2,
     "experimentMedian": 37.1,
-    "avgOnline": 42.8,
-    "totalHours": 63.5,
-    "medianVisits": 14,
+    "avgOnline": 42.5,
+    "totalHours": 63.8,
+    "medianVisits": 13.5,
     "perVisit": 2.5,
-    "daysUnder30": 31,
+    "daysUnder30": 32,
     "daily": [
       {
         "date": "2026-10-03",
@@ -1252,6 +1252,11 @@
         "date": "2026-12-30",
         "min": 12.1,
         "visits": 8
+      },
+      {
+        "date": "2026-12-31",
+        "min": 20.4,
+        "visits": 7
       }
     ]
   },
@@ -1259,7 +1264,7 @@
     "subscribers": 23,
     "confirmed": 15,
     "pending": 6,
-    "views": 2811,
+    "views": 2818,
     "channelSubscribers": 24
   },
   "rework": {
